@@ -359,6 +359,7 @@ master.example.com 21111 /opt/searcher/collections/test_collection_hadoop /data/
 
 
   1. Download https://code.google.com/p/pwa-technologies/source/browse/#svn%2Ftrunk%2FPlone
+  1. Download http://sobre.arquivo.pt/~pwa/PWA-TechnologiesSourceCodeDump22-11-2013/Data.fs 
   1. tar -xvf Plone-3.0.5-UnifiedInstaller.tar.gz
   1. tar -xvf LinguaPlone-2.0.tar.gz
   1. Install Plone without PWA configurations
@@ -380,7 +381,7 @@ cp ploneConf/languageselector.pt Plone-3.0.5/zinstance/lib/python/plone/app/i18n
 cp ploneConf/personal_bar.pt Plone-3.0.5/zinstance/lib/python/plone/app/layout/viewlets/
 cp ploneConf/LinguaPlone/languageselector.pt Plone-3.0.5/zinstance/Products/LinguaPlone/browser/
 cp ploneConf/PloneTranslations/* Plone-3.0.5/zinstance/Products/PloneTranslations/i18n/
-cp ploneConf/Data.fs Plone-3.0.5/zinstance/var/
+cp Data.fs Plone-3.0.5/zinstance/var/
 ```
   1. start Plone
 ```
