@@ -358,7 +358,7 @@ master.example.com 21111 /opt/searcher/collections/test_collection_hadoop /data/
 ## Install Plone
 
 
-  1. Download https://code.google.com/p/pwa-technologies/source/browse/#svn%2Ftrunk%2FPlone
+  1. Download https://github.com/arquivo/pwa-technologies/tree/master/Plone/ploneConf
   1. Download http://sobre.arquivo.pt/~pwa/PWA-TechnologiesSourceCodeDump22-11-2013/Data.fs 
   1. tar -xvf Plone-3.0.5-UnifiedInstaller.tar.gz
   1. tar -xvf LinguaPlone-2.0.tar.gz
