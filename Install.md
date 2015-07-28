@@ -338,7 +338,7 @@ For this you need to have the nutchwax.jar and the Hadoop folder after [Compile]
 
   * Copy the folder of Hadoop to the server that will serve the collection. For each collection you will need a new copy of this folder. (example: `/opt/searcher/collections/test_collection_hadoop`).
   * Copy the file nutchwax.jar to /opt/searcher/collections/test\_collection\_hadoop
-  * Get the scripts from `svn checkout http://pwa-technologies.googlecode.com/svn/trunk/scripts` to `/opt/searcher/scripts`
+  * Get the scripts from `https://github.com/arquivo/pwa-technologies/tree/master/scripts` to `/opt/searcher/scripts`
   * Configure a environment variable for the Scripts directory `% export SCRIPTS_DIR=/opt/searcher/scripts`.
   * Copy the file pwa\_lucene.jar to /opt/searcher/scripts.
   * Configure a environment variable for the Collections directory `% export COLLECTIONS_DIR=/opt/searcher/collections`.
