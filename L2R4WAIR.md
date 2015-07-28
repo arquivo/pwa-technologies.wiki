@@ -7,7 +7,7 @@ Many of the information that was published on the web is no longer available onl
 
 The dataset is composed by a set of quadruples <query, version, grade, features>, where the grade indicates the degree of relevance of the version for the query. We use a three-level scale of relevance (not relevant, relevant and very relevant) converted to an integer scale ranging from 0 to 2. The document version is identified by URL and timestamp. The features represent a vector of feature values, each describing an estimate of relevance for the <query, version> pair.
 
-The quadruples were obtained from the PWA9609 test collection available at http://code.google.com/p/pwa-technologies/wiki/TestCollection.
+The quadruples were obtained from the PWA9609 test collection available at https://github.com/arquivo/pwa-technologies/wiki/TestCollection.
 
 We followed the file format used in [LETOR](http://research.microsoft.com/en-us/um/beijing/projects/letor/) datasets. Each of the following lines corresponds to a quadruple and represents one training example:
 
