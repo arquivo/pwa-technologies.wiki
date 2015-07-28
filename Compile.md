@@ -21,6 +21,7 @@ Apache Tomcat (5.5 at least):
 
 Checkout Hadoop (branch-0.14):
   * `svn co http://svn.apache.org/repos/asf/hadoop/common/branches/branch-0.14 hadoop`
+
 Install Hadoop:
   * `cd hadoop`
   * `ant` <br>
