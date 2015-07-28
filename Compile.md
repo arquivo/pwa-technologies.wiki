@@ -28,7 +28,7 @@ Install Hadoop:
 </li><li><code>mvn install:install-file -DgroupId=org.apache -DartifactId=hadoop -Dversion=0.14.5-dev-core -Dpackaging=jar -Dfile=build/hadoop-0.14.5-dev-core.jar</code>
 </li></ul><blockquote>This version of Hadoop (<a href='http://hadoop.apache.org/'>http://hadoop.apache.org/</a>) must be used for all mapreduce processing.<br>
 Checkout PwaLucene + PwaArchiveAccess:<br>
-</blockquote><ul><li><code>svn checkout http://pwa-technologies.googlecode.com/svn/trunk/ pwa-technologies</code>
+</blockquote><ul><li><code>git clone https://github.com/arquivo/pwa-technologies.git</code>
 Install PwaLucene:<br>
 </li><li><code>cd pwa-technologies/PwaLucene</code>
 </li><li><code>mvn install</code>
