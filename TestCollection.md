@@ -34,7 +34,7 @@ Please contact miguel.costa (at) fccn.pt for further information.
 
 # Topics
 
-  * [Navigational topics.](http://code.google.com/p/pwa-technologies/downloads/detail?name=topics.xml&can=2&q=)
+  * [Navigational topics.](hhttps://drive.google.com/open?id=0B9fSuJY2vxOENUVUZlB2SVZNdjg)
   * Infomational topics.
 
 
@@ -46,13 +46,13 @@ Please contact miguel.costa (at) fccn.pt for further information.
 | automatic | 5 168             | 5 571        | 257 083          |
 | **TOTAL** | **5 237**         | **5 662**    | **258 902**      |
 
-  * [Manuallly assessed qrels.](http://code.google.com/p/pwa-technologies/downloads/detail?name=qrels.manual&can=2&q=)
-  * [Automatically assessed qrels.](http://code.google.com/p/pwa-technologies/downloads/detail?name=qrels.automatic&can=2&q=)
+  * [Manuallly assessed qrels.](https://drive.google.com/open?id=0B9fSuJY2vxOEU3BrQzBEN0FGUW8)
+  * [Automatically assessed qrels.](https://drive.google.com/open?id=0B9fSuJY2vxOEYUJLaTNjZE9UaFk)
 
 
 # Metadata
 
-A [list of mappings](http://code.google.com/p/pwa-technologies/downloads/detail?name=vid-url-timestamp.csv&can=2&q=) between each version id and the corresponding <URL, timestamp> pair can be downloaded.
+A [list of mappings](https://drive.google.com/open?id=0B9fSuJY2vxOETHZfSzBTUkk1eUk) between each version id and the corresponding <URL, timestamp> pair can be downloaded.
 
 
 # Evaluation
