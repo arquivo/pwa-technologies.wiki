@@ -34,7 +34,7 @@ Please contact miguel.costa (at) fccn.pt for further information.
 
 # Topics
 
-  * [Navigational topics.](hhttps://drive.google.com/open?id=0B9fSuJY2vxOENUVUZlB2SVZNdjg)
+  * [Navigational topics.](https://drive.google.com/open?id=0B9fSuJY2vxOENUVUZlB2SVZNdjg)
   * Infomational topics.
 
 
