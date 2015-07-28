@@ -35,7 +35,7 @@ Install PwaLucene:<br>
 Install PwaArchiveAccess:<br>
 </li><li><code>cd pwa-technologies/PwaArchive-access</code>
 </li><li><code>mvn install</code>
-</li><li><a href='https://code.google.com/p/pwa-technologies/wiki/ConfigureSearch?ts=1310028662&updated=ConfigureSearch'>configure</a>
+</li><li><a href='https://github.com/arquivo/pwa-technologies/wiki/ConfigureSearch'>configure</a>
 </li><li><code>mvn install (only if configuration was changed)</code></li></ul>
 
 The JAR and WAR files are available in:<br>
