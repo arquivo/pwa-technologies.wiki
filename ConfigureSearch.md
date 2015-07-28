@@ -65,7 +65,7 @@ Prepare a PostgreSQL database if _multiple_  is selected in the _collection.type
 ```
 
   * Install heritrix-1.12.1 because of libraries to extract meta-data:
-    * download [heritrix-1.12.1.zip](https://pwa-technologies.googlecode.com/files/heritrix-1.12.1.zip)
+    * download [heritrix-1.12.1.zip](https://drive.google.com/open?id=0B9fSuJY2vxOEeEhZeV9MXzdfWjQ)
     * unzip it to a _heritrixDirectory_ directory
     * export HERITRIX\_HOME=_heritrixDirectory_ (e.g. `/opt/searcher/heritrix-1.12.1`)
     * export WAYBACK\_HOME=_waybackDirectory_ (e.g. `/opt/searcher/pwa-technologies/PwaArchive-access/projects/wayback/wayback-webapp/target/wayback-1.2.1/WEB-INF/lib/`)
