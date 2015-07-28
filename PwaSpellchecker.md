@@ -10,7 +10,7 @@ The datasets (in Portuguese) used can be downloaded from http://www.linguateca.p
 # Compile
 
 Checkout PwaSpellchecker:
-  * `git clone https://github.com/arquivo/pwa-technologies.git
+  * `git clone https://github.com/arquivo/pwa-technologies.git`
 Install PwaSpellchecker:
   * `cd pwa-technologies/PwaSpellchecker`
   * `mvn install`
