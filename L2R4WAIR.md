@@ -37,18 +37,18 @@ We followed [LETOR](http://research.microsoft.com/en-us/um/beijing/projects/leto
 
 # Features
 
-Consult the complete [list of features](http://code.google.com/p/pwa-technologies/downloads/detail?name=featureList.pdf&can=2&q=).
+Consult the complete [list of features](https://drive.google.com/open?id=0B9fSuJY2vxOEZk9FUERQeDhMU2s).
 
 # Files
 
-Get the [files of the dataset](http://code.google.com/p/pwa-technologies/downloads/detail?name=l2rDataset.zip&can=2&q=) to research in Learning to Rank for WAIR.
+Get the [files of the dataset](https://drive.google.com/open?id=0B9fSuJY2vxOELURGank3amhUdjQ) to research in Learning to Rank for WAIR.
 This zip file contains the following files:
 
   * fold1 to fold5 : all folders of the dataset with the raw scores of features.
   * fold1.normalized to fold5.normalized : all folders of the dataset with the normalized scores of features.
   * qrels.fold1 to qrels.fold5: all qrels of the dataset partitioned by folder.
 
-A [list of mappings](http://code.google.com/p/pwa-technologies/downloads/detail?name=vid-url-timestamp.csv&can=2&q=) between each version id and the corresponding <URL, timestamp> pair can be used to create more features.
+A [list of mappings](https://drive.google.com/open?id=0B9fSuJY2vxOETHZfSzBTUkk1eUk) between each version id and the corresponding <URL, timestamp> pair can be used to create more features.
 
 # Evaluation
 
@@ -56,4 +56,4 @@ Results can be computed with the [trec\_eval](http://trec.nist.gov/trec_eval/) t
 
 # Other Issues
 
-If you have any questions or suggestions, please kindly contact miguel.costa (at) fccn.pt.
+If you have any questions or suggestions, please kindly contact migcosta (at) gmail.com.
