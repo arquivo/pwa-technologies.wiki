@@ -1,4 +1,4 @@
-# 2015.0?.?? (r4 (on Google Code)??)
+# 2015.08.03 
 
   * Consistency between PWA and Opensearch.
   * Change URL search results page to provide version dates with links to archived pages using URLs following the Wayback syntax.
