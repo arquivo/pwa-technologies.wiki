@@ -103,6 +103,11 @@ echo -e "Blacklist\n$(date)" >>time;java -classpath ${SCRIPTS_DIR}/pwalucene-1.0
  http://hostname:8080/wayback/wayback 30 0 -1 errors.urls >lixo1 2>lixo2 ;date>>time 
 ```
 
+Remove auxiliary data structures after indexing namely;
+index-* (free local space)
+
+indexes/ (free local space) 
+
 Indexing Finished.
 
 
