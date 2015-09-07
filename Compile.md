@@ -37,8 +37,8 @@ Install PwaLucene:<br>
 Install PwaArchiveAccess:<br>
 </li><li><code>cd pwa-technologies/PwaArchive-access</code>
 </li><li><code>mvn install</code>
-</li><li><a href='https://github.com/arquivo/pwa-technologies/wiki/ConfigureSearch'>configure</a>
-</li><li><code>mvn install (only if configuration was changed)</code></li></ul>
+</li><li><a href='https://github.com/arquivo/pwa-technologies/wiki/ConfigureSearch'>configure (only if you need to change the default configuration)</a>
+</li><li><code>mvn install</code></li></ul>
 
 The JAR and WAR files are available in:<br>
 <ul><li><code>pwa-technologies/PwaArchive-access/projects/nutchwax/nutchwax-job/target/nutchwax-job-0.11.0-SNAPSHOT.jar</code>
