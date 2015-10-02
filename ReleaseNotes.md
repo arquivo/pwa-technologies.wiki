@@ -1,4 +1,4 @@
-# Migrated from Google Code. Use the release page (https://github.com/arquivo/pwa-technologies/releases)
+# Migrated from Google Code.[Use the release page](https://github.com/arquivo/pwa-technologies/releases)
 
 # 2015.08.03 
 
