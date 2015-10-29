@@ -30,10 +30,13 @@ The Query only supports full-text search.
   * http://arquivo.pt/opensearch?query=test&hitsPerPage=10&dtstart=2000-01-01T16:39:57Z&dtend=2003-01-03T23:39:57Z
 
 ## Advanced parameters:
-
+* query={search terms} : query terms. (Convert the character string into a sequence of bytes using the UTF-8 encoding)
+* start = {page start}
+* hitsPerPage = {items per page}
 ### Examples of queries:
 
-
+http://arquivo.pt/nutchwax/opensearch?query=exacturlexpand%3Ahttp%3A%2F%2Fwww.sapo.pt%2F%0D%0A
+http://arquivo.pt/nutchwax/opensearch?query=exacturlexpand%3Ahttp%3A%2F%2Fwww.sapo.pt%2F%0D%0A&hitsPerPage=10000&start=0&hitsPerDup=10000
 
 
 
