@@ -16,17 +16,23 @@ The `OpenSearch Description Document` at http://arquivo.pt/opensearch.jsp descri
 The `OpenSearch URL` must contain the query and search parameters.
 The Query only supports full-text search.
 
-## Parameters:
+## Basic parameters:
   * query={search terms} : query terms. (required)
   * hitsPerPage={1 to 100} : maximum number of results requested. (optional)
   * dtstart={} & dtend={}: start and end dates to restrict search. It follows the [RFC-3339 - Date and Time on the Internet: Timestamps](http://www.ietf.org/rfc/rfc3339.txt). Both dates must be set. (optional)
 
-## Examples of queries:
+### Examples of queries:
 
   * http://arquivo.pt/opensearch?query=test
   * http://arquivo.pt/opensearch?query=test&hitsPerPage=100
   * http://arquivo.pt/opensearch?query=test&hitsPerPage=10&dtstart=2000-01-01T16:39:57-00:00&dtend=2003-01-03T23:39:57-00:00
   * http://arquivo.pt/opensearch?query=test&hitsPerPage=10&dtstart=2000-01-01T16:39:57Z&dtend=2003-01-03T23:39:57Z
+
+## Advanced parameters:
+
+### Examples of queries:
+
+
 
 See the URL syntax at http://www.opensearch.org/Specifications/OpenSearch/1.1/Draft_5#OpenSearch_URL_template_syntax for more information.
 
