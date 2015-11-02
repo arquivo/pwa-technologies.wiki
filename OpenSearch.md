@@ -33,6 +33,8 @@ The Query only supports full-text search.
 * query={search terms} : query terms. (Convert the character string into a sequence of bytes using the UTF-8 encoding)
 * start = {page start}
 * hitsPerPage = {items per page}
+* exacturl = {add search with and witout www variations }
+* exactexpandurl = {expand exacturl search with url variations (i.e. sapo.pt/index.html, sapo.pt/index.php, etc.)}
 ### Examples of queries:
 
 http://arquivo.pt/nutchwax/opensearch?query=exacturlexpand%3Ahttp%3A%2F%2Fwww.sapo.pt%2F%0D%0A
