@@ -19,7 +19,7 @@ The Query only supports full-text search.
 
 ## Basic parameters:
   * query={search terms} : query terms. (required)
-  * hitsPerPage={1 to 100} : maximum number of results requested. (optional)
+  * hitsPerPage={number} : maximum number of results requested. (optional )
   * dtstart={} & dtend={}: start and end dates to restrict search. It follows the [RFC-3339 - Date and Time on the Internet: Timestamps](http://www.ietf.org/rfc/rfc3339.txt). Both dates must be set. (optional)
 
 ### Examples of queries:
