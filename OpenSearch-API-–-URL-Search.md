@@ -9,14 +9,14 @@ e.g. **closestdate:**20151022163016
 
 To make an **URL OpenSearch** search it is required the use of **one** of the following **2** parameters:
 
-    exacturl: URL (searches for the URL with and without a / at the end, and with and without www)
+* exacturl: URL (searches for the URL with and without a / at the end, and with and without www)
      e.g.  exacturl:publico.pt → search for all the versions of:
         http://publico.pt 
         http://publico.pt/ 
         http://www.publico.pt
         http://www.publico.pt/
 
-    exacturlexpand: URL (searches for the url with and without a / at the end; with, without www; and expands the URL to search for /index.html , /index.htm , /index.shtml , /default.html, /default.htm, /index.php, /index.asp, /index.aspx and /index.jsp)
+* exacturlexpand: URL (searches for the url with and without a / at the end; with, without www; and expands the URL to search for /index.html , /index.htm , /index.shtml , /default.html, /default.htm, /index.php, /index.asp, /index.aspx and /index.jsp)
     e.g.  exacturlexpand:publico.pt → search for all the versions of:
 	  http://www.publico.pt
 	  http://publico.pt
@@ -38,7 +38,8 @@ To make an **URL OpenSearch** search it is required the use of **one** of the fo
   	  http://www.publico.pt/index.php
   	  http://www.publico.pt/index.asp
   	  http://www.publico.pt/index.aspx
-  	  http://www.publico.pt/index.jsp    
+  	  http://www.publico.pt/index.jsp  
+  
 **hitsPerPage**: numberofResults (**optional** parameter, maximum number of results to display, the **default** is **10**)
 
 e.g. **hitsPerPage:**10
