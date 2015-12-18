@@ -2,9 +2,11 @@ The OpenSearch URL must contain the query parameter:   http://arquivo.pt/opensea
 
 #Request Parameters:
 **date**: beginTimestamp-endTimestamp (**optional** parameter, contains 2 timestamps in this 14 digit format)  
-e.g. **date**:19960101000000-20151022163016 . In the previous example we are requiring that the URL was captured between 01 January 1996 at 00 hours 00 minutes and 00 seconds; and 22 October 2015 at 16 hours 30 minutes and 16 seconds.
+e.g. **date**:19960101000000-20151022163016 .  
+In the previous example we are requiring that the URL was captured between 01 January 1996 at 00 hours 00 minutes and 00 seconds; and 22 October 2015 at 16 hours 30 minutes and 16 seconds.
 
-**closestdate**: Timestamp (**optional** parameter, Timestamp in 14 digit format. Use this parameter if you want to list the version whose date is closest to the requested timestamp of an URL, for each of the collections.  
+**closestdate**: Timestamp (**optional** parameter, Timestamp in 14 digit format.)  
+Use this parameter if you want to list the version whose date is closest to the requested timestamp of an URL, for each of the collections.  
 e.g. **closestdate:**20151022163016
 
 To make an **URL OpenSearch** search it is required the use of **one** of the following **2** parameters:
@@ -40,20 +42,16 @@ e.g.  **exacturlexpand**:[publico.pt](http://publico.pt) → search for all the 
     * http://www.publico.pt/index.aspx
     * http://www.publico.pt/index.jsp  
   
-**hitsPerPage**: numberofResults (**optional** parameter, maximum number of results to display, the **default** is **10**)
-
+**hitsPerPage**: numberofResults (**optional** parameter, maximum number of results to display, the **default** is **10**)  
 e.g. **hitsPerPage:**10
 
-**start:**startIndex (**optional** parameter,position of the first result to display, the **default** is **0**)
-
+**start:**startIndex (**optional** parameter,position of the first result to display, the **default** is **0**)  
 e.g. **start:0**
 
-**dedupField=**fieldtoDedup (**optional** parameter, choose the parameter which you want to limit the maximum number of results, the default is site).
-
+**dedupField=**fieldtoDedup (**optional** parameter, choose the parameter which you want to limit the maximum number of results, the **default** is **site**).  
 e.g.  **dedupField=**site
 
-**hitsPerDup=**2 (**optional** parameter, maximum number of duplicates of dedupField, the **default** is **2** ).
-
+**hitsPerDup=**2 (**optional** parameter, maximum number of duplicates of dedupField, the **default** is **2** ).  
 e.g. hitsPerDup=2
 
 waybackQuery=true (optional parameter, if waybackQuery=true, a more detailed response will be given which will include the following extra response parameters: pwa:segment ; pwa:date (in epoch date format) ; pwa:encoding; pwa:collection)
