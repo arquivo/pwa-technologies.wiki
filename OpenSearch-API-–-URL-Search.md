@@ -67,24 +67,24 @@ http://arquivo.pt/opensearch?query=closestdate:20141121162807+exacturlexpand:htt
 In the previous URL, we are searching the expanded closest version of the URL http://europa.eu starting from the 5th result, with a maximum of 10 results, and maximum of 10 000 duplicated sites.
 
 #Response Parameters
-&lt;opensearch:totalResults&gt; Total number of results that exist for the URL
-&lt;opensearch:startIndex&gt; Number of the index of the first hit result that is presented
-&lt;opensearch:itemsPerPage&gt; Maximum number of results to present
+**&lt;opensearch:totalResults&gt;** Total number of results that exist for the URL  
+**&lt;opensearch:startIndex&gt;** Number of the index of the first hit result that is presented  
+**&lt;opensearch:itemsPerPage&gt;** Maximum number of results to present  
 
-&lt;item&gt; - Each item is an entire HIT result and contains the following parameters:
- * &lt;title&gt; Original title of the archived Web page
- * &lt;source&gt; ?
- * &lt;link&gt; Wayback URL to access the archived Web page
- * &lt;pwa:id&gt; Document Id
- * &lt;pwa:index&gt; Collection Id
- * &lt;pwa:arcname&gt; Name of the arc file
- * &lt;pwa:arcoffset&gt; Offset of the arc file
- * &lt;pwa:segment&gt; ?
- * &lt;pwa:digest&gt; Digest of the Document
- * &lt;pwa:tstamp&gt; Timestamp of the Document in the 14 digit format
- * &lt;pwa:date&gt; Date in Epoch format
- * &lt;pwa:encoding&gt; Encoding of the Document
- * &lt;pwa:collection&gt; Name of the Collection
- * &lt;pwa:contentLength&gt; Length of the Content of the Document
- * &lt;pwa:primaryType&gt; Primary Type of the Mime Type of the Document
- * &lt;pwa:subType&gt; Sub Type of the Mime Type of the Document
+**&lt;item&gt;** - Each itHITis an entire Hit result and contains the following parameters:
+ * **&lt;title&gt;** Original title of the archived Web page
+ * **&lt;source&gt;** ?
+ * **&lt;link&gt;** Wayback URL to access the archived Web page
+ * **&lt;pwa:id&gt;** Document Id
+ * **&lt;pwa:index&gt;** Collection Id
+ * **&lt;pwa:arcname&gt;** Name of the arc file
+ * **&lt;pwa:arcoffset&gt;** Offset of the arc file
+ * **&lt;pwa:segment&gt;** ?
+ * **&lt;pwa:digest&gt; Digest of the Document**
+ * **&lt;pwa:tstamp&gt;** Timestamp of the Document in the 14 digit format
+ * **&lt;pwa:date&gt;** Date in Epoch format
+ * **&lt;pwa:encoding&gt;** Encoding of the Document
+ * **&lt;pwa:collection&gt;** Name of the Collection
+ * **&lt;pwa:contentLength&gt;** Length of the Content of the Document
+ * **&lt;pwa:primaryType&gt;** Primary Type of the Mime Type of the Document
+ * **&lt;pwa:subType&gt;** Sub Type of the Mime Type of the Document
