@@ -51,7 +51,7 @@ e.g. **start:0**
 **dedupField=**fieldtoDedup (**optional** parameter, choose the parameter which you want to limit the maximum number of results, the **default** is **site**).  
 e.g.  **dedupField=**site
 
-**hitsPerDup=**2 (**optional** parameter, maximum number of duplicates of dedupField, the **default** is **2** ).  
+**hitsPerDup=**numberofDuplicateHits (**optional** parameter, maximum number of duplicates of dedupField, the **default** is **2** ).  
 e.g. hitsPerDup=2
 
 waybackQuery=true (optional parameter, if waybackQuery=true, a more detailed response will be given which will include the following extra response parameters: pwa:segment ; pwa:date (in epoch date format) ; pwa:encoding; pwa:collection)
