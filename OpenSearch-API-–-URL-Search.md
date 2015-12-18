@@ -1,0 +1,1 @@
+The OpenSearch URL must contain the query parameter:   http://arquivo.pt/opensearch?query=
