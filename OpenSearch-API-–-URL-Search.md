@@ -1,23 +1,23 @@
 The OpenSearch URL must contain the query parameter:   http://arquivo.pt/opensearch?query=
 
 #Request Parameters:
-**date**: beginTimestamp-endTimestamp (**optional** parameter, contains 2 timestamps in this 14 digit format) 
-e.g. date:19960101000000-20151022163016 . In the previous example we are requiring that the URL was captured between 01 January 1996 at 00 hours 00 minutes and 00 seconds; and 22 October 2015 at 16 hours 30 minutes and 16 seconds.
+**date**: beginTimestamp-endTimestamp (**optional** parameter, contains 2 timestamps in this 14 digit format)  
+e.g. **date**:19960101000000-20151022163016 . In the previous example we are requiring that the URL was captured between 01 January 1996 at 00 hours 00 minutes and 00 seconds; and 22 October 2015 at 16 hours 30 minutes and 16 seconds.
 
-**closestdate**: Timestamp (**optional** parameter, Timestamp in 14 digit format. Use this parameter if you want to list the version whose date is closest to the requested timestamp of an URL, for each of the collections. 
+**closestdate**: Timestamp (**optional** parameter, Timestamp in 14 digit format. Use this parameter if you want to list the version whose date is closest to the requested timestamp of an URL, for each of the collections.  
 e.g. **closestdate:**20151022163016
 
 To make an **URL OpenSearch** search it is required the use of **one** of the following **2** parameters:
 
-* **exacturl**: URL (searches for the URL with and without a / at the end, and with and without www)
-     e.g.  exacturl:publico.pt → search for all the versions of:
-        http://publico.pt 
-        http://publico.pt/ 
-        http://www.publico.pt
-        http://www.publico.pt/
+* **exacturl**: URL (searches for the URL with and without a / at the end, and with and without www)  
+e.g.  exacturl:publico.pt → search for all the versions of:
+  * http://publico.pt  
+  * http://publico.pt/  
+  * http://www.publico.pt  
+  * http://www.publico.pt/  
 
-* **exacturlexpand**: URL (searches for the url with and without a / at the end; with, without www; and expands the URL to search for /index.html , /index.htm , /index.shtml , /default.html, /default.htm, /index.php, /index.asp, /index.aspx and /index.jsp)
-  e.g.  exacturlexpand:publico.pt → search for all the versions of:
+* **exacturlexpand**: URL (searches for the url with and without a / at the end; with, without www; and expands the URL to search for /index.html , /index.htm , /index.shtml , /default.html, /default.htm, /index.php, /index.asp, /index.aspx and /index.jsp)  
+e.g.  exacturlexpand:publico.pt → search for all the versions of:
 	  http://www.publico.pt
 	  http://publico.pt
 	  http://publico.pt/
