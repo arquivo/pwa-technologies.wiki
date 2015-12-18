@@ -72,7 +72,7 @@ In the previous URL, we are searching the expanded closest version of the URL ht
 **&lt;opensearch:itemsPerPage&gt;** Maximum number of results to present  
 
 **&lt;item&gt;** - Each item is an entire Hit result and contains the following parameters:
- * **&lt;title&gt;** Original title of the archived Web page
+ * **&lt;title&gt;** Title of the Document
  * **&lt;source&gt;** ?
  * **&lt;link&gt;** Wayback URL to access the archived Web page
  * **&lt;pwa:id&gt;** Document Id
