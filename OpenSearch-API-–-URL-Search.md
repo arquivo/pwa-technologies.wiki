@@ -40,15 +40,19 @@ To make an **URL OpenSearch** search it is required the use of **one** of the fo
   	  http://www.publico.pt/index.aspx
   	  http://www.publico.pt/index.jsp    
 **hitsPerPage**: numberofResults (**optional** parameter, maximum number of results to display, the **default** is **10**)
+
 e.g. **hitsPerPage:**10
 
 **start:**startIndex (**optional** parameter,position of the first result to display, the **default** is **0**)
+
 e.g. **start:0**
 
 **dedupField=**fieldtoDedup (**optional** parameter, choose the parameter which you want to limit the maximum number of results, the default is site).
+
 e.g.  **dedupField=**site
 
 **hitsPerDup=**2 (**optional** parameter, maximum number of duplicates of dedupField, the **default** is **2** ).
+
 e.g. hitsPerDup=2
 
 waybackQuery=true (optional parameter, if waybackQuery=true, a more detailed response will be given which will include the following extra response parameters: pwa:segment ; pwa:date (in epoch date format) ; pwa:encoding; pwa:collection)
