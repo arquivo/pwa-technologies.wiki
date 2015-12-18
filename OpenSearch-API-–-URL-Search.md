@@ -52,6 +52,6 @@ e.g. **start:0**
 e.g.  **dedupField=**site
 
 **hitsPerDup=**numberofDuplicateHits (**optional** parameter, maximum number of duplicates of dedupField, the **default** is **2** ).  
-e.g. hitsPerDup=2
+e.g. **hitsPerDup**=2
 
-waybackQuery=true (optional parameter, if waybackQuery=true, a more detailed response will be given which will include the following extra response parameters: pwa:segment ; pwa:date (in epoch date format) ; pwa:encoding; pwa:collection)
+**waybackQuery=**true (optional parameter, if **waybackQuery=true**, a more detailed response will be given which will include the following extra response parameters: **pwa:segment** ; **pwa:date** (in epoch date format) ; **pwa:encoding;** **pwa:collection**)
