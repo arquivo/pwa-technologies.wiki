@@ -88,3 +88,77 @@ In the previous URL, we are searching the expanded closest version of the URL ht
  * **&lt;pwa:contentLength&gt;** Length of the Content of the Document
  * **&lt;pwa:primaryType&gt;** Primary Type of the Mime Type of the Document
  * **&lt;pwa:subType&gt;** Sub Type of the Mime Type of the Document
+
+#Example of a Detailed Response
+`<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<rss xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:pwa="http://arquivo.pt/opensearchrss/1.0/" xmlns:time="http://a9.com/-/opensearch/extensions/time/1.0/" version="2.0">
+<channel>
+<title>PWA Search Engine</title>
+<description>PWA search results for query: closestdate:20141121162807 exacturl:NWWD5YIRDRQE65XZNWCTA6KXNA exacturl:75UKKR6LAREDSZ4NBKDXATCKAU</description>
+<link>http://archive.pt</link>
+<opensearch:totalResults>33</opensearch:totalResults>
+<opensearch:startIndex>5</opensearch:startIndex>
+<opensearch:itemsPerPage>3</opensearch:itemsPerPage>
+<opensearch:Query role="request" searchTerms="closestdate:20141121162807 exacturl:NWWD5YIRDRQE65XZNWCTA6KXNA exacturl:75UKKR6LAREDSZ4NBKDXATCKAU" startPage="1"/>
+<item>
+<title>Google</title>
+<source url="http://www.google.pt/">Original URL of Google</source>
+<link>http://arquivo.pt/wayback/20120122183820/http://www.google.pt/</link>
+<pwa:id>785</pwa:id>
+<pwa:index>9</pwa:index>
+<pwa:arcname>IAH-20120122115551-03657-p13.arquivo.pt</pwa:arcname>
+<pwa:arcoffset>90721970</pwa:arcoffset>
+<pwa:segment>20121102194309-AWP12</pwa:segment>
+<pwa:digest>9886a6fd4f9c2a47e9ea9e3eeb9df969</pwa:digest>
+<pwa:tstamp>20120122121523000</pwa:tstamp>
+<pwa:date>1327234523</pwa:date>
+<pwa:encoding>windows-1252</pwa:encoding>
+<pwa:collection>AWP12</pwa:collection>
+<pwa:arcname>IAH-20120122115551-03657-p13.arquivo.pt</pwa:arcname>
+<pwa:arcoffset>90721970</pwa:arcoffset>
+<pwa:contentLength>10817</pwa:contentLength>
+<pwa:primaryType>text</pwa:primaryType>
+<pwa:subType>html</pwa:subType>
+</item>
+<item>
+<title>Google</title>
+<source url="http://www.google.pt/">Original URL of Google</source>
+<link>http://arquivo.pt/wayback/20110622063800/http://www.google.pt/</link>
+<pwa:id>1234</pwa:id>
+<pwa:index>10</pwa:index>
+<pwa:arcname>IAH-20110621183318-00060-p13.arquivo.pt</pwa:arcname>
+<pwa:arcoffset>64653758</pwa:arcoffset>
+<pwa:segment>20120822134819-EAWP2</pwa:segment>
+<pwa:digest>b9c88c44e8aae15f8acb6aa0a65551fd</pwa:digest>
+<pwa:tstamp>20110621185842000</pwa:tstamp>
+<pwa:date>1308682722</pwa:date>
+<pwa:encoding>windows-1252</pwa:encoding>
+<pwa:collection>EAWP2</pwa:collection>
+<pwa:arcname>IAH-20110621183318-00060-p13.arquivo.pt</pwa:arcname>
+<pwa:arcoffset>64653758</pwa:arcoffset>
+<pwa:contentLength>10244</pwa:contentLength>
+<pwa:primaryType>text</pwa:primaryType>
+<pwa:subType>html</pwa:subType>
+</item>
+<item>
+<title>Google</title>
+<source url="http://www.google.pt/">Original URL of Google</source>
+<link>http://arquivo.pt/wayback/20110401022220/http://www.google.pt/</link>
+<pwa:id>20381</pwa:id>
+<pwa:index>11</pwa:index>
+<pwa:arcname>IAH-20110331221911-00050-p12.arquivo.pt</pwa:arcname>
+<pwa:arcoffset>4215736</pwa:arcoffset>
+<pwa:segment>20120102152838-FAWP4</pwa:segment>
+<pwa:digest>21b237a09e2972257bb20db10370e0a5</pwa:digest>
+<pwa:tstamp>20110331222914000</pwa:tstamp>
+<pwa:date>1301610554</pwa:date>
+<pwa:encoding>windows-1252</pwa:encoding>
+<pwa:collection>FAWP420110331</pwa:collection>
+<pwa:arcname>IAH-20110331221911-00050-p12.arquivo.pt</pwa:arcname>
+<pwa:arcoffset>4215736</pwa:arcoffset>
+<pwa:contentLength>9507</pwa:contentLength>
+<pwa:primaryType>text</pwa:primaryType>
+<pwa:subType>html</pwa:subType>
+</item>
+</channel>
+</rss>`
