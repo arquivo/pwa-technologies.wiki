@@ -42,7 +42,7 @@ Parameter to sort, and sort order.
 **sort**=parameterToSort&**reverse**=boolean  
   
 ###Example  
-**sort**=date&**reverse**=true
+**sort**=date&**reverse**=true  
 In the previous example the results are sorted by date, from the newest result, to the oldest one
 
 ##hitsPerPage (**optional**)  
