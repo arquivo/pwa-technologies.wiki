@@ -3,15 +3,25 @@ The OpenSearch full-text search must contain the query parameter:   **http://arq
 # Request Parameters:
 
 ##dtstart&dtend (optional)
-Start and end dates to restrict search. It follows the RFC-3339 - Date and Time on the Internet: Timestamps. Both dates must be set.
+Start and end dates to restrict search. It follows the [RFC-3339 - Date and Time on the Internet: Timestamps](http://www.ietf.org/rfc/rfc3339.txt).  
+Both dates must be set.  
+
 ###Format
 **dtstart=**beginDate&**dtend=**endDate
 
 ###Example
-dtstart=beginDate&dtend=endDate
+**dtstart**=2000-01-01T16:39:57-00:00&**dtend**=2003-01-03T23:39:57-00:00  
+In the previous example we are searching for results between 1 January 2000 at 16 hours, 39 minutes and 57 seconds, and 3 January 2003 at 23 hours, 39 minutes and 57 seconds.
 
-dtstart={} & dtend={}: start and end dates to restrict search. It follows the [RFC-3339 - Date and Time on the Internet: Timestamps](http://www.ietf.org/rfc/rfc3339.txt). Both dates must be set. (optional)
+## date (**optional**)
+Search results between 2 dates. The dates are represented in 14 digit format.  
 
+### Format
+**date:**beginTimestamp-endTimestamp  
+ 
+### Example
+**date**:19960101000000-20151022163016    
+In the previous example we are requiring that results captured between 01 January 1996 at 00 hours 00 minutes and 00 seconds; and 22 October 2015 at 16 hours 30 minutes and 16 seconds.
 ##hitsPerPage (**optional**)  
 Maximum number of results to display, the **default** is **10**
 ###Format
@@ -34,8 +44,8 @@ The **dedupField** is the parameter that will be limited to a maximum number of 
 **dedupField**=fieldtoDedup&**hitsPerDup**=numberofDuplicateHits  
 
 ###Example  
-**dedupField**=site&**hitsPerDup**=10000  
-In the previous example there is a request for a maximum of 10000 versions of the same URL.
+**dedupField**=site&**hitsPerDup**=2  
+In the previous example there is a request for the results to have a maximum of 2 versions of the same URL.
 
 #Examples of Requests: 
 http://arquivo.pt/opensearch?query=date:19960101000000-20151022163016+exacturlexpand:http://publico.pt/&hitsPerPage=10000&start=0&dedupField=site&hitsPerDup=10000&hitsPerSite=10000&waybackQuery=true
