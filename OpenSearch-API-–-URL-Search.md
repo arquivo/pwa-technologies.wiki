@@ -2,7 +2,7 @@ The OpenSearch URL must contain the query parameter:   http://arquivo.pt/opensea
 
 # Request Parameters:
 
-## date
+# date
 
 ### Format
 beginTimestamp-endTimestamp (**optional** parameter, contains 2 timestamps in this 14 digit format)  
