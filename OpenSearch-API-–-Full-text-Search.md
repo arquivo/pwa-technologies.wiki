@@ -2,6 +2,16 @@ The OpenSearch full-text search must contain the query parameter:   **http://arq
 
 # Request Parameters:
 
+##dtstart&dtend (optional)
+Start and end dates to restrict search. It follows the RFC-3339 - Date and Time on the Internet: Timestamps. Both dates must be set.
+###Format
+**dtstart=**beginDate&**dtend=**endDate
+
+###Example
+dtstart=beginDate&dtend=endDate
+
+dtstart={} & dtend={}: start and end dates to restrict search. It follows the [RFC-3339 - Date and Time on the Internet: Timestamps](http://www.ietf.org/rfc/rfc3339.txt). Both dates must be set. (optional)
+
 ##hitsPerPage (**optional**)  
 Maximum number of results to display, the **default** is **10**
 ###Format
