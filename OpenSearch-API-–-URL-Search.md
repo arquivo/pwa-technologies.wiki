@@ -56,7 +56,7 @@ e.g. **hitsPerDup**=2
 
 **waybackQuery=**true (optional parameter, if **waybackQuery=true**, a more detailed response will be given which will include the following extra response parameters: **pwa:segment** ; **pwa:date** (in epoch date format) ; **pwa:encoding;** **pwa:collection**)
 
-#Examples of Complete Requests : 
+#Examples of Requests: 
 http://arquivo.pt/opensearch?query=date:19960101000000-20151022163016+exacturlexpand:http://publico.pt/&hitsPerPage=10000&start=0&dedupField=site&hitsPerDup=10000&hitsPerSite=10000&waybackQuery=true
 
 In the previous URL, we are searching for the expanded and detailed list of all the versions of the URL http://publico.pt/, with a maximum of 10 000 results, starting from the first result, with a maximum of 10 000 duplicated sites.
