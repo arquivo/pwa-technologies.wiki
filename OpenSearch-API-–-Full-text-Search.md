@@ -22,6 +22,19 @@ Search results between 2 dates. The dates are represented in 14 digit format.
 ### Example
 **date**:19960101000000-20151022163016    
 In the previous example we are requiring that results captured between 01 January 1996 at 00 hours 00 minutes and 00 seconds; and 22 October 2015 at 16 hours 30 minutes and 16 seconds.
+
+##type (**optional**)
+Mime type of the results  
+  
+###Format  
+**type**:mimeType  
+  
+###Examples  
+* type:png
+* type:image/jpeg
+* type:jpeg
+* type:pdf
+
 ##hitsPerPage (**optional**)  
 Maximum number of results to display, the **default** is **10**
 ###Format
