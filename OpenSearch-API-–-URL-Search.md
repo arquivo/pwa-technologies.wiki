@@ -1,7 +1,13 @@
 The OpenSearch URL must contain the query parameter:   http://arquivo.pt/opensearch?query=
 
 #Request Parameters:
-**date**: beginTimestamp-endTimestamp (**optional** parameter, contains 2 timestamps in this 14 digit format)  
+
+##date
+
+###Format
+beginTimestamp-endTimestamp (**optional** parameter, contains 2 timestamps in this 14 digit format)  
+
+###Example
 e.g. **date**:19960101000000-20151022163016 .  
 In the previous example we are requiring that the URL was captured between 01 January 1996 at 00 hours 00 minutes and 00 seconds; and 22 October 2015 at 16 hours 30 minutes and 16 seconds.
 
