@@ -80,7 +80,7 @@ In the previous URL, we are searching the expanded closest version of the URL ht
  * **&lt;pwa:arcname&gt;** Name of the arc file
  * **&lt;pwa:arcoffset&gt;** Offset of the arc file
  * **&lt;pwa:segment&gt;** ?
- * **&lt;pwa:digest&gt; Digest of the Document**
+ * **&lt;pwa:digest&gt;** Digest of the Document
  * **&lt;pwa:tstamp&gt;** Timestamp of the Document in the 14 digit format
  * **&lt;pwa:date&gt;** Date in Epoch format
  * **&lt;pwa:encoding&gt;** Encoding of the Document
