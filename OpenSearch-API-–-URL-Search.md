@@ -1,4 +1,4 @@
-The OpenSearch URL must contain the query parameter:   http://arquivo.pt/opensearch?query=
+The OpenSearch URL must contain the query parameter:   **http://arquivo.pt/opensearch?query=**
 
 # Request Parameters:
 
@@ -14,12 +14,12 @@ Search versions of a URL between 2 dates. The dates are represented in 14 digit 
 In the previous example we are requiring that the URL was captured between 01 January 1996 at 00 hours 00 minutes and 00 seconds; and 22 October 2015 at 16 hours 30 minutes and 16 seconds.
 
 ## closestdate (**optional**)
-For each collection, lists the version whose date is closest to the requested date (in 14 digit format) of an URL.
+For each collection, lists the version of an URL whose date is closest to the requested date (in 14 digit format).
 
-##Format
+###Format
 **closestdate:**timestamp
 
-##Example   
+###Example   
 **closestdate:**20151022163016
 
 To make an **URL OpenSearch** search it is required the use of **exacturl** or **exacturlexpand**:
@@ -28,54 +28,81 @@ To make an **URL OpenSearch** search it is required the use of **exacturl** or *
 
 Search for the versions of a URL with and without a **/** at the end, and with and without **www**
 
-##Format
+###Format
 **exacturl**: URL  
 
-##Example  
-**exacturl:**[publico.pt](http://publico.pt)
-In this example there is a search for all the versions of the following urls:  
+###Example  
+**exacturl:**[publico.pt](http://publico.pt)  
+In this example there is a search for all the versions of the following urls:
 * http://publico.pt
 * http://publico.pt/
 * http://www.publico.pt
 * http://www.publico.pt/
 
-* **exacturlexpand**: URL (searches for the url with and without a / at the end; with, without www; and expands the URL to search for /index.html , /index.htm , /index.shtml , /default.html, /default.htm, /index.php, /index.asp, /index.aspx and /index.jsp)  
-e.g.  **exacturlexpand**:[publico.pt](http://publico.pt) → search for all the versions of:  
-    * http://www.publico.pt
-    * http://publico.pt
-    * http://publico.pt/
-    * http://publico.pt/index.html
-    * http://publico.pt/index.htm
-    * http://publico.pt/index.shtml
-    * http://publico.pt/default.html
-    * http://publico.pt/default.htm
-    * http://publico.pt/index.php
-    * http://publico.pt/index.asp
-    * http://publico.pt/index.aspx
-    * http://publico.pt/index.jsp
-    * http://www.publico.pt/index.html
-    * http://www.publico.pt/index.htm
-    * http://www.publico.pt/index.shtml
-    * http://www.publico.pt/default.html
-    * http://www.publico.pt/default.htm
-    * http://www.publico.pt/index.php
-    * http://www.publico.pt/index.asp
-    * http://www.publico.pt/index.aspx
-    * http://www.publico.pt/index.jsp  
-  
-**hitsPerPage**: numberofResults (**optional** parameter, maximum number of results to display, the **default** is **10**)  
-e.g. **hitsPerPage:**10
+## exacturlexpand   
 
-**start:**startIndex (**optional** parameter,position of the first result to display, the **default** is **0**)  
-e.g. **start:0**
+Search for the versions of a URL with and without a **/** at the end, and with and without **www**, and expands the URL to search for **/index.html** , **/index.htm** , **/index.shtml** , **/default.html**, **/default.htm**, **/index.php**, **/index.asp**, **/index.aspx** and **/index.jsp**  
 
-**dedupField=**fieldtoDedup (**optional** parameter, choose the parameter which you want to limit the maximum number of results, the **default** is **site**).  
-e.g.  **dedupField=**site
+###Format
+**exacturlexpand**: URL  
 
-**hitsPerDup=**numberofDuplicateHits (**optional** parameter, maximum number of duplicates of dedupField, the **default** is **2** ).  
-e.g. **hitsPerDup**=2
+###Example
+**exacturlexpand**:[publico.pt](http://publico.pt)  
+In this example there is a search for all the versions of the following urls:
+* http://www.publico.pt
+* http://publico.pt
+* http://publico.pt/
+* http://publico.pt/index.html
+* http://publico.pt/index.htm
+* http://publico.pt/index.shtml
+* http://publico.pt/default.html
+* http://publico.pt/default.htm
+* http://publico.pt/index.php
+* http://publico.pt/index.asp
+* http://publico.pt/index.aspx
+* http://publico.pt/index.jsp
+* http://www.publico.pt/index.html
+* http://www.publico.pt/index.htm
+* http://www.publico.pt/index.shtml
+* http://www.publico.pt/default.html
+* http://www.publico.pt/default.htm
+* http://www.publico.pt/index.php
+* http://www.publico.pt/index.asp
+* http://www.publico.pt/index.aspx
+* http://www.publico.pt/index.jsp  
 
-**waybackQuery=**true (optional parameter, if **waybackQuery=true**, a more detailed response will be given which will include the following extra response parameters: **pwa:segment** ; **pwa:date** (in epoch date format) ; **pwa:encoding;** **pwa:collection**)
+##hitsPerPage (**optional**)  
+Maximum number of results to display, the **default** is **10**
+###Format
+**hitsPerPage**: numberofResults  
+###Example  
+**hitsPerPage:**10
+
+##start (**optional**)  
+Position of the first result to display, the **default** is **0**  
+###Format
+**start:**startIndex  
+###Example
+**start:0**
+
+##dedupField & hitsPerDup (**optional**)
+
+The **dedupField** is the parameter that will be limited to a maximum number of repeated results equal to the specified **hitsPerDup**. The default **dedupField** is the **site**, and the **default** **hitsPerDup** is **2**.
+
+###Format
+**dedupField**=fieldtoDedup&**hitsPerDup**=numberofDuplicateHits  
+
+###Example  
+**dedupField**=site&**hitsPerDup**=10000  
+In the previous example there is a request for a maximum of 10000 versions of the same URL.
+
+##WaybackQuery (optional)  
+Boolean parameter, that if equals to **true**, a more detailed output will be given which will include the following extra response paremeters:
+ * **pwa:segment**
+ * **pwa:date** (in epoch date format)
+ * **pwa:encoding** 
+ * **pwa:collection**
+waybackQuery=true**, a more detailed response will be given which will include the following extra response parameters: **pwa:segment** ; **pwa:date** (in epoch date format) ; **pwa:encoding;** **pwa:collection**)
 
 #Examples of Requests: 
 http://arquivo.pt/opensearch?query=date:19960101000000-20151022163016+exacturlexpand:http://publico.pt/&hitsPerPage=10000&start=0&dedupField=site&hitsPerDup=10000&hitsPerSite=10000&waybackQuery=true
