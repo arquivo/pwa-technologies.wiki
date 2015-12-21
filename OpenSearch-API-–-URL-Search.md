@@ -97,16 +97,19 @@ The **dedupField** is the parameter that will be limited to a maximum number of 
 In the previous example there is a request for a maximum of 10000 versions of the same URL.
 
 ##waybackQuery (optional)  
-Boolean parameter, that if equals to **true**, a more detailed output will be given which will include the following extra response paremeters:
+Boolean parameter, that if equals to **true**, a more detailed output will be given which will include the following extra response parameters:
  * **pwa:segment**
  * **pwa:date** (in epoch date format)
  * **pwa:encoding** 
- * **pwa:collection**
-The **default** value for this parameter is **false**
-###Format
-waybackQuery=true
-###Example
-waybackQuery=true
+ * **pwa:collection**  
+  
+The **default** value for this parameter is **false**  
+
+### Format
+**waybackQuery**=true  
+
+### Example
+**waybackQuery**=true
 
 #Examples of Requests: 
 http://arquivo.pt/opensearch?query=date:19960101000000-20151022163016+exacturlexpand:http://publico.pt/&hitsPerPage=10000&start=0&dedupField=site&hitsPerDup=10000&hitsPerSite=10000&waybackQuery=true
