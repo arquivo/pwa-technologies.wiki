@@ -96,6 +96,15 @@ The **dedupField** is the parameter that will be limited to a maximum number of 
 **dedupField**=site&**hitsPerDup**=10000  
 In the previous example there is a request for a maximum of 10000 versions of the same URL.
 
+##hitsPerSite (optional) 
+Maximum number of requests for each site. This parameter is similar to   **dedupField**=site&**hitsPerDup**=numberOfHits
+
+### Format  
+**hitsPerSite**=numberOfHits
+
+### Example  
+**hitsPerSite**=2  
+
 ##waybackQuery (optional)  
 Boolean parameter, that if equals to **true**, a more detailed output will be given which will include the following extra response parameters:
  * **pwa:segment**
