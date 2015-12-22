@@ -87,6 +87,16 @@ The **dedupField** is the parameter that will be limited to a maximum number of 
 **dedupField**=site&**hitsPerDup**=2  
 In the previous example there is a request for the results to have a maximum of 2 versions of the same URL.
 
+##hitsPerSite (optional) 
+Maximum number of requests for each site. This parameter is similar to   **dedupField**=site&**hitsPerDup**=numberOfHits
+
+### Format  
+**hitsPerSite**=numberOfHits
+
+### Example  
+**hitsPerSite**=2
+
+
 #Examples of Requests: 
 [http://arquivo.pt/opensearch?query=publico -sapo+date:19960101000000-20001022163016&hitsPerPage=100&start=0&dedupField=site&hitsPerDup=3](http://arquivo.pt/opensearch?query=publico%20-sapo+date:19960101000000-20001022163016&hitsPerPage=100&start=0&dedupField=site&hitsPerDup=3)
 
