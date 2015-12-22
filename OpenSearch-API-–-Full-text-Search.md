@@ -3,12 +3,22 @@ The OpenSearch full-text search must contain the query parameter:   **http://arq
 # Request Parameters:  
 
 ##query (required)  
+Main parameter, which contains the whole full-text query
 
 ### Format  
+  
+**query**=words to search "expressions to search" -wordToExcludeFromSearchResults
 
 ### Example  
+http://arquivo.pt/opensearch?query=test  
+In the previous example we are searching for all the results for the search with the word *test*
 
+http://arquivo.pt/opensearch?query=test "Products, Companies"  
+In the previous example we are searching for all the results for the search with the word *test* and the expression *Products, Companies*  
 
+http://arquivo.pt/opensearch?query=products -companies  
+In the previous example we are searching for results with the word *products*, but without the word *companies*.  
+  
 ##dtstart&dtend (optional)
 Start and end dates to restrict search. It follows the [RFC-3339 - Date and Time on the Internet: Timestamps](http://www.ietf.org/rfc/rfc3339.txt).  
 Both dates must be set.  
