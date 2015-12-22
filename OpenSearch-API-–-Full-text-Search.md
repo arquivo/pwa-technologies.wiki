@@ -1,6 +1,13 @@
 The OpenSearch full-text search must contain the query parameter:   **http://arquivo.pt/opensearch?query=**
 
-# Request Parameters:
+# Request Parameters:  
+
+##query (required)  
+
+### Format  
+
+### Example  
+
 
 ##dtstart&dtend (optional)
 Start and end dates to restrict search. It follows the [RFC-3339 - Date and Time on the Internet: Timestamps](http://www.ietf.org/rfc/rfc3339.txt).  
