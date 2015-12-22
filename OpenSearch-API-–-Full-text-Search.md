@@ -88,7 +88,7 @@ The **dedupField** is the parameter that will be limited to a maximum number of 
 In the previous example there is a request for the results to have a maximum of 2 versions of the same URL.
 
 #Examples of Requests: 
-http://arquivo.pt/opensearch?query=date:19960101000000-20151022163016+exacturlexpand:http://publico.pt/&hitsPerPage=10000&start=0&dedupField=site&hitsPerDup=10000&hitsPerSite=10000&waybackQuery=true
+[http://arquivo.pt/opensearch?query=publico -sapo+date:19960101000000-20001022163016&hitsPerPage=100&start=0&dedupField=site&hitsPerDup=3](http://arquivo.pt/opensearch?query=publico%20-sapo+date:19960101000000-20001022163016&hitsPerPage=100&start=0&dedupField=site&hitsPerDup=3)
 
 In the previous URL, we are searching for the expanded and detailed list of all the versions of the URL http://publico.pt/, with a maximum of 10 000 results, starting from the first result, with a maximum of 10 000 duplicated sites.
 
