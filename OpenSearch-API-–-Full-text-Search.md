@@ -113,7 +113,7 @@ In the previous example we are searching for the file *literaturalusocanadiana* 
 
 **&lt;item&gt;** - Each item is an entire Hit result and contains the following parameters:
  * **&lt;title&gt;** Title of the Document
- * **&lt;source url=originalURL&gt;** Original URL Of + Title of the Document
+ * **&lt;source url=originalURL&gt;** Original URL of + Title of the Document
  * **&lt;link&gt;** Wayback URL to access the archived Web page
  * **&lt;pwa:id&gt;** Document Id
  * **&lt;pwa:index&gt;** Collection Id
