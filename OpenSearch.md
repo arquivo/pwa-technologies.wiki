@@ -14,3 +14,6 @@ See the URL syntax at http://www.opensearch.org/Specifications/OpenSearch/1.1/Dr
 
 #Full-text Search
 [**OpenSearch Full-text Search API**](https://github.com/arquivo/pwa-technologies/wiki/OpenSearch-API-%E2%80%93-Full-text-Search)
+
+#URL Search
+[**OpenSearch URL Search API**](https://github.com/arquivo/pwa-technologies/wiki/OpenSearch-API-%E2%80%93-URL-Search)
