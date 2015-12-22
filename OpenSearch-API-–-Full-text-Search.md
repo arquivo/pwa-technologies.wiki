@@ -92,10 +92,9 @@ In the previous example there is a request for the results to have a maximum of 
 
 In the previous example, we are searching for results with the word *publico*, without the word *sapo*, between 01 January 1996, and 22 October 2000. We are expecting a maximum of 100 results, starting from the 1st result, and a maximum of 3 results from the same site.
 
-http://arquivo.pt/opensearch?query=closestdate:20141121162807+exacturlexpand:http://europa.eu&hitsPerPage=10&start=5&dedupField=site&hitsPerDup=10000&hitsPerSite=10000
-
-
-In the previous URL, we are searching the expanded closest version of the URL http://europa.eu starting from the 5th result, with a maximum of 10 results, and maximum of 10 000 duplicated sites.
+http://arquivo.pt/opensearch?query=literaturalusocanadiana+type:pdf  
+  
+In the previous example we are searching for the file *literaturalusocanadiana* whose type is in pdf format.
 
 #Response Parameters
 **&lt;opensearch:totalResults&gt;** Total number of results that exist for the URL  
@@ -110,12 +109,8 @@ In the previous URL, we are searching the expanded closest version of the URL ht
  * **&lt;pwa:index&gt;** Collection Id
  * **&lt;pwa:arcname&gt;** Name of the arc file
  * **&lt;pwa:arcoffset&gt;** Offset of the arc file
- * **&lt;pwa:segment&gt;** ?
  * **&lt;pwa:digest&gt;** Digest of the Document
  * **&lt;pwa:tstamp&gt;** Timestamp of the Document in the 14 digit format
- * **&lt;pwa:date&gt;** Date in Epoch format
- * **&lt;pwa:encoding&gt;** Encoding of the Document
- * **&lt;pwa:collection&gt;** Name of the Collection
  * **&lt;pwa:contentLength&gt;** Length of the Content of the Document
  * **&lt;pwa:primaryType&gt;** Primary Type of the Mime Type of the Document
  * **&lt;pwa:subType&gt;** Sub Type of the Mime Type of the Document
