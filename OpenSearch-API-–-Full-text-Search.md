@@ -13,10 +13,10 @@ Main parameter, which contains the whole full-text query
 http://arquivo.pt/opensearch?query=test  
 In the previous example we are searching for all the results for the search with the word *test*
 
-http://arquivo.pt/opensearch?query=test "Products, Companies"  
+[http://arquivo.pt/opensearch?query=test "Products, Companies"](http://arquivo.pt/opensearch?query=test%20%22Products,%20Companies%22)  
 In the previous example we are searching for all the results for the search with the word *test* and the expression *Products, Companies*  
 
-http://arquivo.pt/opensearch?query=products -companies  
+[http://arquivo.pt/opensearch?query=products -companies](http://arquivo.pt/opensearch?query=products%20-companies)  
 In the previous example we are searching for results with the word *products*, but without the word *companies*.  
   
 ##dtstart&dtend (optional)
