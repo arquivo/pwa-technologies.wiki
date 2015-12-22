@@ -11,3 +11,6 @@ It also follows the `OpenSearch Time extension (Draft 1) namespace` at http://ww
 The `OpenSearch Description Document` at http://arquivo.pt/opensearch.jsp describes the public interface and how the search client should make search requests.
 
 See the URL syntax at http://www.opensearch.org/Specifications/OpenSearch/1.1/Draft_5#OpenSearch_URL_template_syntax for more information.
+
+#Full-text Search
+[**OpenSearch Full-text Search API**](https://github.com/arquivo/pwa-technologies/wiki/OpenSearch-API-%E2%80%93-Full-text-Search)
