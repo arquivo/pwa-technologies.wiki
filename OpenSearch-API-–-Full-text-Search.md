@@ -90,7 +90,7 @@ In the previous example there is a request for the results to have a maximum of 
 #Examples of Requests: 
 [http://arquivo.pt/opensearch?query=publico -sapo+date:19960101000000-20001022163016&hitsPerPage=100&start=0&dedupField=site&hitsPerDup=3](http://arquivo.pt/opensearch?query=publico%20-sapo+date:19960101000000-20001022163016&hitsPerPage=100&start=0&dedupField=site&hitsPerDup=3)
 
-In the previous URL, we are searching for the expanded and detailed list of all the versions of the URL http://publico.pt/, with a maximum of 10 000 results, starting from the first result, with a maximum of 10 000 duplicated sites.
+In the previous example, we are searching for results with the word *publico*, without the word *sapo*, between 01 January 1996, and 22 October 2000. We are expecting a maximum of 100 results, starting from the 1st result, and a maximum of 3 results from the same site.
 
 http://arquivo.pt/opensearch?query=closestdate:20141121162807+exacturlexpand:http://europa.eu&hitsPerPage=10&start=5&dedupField=site&hitsPerDup=10000&hitsPerSite=10000
 
