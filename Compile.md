@@ -62,7 +62,7 @@ Install Hadoop:
    </build>
  </project>
 ```
- * 'mvn install'
+ * `mvn install`
 </li></ul><blockquote>This version of Hadoop (<a href='http://hadoop.apache.org/'>http://hadoop.apache.org/</a>) must be used for all mapreduce processing.<br>
 Checkout PwaLucene + PwaArchiveAccess:<br>
 </blockquote><ul><li><code>git clone https://github.com/arquivo/pwa-technologies.git</code>
