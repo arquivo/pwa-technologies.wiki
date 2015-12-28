@@ -24,7 +24,7 @@ Checkout Hadoop (branch-0.14):
 
 Install Hadoop:
   * `cd hadoop`
-  * `ant` <br>
+  * `create pom.xml` <br>
 ```
  <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
    <modelVersion>4.0.0</modelVersion>
@@ -62,8 +62,7 @@ Install Hadoop:
    </build>
  </project>
 ```
-<ul><li><code>ant jar</code> <br>
-</li><li><code>mvn install:install-file -DgroupId=org.apache -DartifactId=hadoop -Dversion=0.14.5-dev-core -Dpackaging=jar -Dfile=build/hadoop-0.14.5-dev-core.jar</code>
+ * 'mvn install'
 </li></ul><blockquote>This version of Hadoop (<a href='http://hadoop.apache.org/'>http://hadoop.apache.org/</a>) must be used for all mapreduce processing.<br>
 Checkout PwaLucene + PwaArchiveAccess:<br>
 </blockquote><ul><li><code>git clone https://github.com/arquivo/pwa-technologies.git</code>
