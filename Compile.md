@@ -24,6 +24,7 @@ Checkout Hadoop (branch-0.14):
 
 Install Hadoop:
   * `cd hadoop`
+  * `ant`
  * `mvn install`
 </li></ul><blockquote>This version of Hadoop (<a href='http://hadoop.apache.org/'>http://hadoop.apache.org/</a>) must be used for all mapreduce processing.<br>
 Checkout PwaLucene + PwaArchiveAccess:<br>
