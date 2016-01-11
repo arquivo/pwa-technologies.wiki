@@ -244,9 +244,9 @@ Replace ${CATALINA\_HOME}/webapps/arcproxy/WEB-INF/wayback.xml file:
  
 	<bean id="filelocationdb" class="org.archive.wayback.resourcestore.http.FileLocationDB"
 		init-method="init">
-		<property name="bdbPath" value="/opt/searcher/arcproxy" />
+		<property name="bdbPath" value="/home/wayback/searcher/arcproxy" />
 		<property name="bdbName" value="arquivo" />
-		<property name="logPath" value="/opt/searcher/arcproxy/tmp_arc-db.log" />
+		<property name="logPath" value="/home/wayback/searcher/arcproxy/tmp_arc-db.log" />
 	</bean>
 
 	<bean name="8080:arcproxy" class="org.archive.wayback.resourcestore.http.ArcProxyServlet">
