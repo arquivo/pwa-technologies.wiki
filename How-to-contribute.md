@@ -18,10 +18,10 @@ The page outlines how to contribute in terms of code.
          git remote add arquivo https://github.com/arquivo/pwa-technologies.git
 3. git remote -v
  
-       arquivo https://github.com/arquivo/pwa-technologies.git (fetch)
-       arquivo https://github.com/arquivo/pwa-technologies.git (push)
-       origin  git@github.com:FCCNhviana/pwa-technologies.git (fetch)
-       origin  git@github.com:FCCNhviana/pwa-technologies.git (push)
+         arquivo https://github.com/arquivo/pwa-technologies.git (fetch)
+         arquivo https://github.com/arquivo/pwa-technologies.git (push)
+         origin  git@github.com:FCCNhviana/pwa-technologies.git (fetch)
+         origin  git@github.com:FCCNhviana/pwa-technologies.git (push)
 
 
 3. Merge your code with master of arquivo
