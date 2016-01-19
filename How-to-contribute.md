@@ -2,10 +2,9 @@ The page outlines how to contribute in terms of code.
 
 ## Pull requests process  
 1. Make your own copy of the code by pressing bottom named "Fork"
-
-         git clone https://github.com/YOUR-USERNAME/pwa-technologies
-2. Now, you have a local copy of your fork of the pwa-technologies repository
-3. When a stable release is reached, press the pull request bottom named "New pull request"
+2. git clone https://github.com/YOUR-USERNAME/pwa-technologies
+3. Now, you have a local copy of your fork of the pwa-technologies repository
+4. When a stable release is reached, press the pull request bottom named "New pull request"
 
 ## Keep your fork synced 
 1. Type git remote -v and press Enter. You'll see the current configured remote repository for your fork. 
