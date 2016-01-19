@@ -1,0 +1,1 @@
+The page outlines how to contribute in terms of code.
