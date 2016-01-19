@@ -9,14 +9,15 @@ The page outlines how to contribute in terms of code.
 ## Keep your fork synced 
 1. Type git remote -v and press Enter. You'll see the current configured remote repository for your fork. 
 
-2.  Manage or remote url with git remote -v
+2.  Manage or remote url with `git remote -v`
+
          origin  git@github.com:FCCNhviana/pwa-technologies.git (fetch)
          origin  git@github.com:FCCNhviana/pwa-technologies.git (push)
 
 2. Type git remote add arquivo, and then paste the URL you copied in Step 2 and press
 
          git remote add arquivo https://github.com/arquivo/pwa-technologies.git
-3. git remote -v
+3. Verify if remote arquivo was well configured `git remote -v`
  
          arquivo https://github.com/arquivo/pwa-technologies.git (fetch)
          arquivo https://github.com/arquivo/pwa-technologies.git (push)
