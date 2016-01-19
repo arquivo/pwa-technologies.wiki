@@ -9,7 +9,7 @@ The page outlines how to contribute in terms of code.
 ## Keep your fork synced 
 1. Type git remote -v and press Enter. You'll see the current configured remote repository for your fork. 
 
-2. git remote -v
+2.  Manage or remote url with git remote -v
          origin  git@github.com:FCCNhviana/pwa-technologies.git (fetch)
          origin  git@github.com:FCCNhviana/pwa-technologies.git (push)
 
