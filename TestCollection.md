@@ -52,7 +52,7 @@ Please contact miguel.costa (at) fccn.pt for further information.
 
 # Metadata
 
-A [list of mappings](https://drive.google.com/open?id=0B9fSuJY2vxOETHZfSzBTUkk1eUk) between each version id and the corresponding <URL, timestamp> pair can be downloaded.
+A [list of mappings](https://github.com/arquivo/pwa-technologies/blob/master/TestCollection/vid-url-timestamp.csv) between each version id and the corresponding <URL, timestamp> pair can be downloaded.
 
 
 # Evaluation
