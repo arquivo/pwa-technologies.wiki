@@ -34,7 +34,7 @@ Please contact miguel.costa (at) fccn.pt for further information.
 
 # Topics
 
-  * [Navigational topics.](https://drive.google.com/open?id=0B9fSuJY2vxOENUVUZlB2SVZNdjg)
+  * [Navigational topics.](https://github.com/arquivo/pwa-technologies/blob/master/TestCollection/topics.xml)
   * Infomational topics.
 
 
