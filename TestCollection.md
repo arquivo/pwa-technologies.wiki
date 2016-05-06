@@ -46,8 +46,8 @@ Please contact miguel.costa (at) fccn.pt for further information.
 | automatic | 5 168             | 5 571        | 257 083          |
 | **TOTAL** | **5 237**         | **5 662**    | **258 902**      |
 
-  * [Manuallly assessed qrels.](https://drive.google.com/open?id=0B9fSuJY2vxOEU3BrQzBEN0FGUW8)
-  * [Automatically assessed qrels.](https://drive.google.com/open?id=0B9fSuJY2vxOEYUJLaTNjZE9UaFk)
+  * [Manuallly assessed qrels.](https://github.com/arquivo/pwa-technologies/blob/master/TestCollection/qrels.manual)
+  * [Automatically assessed qrels.](https://github.com/arquivo/pwa-technologies/blob/master/TestCollection/qrels.automatic)
 
 
 # Metadata
