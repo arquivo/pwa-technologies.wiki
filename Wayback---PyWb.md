@@ -1,0 +1,1 @@
+The PWA software uses [PyWb](https://github.com/ikreymer/pywb), developed by Ilya Kreymer, as the Wayback software component responsible for the reproduction of the archived Web pages. 
