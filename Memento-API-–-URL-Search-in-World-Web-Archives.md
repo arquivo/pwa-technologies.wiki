@@ -39,3 +39,5 @@ As seen in the above example, there is a **uri** for each Web archive that has a
 Each of these timemap uris, will return a file with all the archived versions of the correspondent Web archive.
 
 [Visit this page](https://github.com/arquivo/pwa-technologies/wiki/Memento-API-----URL-Search-in-Arquivo.pt), for more informations on the Arquivo.pt timemap 
+
+# Search for a URL near a specific Date
