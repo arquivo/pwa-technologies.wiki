@@ -1,4 +1,4 @@
-This page explains briefly how to execute URL searches for all the world web archiving initiatives that support memento time travel (including Arquivo.pt).
+This page explains briefly how to execute URL searches for all the world Web archiving initiatives that support memento time travel (including Arquivo.pt).
 # Time travel Timemap Search
 
 **Example:** http://timetravel.mementoweb.org/timemap/json/http://www.google.pt
