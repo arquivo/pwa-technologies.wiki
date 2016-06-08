@@ -1,6 +1,6 @@
 This page explains briefly how to execute URL searches for all the world Web archiving initiatives that support memento time travel (including Arquivo.pt).
 
-For more informations visit [Time Travel APIs](http://timetravel.mementoweb.org/guide/api/) page
+For more informations visit the [Time Travel APIs](http://timetravel.mementoweb.org/guide/api/) page
 
 # Time travel Timemap Search
 
