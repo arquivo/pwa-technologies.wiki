@@ -1,6 +1,12 @@
-# Search which Web archives contain versions of a given URl
+This page explains briefly how to execute URL searches for all the world web archiving initiatives that support memento time travel (including Arquivo.pt).
+# Time travel Timemap Search
 
 **Example:** http://timetravel.mementoweb.org/timemap/json/http://www.google.pt
+The above query lists which world web archives contain versions of the url http://google.pt. 
+
+The response is given in json file format.
+
+
 
     {"original_uri":"http://www.google.pt",
     "timegate_uri":"http://timetravel.mementoweb.org/timegate/http://www.google.pt",
@@ -27,3 +33,5 @@
     "archive_id":"es"
     }],"timemap_uri": {"json_format": "http://timetravel.mementoweb.org/timemap/json/http://www.google.pt",        "link_format": "http://timetravel.mementoweb.org/timemap/link/http://www.google.pt"
     }}
+
+There is a timemap for each Web archive that has at least one version for the url http://www.google.pt. 
