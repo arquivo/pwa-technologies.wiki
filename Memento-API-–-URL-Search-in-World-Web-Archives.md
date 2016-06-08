@@ -2,7 +2,7 @@ This page explains briefly how to execute URL searches for all the world Web arc
 # Time travel Timemap Search
 
 **Example:** http://timetravel.mementoweb.org/timemap/json/http://www.google.pt
-The above query lists which world web archives contain versions of the url http://google.pt. 
+The above query lists which world Web archives contain versions for the url http://google.pt. 
 
 The response is given in json file format.
 
