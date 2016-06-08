@@ -57,3 +57,5 @@ In the above example we are searching for archived Web pages of the site http://
     "next":{"datetime":"1998-12-12T03:21:21Z","uri":   ["http://web.archive.org/web/19981212032121/http://www.publico.pt/","http://arquivo.pt/wayback/19981212032121/http://www.publico.pt/","http://web.archive.bibalex.org:80/web/19981212032121/http://www.publico.pt/"]},
     "closest":     {"datetime":"1996-10-13T18:27:12Z","uri":["http://arquivo.pt/wayback/19961013182712/http://www.publico.pt/"]},
     "first":{"datetime":"1996-10-13T18:27:12Z","uri":["http://arquivo.pt/wayback/19961013182712/http://www.publico.pt/"]}},"timegate_uri":"http://timetravel.mementoweb.org/timegate/http://publico.pt","timemap_uri":{"json_format":"http://timetravel.mementoweb.org/timemap/json/http://publico.pt","link_format":"http://timetravel.mementoweb.org/timemap/link/http://publico.pt"}}
+
+The **closest** field, contains the date and the uri of the archived Web page whose date is closest from the one requested (19961013182712)
