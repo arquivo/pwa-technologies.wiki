@@ -18,3 +18,5 @@ In order to retrieve all mementos in arquivo.pt for a given URL (suppose testURL
     <http://arquivo.pt/wayback/20010119182300/http://www.google.pt/>; rel="memento"; datetime="Fri, 19 Jan 2001 18:23:00 GMT", 
     ... 
     <http://arquivo.pt/wayback/20150630170313/http://www.google.pt/>; rel="memento"; datetime="Tue, 30 Jun 2015 17:03:13 GMT" 
+
+In the previous example of a response we received all the URLS for all the archived pages of www.google.pt in arquivo.pt, together with the date for each archived Web page
