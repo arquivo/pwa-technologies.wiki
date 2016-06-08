@@ -44,3 +44,4 @@ Each of these timemap uris, will return a file with all the archived versions of
 [Visit this page](https://github.com/arquivo/pwa-technologies/wiki/Memento-API-----URL-Search-in-Arquivo.pt), for more informations on the Arquivo.pt timemap 
 
 # Search for a URL near a specific Date
+**Example:** http://timetravel.mementoweb.org/api/json/19961013182712/http://publico.pt
