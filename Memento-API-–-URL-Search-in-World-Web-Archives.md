@@ -10,6 +10,7 @@ The above query lists which world Web archives contain versions for the url http
 The response is given in json file format.
 
 **Example of a Response**: 
+ 
 
     {"original_uri":"http://www.google.pt",
     "timegate_uri":"http://timetravel.mementoweb.org/timegate/http://www.google.pt",
