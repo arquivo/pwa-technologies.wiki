@@ -35,3 +35,7 @@ The response is given in json file format.
     }}
 
 As seen in the above example, there is a **uri** for each Web archive that has at least one version for the url http://www.google.pt, including the [timemap of Arquivo.pt](http://arquivo.pt/wayback/timemap/*/http://www.google.pt). 
+
+Each of these timemap uris, will return a file with all the archived versions of the correspondent Web archive.
+
+[Visit this page](https://github.com/arquivo/pwa-technologies/wiki/Memento-API-----URL-Search-in-Arquivo.pt), for more informations on the Arquivo.pt timemap 
