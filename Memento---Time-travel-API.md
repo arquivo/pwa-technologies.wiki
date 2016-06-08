@@ -2,12 +2,13 @@ PWA-Technologies software supports [Memento API](http://timetravel.mementoweb.or
 
 "[Time Travel](http://timetravel.mementoweb.org/about/) helps you find and view versions of web pages that existed at some time in the past" 
 
-It follows the arquivo.pt memento configurations:
+Arquivo.pt has the following  memento configurations:
 
 * Timegate: http://arquivo.pt/wayback/
 
 * Timemap: http://arquivo.pt/wayback/timemap/*/
 
 
+Memento API only allows URL Search. Use [OpenSearch API](https://github.com/arquivo/pwa-technologies/wiki/OpenSearch-API-%E2%80%93-Full-text-Search) for automatic acess to full-text searches in Arquivo.pt
 
 
