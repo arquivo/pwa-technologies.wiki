@@ -34,4 +34,4 @@ The response is given in json file format.
     }],"timemap_uri": {"json_format": "http://timetravel.mementoweb.org/timemap/json/http://www.google.pt",        "link_format": "http://timetravel.mementoweb.org/timemap/link/http://www.google.pt"
     }}
 
-There is a timemap for each Web archive that has at least one version for the url http://www.google.pt. 
+As seen in the above example, there is a **timemap_uri** for each Web archive that has at least one version for the url http://www.google.pt, including the timemap of Arquivo.pt. 
