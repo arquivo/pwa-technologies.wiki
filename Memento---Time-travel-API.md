@@ -9,6 +9,9 @@ Arquivo.pt has the following  memento configurations:
 * Timemap: http://arquivo.pt/wayback/timemap/*/
 
 
-Memento API only allows URL Search. Use [OpenSearch API](https://github.com/arquivo/pwa-technologies/wiki/OpenSearch-API-%E2%80%93-Full-text-Search) for automatic acess to full-text searches in Arquivo.pt
+**Memento API only allows URL Search**. 
+You can either use Memento API for URL Search in world Web archives, or use Memento API for URL Search in Arquivo.pt
+
+Use [OpenSearch API](https://github.com/arquivo/pwa-technologies/wiki/OpenSearch-API-%E2%80%93-Full-text-Search) for automatic acess to full-text searches in Arquivo.pt
 
 
