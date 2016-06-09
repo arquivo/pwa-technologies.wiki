@@ -45,9 +45,9 @@ Each of these timemap uris, will return a file with all the archived versions of
 [Visit this page](https://github.com/arquivo/pwa-technologies/wiki/Memento-API-----URL-Search-in-Arquivo.pt), for more informations on the Arquivo.pt timemap 
 
 # Search for a URL near a specific Date
-**Example:** http://timetravel.mementoweb.org/api/json/19961013182712/http://publico.pt
+**Example:** http://timetravel.mementoweb.org/api/json/20051013182712/http://publico.pt
 
-In the above example we are searching for archived Web pages of the site http://publico.pt near 13 October, 1996.
+In the above example we are searching for archived Web pages of the site http://publico.pt near 13 October, 2005.
 
 **Example of a Response**: 
 
@@ -60,7 +60,7 @@ In the above example we are searching for archived Web pages of the site http://
     "prev":{"datetime":"2005-10-13T05:49:06Z","uri":["http://web.archive.org/web/20051013054906/http://www.publico.pt/","http://arquivo.pt/wayback/20051013054906/http://www.publico.pt/","http://web.archive.bibalex.org:80/web/20051013054906/http://www.publico.pt/"]}},
     "timegate_uri":"http://timetravel.mementoweb.org/timegate/http://publico.pt","timemap_uri":{"json_format":"http://timetravel.mementoweb.org/timemap/json/http://publico.pt","link_format":"http://timetravel.mementoweb.org/timemap/link/http://publico.pt"}}
 
-The **closest** field, contains the date and the uri of the archived Web page whose date is closest from the one requested (19961013182712) 
+The **closest** field, contains the date and the uri(s) of the archived Web page(s) whose date is (are) closest from the one requested (20051013060819). In the above example both web.archive.org and web.archive.bibalex.org contain a version of publico.pt at 2005-10-13T06:08:19Z.
 
 The **next** field contains a list of uris that are the next closest to the requested date, i.e they are the next closest after the **closest** field. 
 
