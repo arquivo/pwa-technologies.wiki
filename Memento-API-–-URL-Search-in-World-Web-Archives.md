@@ -64,6 +64,8 @@ The **closest** field, contains the date and the uri(s) of the archived Web page
 
 The **next** field contains a list of uris that are the next closest to the requested date, i.e they are the next closest after the **closest** field. 
 
+The **prev** field contains a list of uris that are the previous closest to the requested date. 
+
 The **last** field contains the more recent version of the requested URL 
 
 The **first** field contains the oldest archived version of the requested URL 
