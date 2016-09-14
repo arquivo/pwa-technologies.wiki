@@ -34,7 +34,7 @@ Please contact miguel.costa (at) fccn.pt for further information.
 
 # Topics
 
-  * [Navigational topics.](https://github.com/arquivo/pwa-technologies/blob/master/TestCollection/topics.xml)
+  * [Navigational topics.](https://github.com/arquivo/TestCollection/blob/master/topics.xml)
   * Infomational topics.
 
 
@@ -46,13 +46,13 @@ Please contact miguel.costa (at) fccn.pt for further information.
 | automatic | 5 168             | 5 571        | 257 083          |
 | **TOTAL** | **5 237**         | **5 662**    | **258 902**      |
 
-  * [Manuallly assessed qrels.](https://github.com/arquivo/pwa-technologies/blob/master/TestCollection/qrels.manual)
-  * [Automatically assessed qrels.](https://github.com/arquivo/pwa-technologies/blob/master/TestCollection/qrels.automatic)
+  * [Manuallly assessed qrels.](https://github.com/arquivo/TestCollection/blob/master/qrels.manual)
+  * [Automatically assessed qrels.](https://github.com/arquivo/TestCollection/blob/master/qrels.automatic)
 
 
 # Metadata
 
-A [list of mappings](https://github.com/arquivo/pwa-technologies/blob/master/TestCollection/vid-url-timestamp.csv) between each version id and the corresponding <URL, timestamp> pair can be downloaded.
+A [list of mappings](https://github.com/arquivo/TestCollection/blob/master/vid-url-timestamp.csv) between each version id and the corresponding <URL, timestamp> pair can be downloaded.
 
 
 # Evaluation
