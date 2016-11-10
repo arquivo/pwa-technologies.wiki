@@ -29,7 +29,7 @@ Install Hadoop:
 Checkout PwaLucene + PwaArchiveAccess:<br>
 </blockquote>
 </ul></li>
-* 'git clone https://github.com/arquivo/pwa-technologies.git'
+* `git clone https://github.com/arquivo/pwa-technologies.git`
 
 Install PwaLucene:<br>
 </li><li><code>cd pwa-technologies/PwaLucene</code>
