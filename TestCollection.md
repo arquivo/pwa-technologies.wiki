@@ -35,7 +35,7 @@ Please contact miguel.costa (at) fccn.pt for further information.
 # Topics
 
   * [Navigational topics.](https://github.com/arquivo/TestCollection/blob/master/topics.xml)
-  * Infomational topics.
+  * Informational topics.
 
 
 # Relevance Judgments
