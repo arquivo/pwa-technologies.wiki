@@ -1,6 +1,6 @@
 # Introduction
 
-The Portuguese Web Archive provides an interface for users and tools to easily query the system. The response is a XML-based file (RSS 2.0).
+Arquivo.pt provides an API for users and tools to easily query the system. The response is a XML-based file (RSS 2.0).
 
 # Details
 
