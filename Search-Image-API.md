@@ -30,7 +30,7 @@ API Rest that returns resources (image) collected and accessible by [OpenSearch]
 | **Search Service** | **Description** | **Example** |
 |:------|:-----------------------|:----------|
 | site: | site-only search | site:sapo.pt 
-| sort: | returns results ordered by  <ul><li>Ranking (default)</li><li>New</li><li>Old</li></ul>  | sort:new (sort images descending  timestamp ) | 
+| sort: | returns results ordered by  <ul><li>ranking (default)</li><li>New</li><li>Old</li></ul>  | sort:new (sort images descending  timestamp ) | 
 | type: | returns only images of the type  | type:png |
 | size: | returns only images with specified size  | size:small |
 | " "     | search images with a expression | "Antonio Costa" (search images containing a expression "Antonio Costa") | 
