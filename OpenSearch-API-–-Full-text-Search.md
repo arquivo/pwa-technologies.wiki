@@ -112,9 +112,9 @@ In the previous example we are searching for the file *literaturalusocanadiana* 
 **&lt;opensearch:itemsPerPage&gt;** Maximum number of results to present  
 
 **&lt;item&gt;** - Each item is an entire Hit result and contains the following parameters:
-* **&lt;id&gt;** Document ID 
-* **&lt;index&gt;** Index ID
-* **&lt;title&gt;** Title of the Document
+ * **&lt;id&gt;** Document ID 
+ * **&lt;index&gt;** Index ID
+ * **&lt;title&gt;** Title of the Document
  * **&lt;source url=originalURL&gt;** Url attribute contains original URL and tag (**&lt;source&gt;**) content contains document title
  * **&lt;link&gt;** Wayback URL to access the archived Web page
  * **&lt;pwa:id&gt;** Document Id
