@@ -112,8 +112,6 @@ In the previous example we are searching for the file *literaturalusocanadiana* 
 **&lt;opensearch:itemsPerPage&gt;** Maximum number of results to present  
 
 **&lt;item&gt;** - Each item is an entire Hit result and contains the following parameters:
- * **&lt;id&gt;** Document ID 
- * **&lt;index&gt;** Index ID
  * **&lt;title&gt;** Title of the Document
  * **&lt;source url=originalURL&gt;** Url attribute contains original URL and tag (**&lt;source&gt;**) content contains document title
  * **&lt;link&gt;** Wayback URL to access the archived Web page
@@ -123,6 +121,7 @@ In the previous example we are searching for the file *literaturalusocanadiana* 
  * **&lt;pwa:arcoffset&gt;** Offset of the arc file
  * **&lt;pwa:digest&gt;** Digest of the Document
  * **&lt;pwa:tstamp&gt;** Timestamp of the Document in the 14 digit format
+ * **&lt;pwa:date&gt;** Digest of the Document
  * **&lt;pwa:contentLength&gt;** Length of the Content of the Document
  * **&lt;pwa:primaryType&gt;** Primary Type of the Mime Type of the Document
  * **&lt;pwa:subType&gt;** Sub Type of the Mime Type of the Document
