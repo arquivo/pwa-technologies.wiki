@@ -1,4 +1,3 @@
-#Search Tests
 
 Search Testing is a servlet. Used to fine-tune ranking values and functions. Contains 68 ranking functions, based on the apache nutch project, grouped by 
 * Term-weighting functions
