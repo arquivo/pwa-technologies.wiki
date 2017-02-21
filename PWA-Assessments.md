@@ -47,7 +47,7 @@ This class will perform each search found in the input file by going to Search T
 * `Normalize`: Normalize feature datasets
 * `Qrels`: Encapsulates qrels of a query
 * `QrelsGenerator`: Creates a qrels files
-* `MigrateCodeDocs`: Update the codes and urlarchived fields of the docs table that were with the old ids used in the file, 
+* `MigrateCodeDocs`: Update the codes and urlarchived fields of the docs table that were with the old ids used in the file
  * `code`: timestamp+url
 
 
