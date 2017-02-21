@@ -21,13 +21,13 @@ As it is a maven project we can execute the class with the mvn command, input pa
 `<queries file> <queriesType (0-nav, 1-inf)> <ranking features (e.g. 0+1+2)> <features boosts (e.g. 1+1+1)> <database> <username> <password>`
 
 Where:
-* `queries file`: um xml que define as queries a serem avaliada, aqui fica um exemplo.
-* `queriesType`: 0 para queries navegacionais  e 1 para queries informacionais.
-* `ranking features`: funções ranking utilizadas na pesquisa, numeradas com base na lista que se encontra na página searchTests.
-* `features boosts`: boosts associado a cada função escolhida no parâmetro acima.
-* `database`: url da base de dados.
-* `username`: username da base de dados.
-* `password`: password da base de dados.
+* `queries file`: XML that defines the queries to be evaluated, [here](https://github.com/arquivo/Pwa-Assessments/blob/master/queries/topics.xml) is an example.
+* `queriesType`: 0 for navigational queries and 1 for informational queries.
+* `ranking features`: Ranking functions used in the search, numbered based on the list that is found on the [searchTests](http://arquivo.pt/searchTests.jsp) page.
+* `features boosts`: Boosts associated with each function chosen in the above parameter.
+* `database`: Database url.
+* `username`: Database username.
+* `password`: Database password.
 
 Example of invocation:
 
