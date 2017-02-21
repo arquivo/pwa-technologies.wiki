@@ -41,7 +41,7 @@ This class will perform each search found in the input file by going to Search T
 * `DataTemporalMultiplier`: Multiply features of datasets according the timestamp of a version
 * `DatasetTemporalSplitter`:  Splits feature datasets by time
 * `DuplicatesPerQuery`: Removes duplicates from runs and qrels files
-* `FeaturesGenerator`:  Adds ranking features for all assessments
+* `FeaturesGenerator`:  Adds ranking features for all judgments
 * `FleissKappa`: Generated matrix to compute Fleiss Kappa
 * `MergeRuns`: Merge runs and rerank entries
 * `Normalize`: Normalize feature datasets
