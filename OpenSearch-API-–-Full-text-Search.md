@@ -11,7 +11,7 @@ Main parameter, which contains the whole full-text query
 
 ### Example  
 http://arquivo.pt/opensearch?query=test  
-In the previous example we are searching for all the results for the search with the word *test*
+In this example we are searching for all the results for the search with the word *test*
 
 [http://arquivo.pt/opensearch?query=test "Products, Companies"](http://arquivo.pt/opensearch?query=test%20%22Products,%20Companies%22)  
 In the previous example we are searching for all the results for the search with the word *test* and the expression *Products, Companies*  
