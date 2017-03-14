@@ -3,7 +3,7 @@ Example: http://arquivo.pt/wayback/timemap/*/www.google.pt
 The above example returns a file (timemap), with all the archived versions (mementos) in arquivo.pt for the URL www.google.pt
 
 In order to retrieve all mementos in arquivo.pt for a given URL (suppose testURL) use:
-**http://arquivo.pt/wayback/timemap/*/**testURL
+**http://arquivo.pt/wayback/timemap/*/** testURL
 
 # Example of a Detailed Response
     <http://arquivo.pt/wayback/timemap/*/http://www.google.pt>; rel="self"; type="application/link-format"; from="Tue, 29 Feb 2000 03:17:20 GMT", 
