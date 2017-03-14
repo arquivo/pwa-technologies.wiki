@@ -72,7 +72,7 @@ In this example there is a search for all the versions of the following urls:
 * http://www.publico.pt/index.jsp  
 
 ## hitsPerPage (**optional**)  
-Maximum number of results to display, the **default** is **10**
+Maximum number of results to display, the **default** is **10** , the **maximum** possible is **2001**
 ### Format
 **hitsPerPage**: numberofResults  
 ### Example  
