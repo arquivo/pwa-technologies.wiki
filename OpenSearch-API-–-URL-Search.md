@@ -6,21 +6,21 @@ The OpenSearch URL must contain the query parameter:   **http://arquivo.pt/opens
 Search versions of a URL between 2 dates. The dates are represented in 14 digit format.  
 
 ### Format
-**date:**beginTimestamp-endTimestamp  
+**date:** beginTimestamp-endTimestamp  
  
 
 ### Example
-**date**:19960101000000-20151022163016    
+**date**: 19960101000000-20151022163016    
 In the previous example we are requiring that the URL was captured between 01 January 1996 at 00 hours 00 minutes and 00 seconds; and 22 October 2015 at 16 hours 30 minutes and 16 seconds.
 
 ## closestdate (**optional**)
 For each collection, lists the version of an URL whose date is closest to the requested date (in 14 digit format).
 
-###Format
-**closestdate:**timestamp
+### Format
+**closestdate:** timestamp
 
-###Example   
-**closestdate:**20151022163016
+### Example   
+**closestdate:** 20151022163016
 
 To make an **URL OpenSearch** search it is required the use of **exacturl** or **exacturlexpand**:
 
@@ -28,11 +28,11 @@ To make an **URL OpenSearch** search it is required the use of **exacturl** or *
 
 Search for the versions of a URL with and without a **/** at the end, and with and without **www**
 
-###Format
+### Format
 **exacturl**: URL  
 
-###Example  
-**exacturl:**[publico.pt](http://publico.pt)  
+### Example  
+**exacturl:** [publico.pt](http://publico.pt)  
 In this example there is a search for all the versions of the following urls:
 * http://publico.pt
 * http://publico.pt/
@@ -43,11 +43,11 @@ In this example there is a search for all the versions of the following urls:
 
 Search for the versions of a URL with and without a **/** at the end, and with and without **www**, and expands the URL to search for **/index.html** , **/index.htm** , **/index.shtml** , **/default.html**, **/default.htm**, **/index.php**, **/index.asp**, **/index.aspx** and **/index.jsp**  
 
-###Format
+### Format
 **exacturlexpand**: URL  
 
-###Example
-**exacturlexpand**:[publico.pt](http://publico.pt)  
+### Example
+**exacturlexpand** :[publico.pt](http://publico.pt)  
 In this example there is a search for all the versions of the following urls:
 * http://www.publico.pt
 * http://publico.pt
@@ -71,32 +71,32 @@ In this example there is a search for all the versions of the following urls:
 * http://www.publico.pt/index.aspx
 * http://www.publico.pt/index.jsp  
 
-##hitsPerPage (**optional**)  
+## hitsPerPage (**optional**)  
 Maximum number of results to display, the **default** is **10**
-###Format
+### Format
 **hitsPerPage**: numberofResults  
-###Example  
-**hitsPerPage:**10
+### Example  
+**hitsPerPage:** 10
 
-##start (**optional**)  
+## start (**optional**)  
 Position of the first result to display, the **default** is **0**  
-###Format
-**start:**startIndex  
-###Example
+### Format
+**start:** startIndex  
+### Example
 **start:0**
 
-##dedupField & hitsPerDup (**optional**)
+## dedupField & hitsPerDup (**optional**)
 
 The **dedupField** is the parameter that will be limited to a maximum number of repeated results equal to the specified **hitsPerDup**. The default **dedupField** is the **site**, and the **default** **hitsPerDup** is **2**.
 
-###Format
+### Format
 **dedupField**=fieldtoDedup&**hitsPerDup**=numberofDuplicateHits  
 
-###Example  
+### Example  
 **dedupField**=site&**hitsPerDup**=10000  
 In the previous example there is a request for a maximum of 10000 versions of the same URL.
 
-##hitsPerSite (optional) 
+## hitsPerSite (optional) 
 Maximum number of requests for each site. This parameter is similar to   **dedupField**=site&**hitsPerDup**=numberOfHits
 
 ### Format  
@@ -105,7 +105,7 @@ Maximum number of requests for each site. This parameter is similar to   **dedup
 ### Example  
 **hitsPerSite**=2  
 
-##waybackQuery (optional)  
+## waybackQuery (optional)  
 Boolean parameter, that if equals to **true**, a more detailed output will be given which will include the following extra response parameters:
  * **pwa:segment**
  * **pwa:date** (in epoch date format)
@@ -120,7 +120,7 @@ The **default** value for this parameter is **false**
 ### Example
 **waybackQuery**=true
 
-#Examples of Requests: 
+# Examples of Requests: 
 http://arquivo.pt/opensearch?query=date:19960101000000-20151022163016+exacturlexpand:http://publico.pt/&hitsPerPage=10000&start=0&dedupField=site&hitsPerDup=10000&hitsPerSite=10000&waybackQuery=true
 
 In the previous URL, we are searching for the expanded and detailed list of all the versions of the URL http://publico.pt/, with a maximum of 10 000 results, starting from the first result, with a maximum of 10 000 duplicated sites.
@@ -130,7 +130,7 @@ http://arquivo.pt/opensearch?query=closestdate:20141121162807+exacturlexpand:htt
 
 In the previous URL, we are searching the expanded closest version of the URL http://europa.eu starting from the 5th result, with a maximum of 10 results, and maximum of 10 000 duplicated sites.
 
-#Response Parameters
+# Response Parameters
 **&lt;opensearch:totalResults&gt;** Total number of results that exist for the URL  
 **&lt;opensearch:startIndex&gt;** Number of the index of the first hit result that is presented  
 **&lt;opensearch:itemsPerPage&gt;** Maximum number of results to present  
@@ -153,7 +153,7 @@ In the previous URL, we are searching the expanded closest version of the URL ht
  * **&lt;pwa:primaryType&gt;** Primary Type of the Mime Type of the Document
  * **&lt;pwa:subType&gt;** Sub Type of the Mime Type of the Document
 
-#Example of a Detailed Response
+# Example of a Detailed Response
     <?xml version="1.0" encoding="UTF-8" standalone="no"?>
     <rss xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:pwa="http://arquivo.pt/opensearchrss/1.0/" xmlns:time="http://a9.com/-/opensearch/extensions/time/1.0/" version="2.0">
     <channel>
