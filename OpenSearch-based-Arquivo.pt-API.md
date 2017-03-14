@@ -12,8 +12,8 @@ The `OpenSearch Description Document` at http://arquivo.pt/opensearch.jsp descri
 
 See the URL syntax at http://www.opensearch.org/Specifications/OpenSearch/1.1/Draft_5#OpenSearch_URL_template_syntax for more information.
 
-#Full-text Search
+# Full-text Search
 [**OpenSearch Full-text Search API**](https://github.com/arquivo/pwa-technologies/wiki/OpenSearch-API-%E2%80%93-Full-text-Search)
 
-#URL Search
+# URL Search
 [**OpenSearch URL Search API**](https://github.com/arquivo/pwa-technologies/wiki/OpenSearch-API-%E2%80%93-URL-Search)
