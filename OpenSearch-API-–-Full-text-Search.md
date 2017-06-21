@@ -19,14 +19,14 @@ In the previous example we are searching for all the results for the search with
 [http://arquivo.pt/opensearch?query=products -companies](http://arquivo.pt/opensearch?query=products%20-companies)  
 In the previous example we are searching for results with the word *products*, but without the word *companies*.  
   
-##dtstart&dtend (optional)
+## dtstart&dtend (optional)
 Start and end dates to restrict search. It follows the [RFC-3339 - Date and Time on the Internet: Timestamps](http://www.ietf.org/rfc/rfc3339.txt).  
 Both dates must be set.  
 
-###Format
+### Format
 **dtstart=**beginDate&**dtend=**endDate
 
-###Example
+### Example
 **dtstart**=2000-01-01T16:39:57-00:00&**dtend**=2003-01-03T23:39:57-00:00  
 In the previous example we are searching for results between 1 January 2000 at 16 hours, 39 minutes and 57 seconds, and 3 January 2003 at 23 hours, 39 minutes and 57 seconds.
 
@@ -43,10 +43,10 @@ In the previous example we are requiring that results captured between 01 Januar
 ##type (**optional**)
 Mime type of the results  
   
-###Format  
+### Format  
 **type**:mimeType  
   
-###Examples  
+### Examples  
 * type:png
 * type:image/jpeg
 * type:jpeg
@@ -55,39 +55,39 @@ Mime type of the results
 ##sort & reverse (**optional**)
 Parameter to sort, and sort order.  
   
-###Format  
+### Format  
 **sort**=parameterToSort&**reverse**=boolean  
   
-###Example  
+### Example  
 **sort**=date&**reverse**=true  
 In the previous example the results are sorted by date, from the newest result, to the oldest one
 
-##hitsPerPage (**optional**)  
+## hitsPerPage (**optional**)  
 Maximum number of results to display, the **default** is **10**
-###Format
+### Format
 **hitsPerPage**: numberofResults  
-###Example  
+### Example  
 **hitsPerPage:**10
 
-##start (**optional**)  
+## start (**optional**)  
 Position of the first result to display, the **default** is **0**  
-###Format
+### Format
 **start:**startIndex  
-###Example
+### Example
 **start:0**
 
-##dedupField & hitsPerDup (**optional**)
+## dedupField & hitsPerDup (**optional**)
 
 The **dedupField** is the parameter that will be limited to a maximum number of repeated results equal to the specified **hitsPerDup**. The default **dedupField** is the **site**, and the **default** **hitsPerDup** is **2**.
 
-###Format
+### Format
 **dedupField**=fieldtoDedup&**hitsPerDup**=numberofDuplicateHits  
 
-###Example  
+### Example  
 **dedupField**=site&**hitsPerDup**=2  
 In the previous example there is a request for the results to have a maximum of 2 versions of the same URL.
 
-##hitsPerSite (optional) 
+## hitsPerSite (optional) 
 Maximum number of requests for each site. This parameter is similar to   **dedupField**=site&**hitsPerDup**=numberOfHits
 
 ### Format  
