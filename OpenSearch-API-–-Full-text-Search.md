@@ -6,7 +6,7 @@ The OpenSearch full-text search must contain the query parameter:   **http://arq
 Main parameter, which contains the whole full-text query
 
 ### Format  
-  
+
 **query**=words to search "expressions to search" -wordToExcludeFromSearchResults
 
 ### Advanced Search
@@ -14,9 +14,9 @@ Main parameter, which contains the whole full-text query
 | **Search Service** | **Description** | **Example** |
 |:------|:-----------------------|:----------|
 | site: | site-only search | site:sapo.pt 
-| sort: | returns results ordered by  <ul><li>ranking (default)</li><li>New</li><li>Old</li></ul>  | sort:new (sort images descending  timestamp ) | 
+| sort: | returns results ordered by  <ul><li>ranking (default)</li><li>New</li><li>Old</li></ul>  | sort:new (sort resources descending  timestamp ) | 
 | type: | returns only docs of the type  | type:pdf |
-| " "     | search images with a expression | "Edith Piaf" (search images containing a expression "Edith Piaf") | 
+| " "     | search pages with a expression | "Edith Piaf" (search pages containing a expression "Edith Piaf") | 
 
 ### Example  
 http://arquivo.pt/opensearch?query=test  
