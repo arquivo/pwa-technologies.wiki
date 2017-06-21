@@ -9,6 +9,15 @@ Main parameter, which contains the whole full-text query
   
 **query**=words to search "expressions to search" -wordToExcludeFromSearchResults
 
+### Advanced Search
+### Search Operators (query terms)
+| **Search Service** | **Description** | **Example** |
+|:------|:-----------------------|:----------|
+| site: | site-only search | site:sapo.pt 
+| sort: | returns results ordered by  <ul><li>ranking (default)</li><li>New</li><li>Old</li></ul>  | sort:new (sort images descending  timestamp ) | 
+| type: | returns only docs of the type  | type:pdf |
+| " "     | search images with a expression | "Edith Piaf" (search images containing a expression "Edith Piaf") | 
+
 ### Example  
 http://arquivo.pt/opensearch?query=test  
 In this example we are searching for all the results for the search with the word *test*
