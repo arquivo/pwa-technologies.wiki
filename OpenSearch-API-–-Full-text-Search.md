@@ -10,7 +10,7 @@ Main parameter, which contains the whole full-text query
 **query**=words to search "expressions to search" -wordToExcludeFromSearchResults
 
 ### Advanced Search
-### Search Operators (query terms)
+#### Search Operators (query terms)
 | **Search Service** | **Description** | **Example** |
 |:------|:-----------------------|:----------|
 | site: | site-only search | site:sapo.pt 
