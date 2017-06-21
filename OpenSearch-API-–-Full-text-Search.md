@@ -24,27 +24,27 @@ Start and end dates to restrict search. It follows the [RFC-3339 - Date and Time
 Both dates must be set.  
 
 ### Format
-**dtstart=**beginDate&**dtend=**endDate
+**dtstart=** beginDate& **dtend=** endDate
 
 ### Example
-**dtstart**=2000-01-01T16:39:57-00:00&**dtend**=2003-01-03T23:39:57-00:00  
+**dtstart** =2000-01-01T16:39:57-00:00&**dtend**=2003-01-03T23:39:57-00:00  
 In the previous example we are searching for results between 1 January 2000 at 16 hours, 39 minutes and 57 seconds, and 3 January 2003 at 23 hours, 39 minutes and 57 seconds.
 
 ## date (**optional**)
 Search results between 2 dates. The dates are represented in 14 digit format.  
 
 ### Format
-**date:**beginTimestamp-endTimestamp  
+**date:** beginTimestamp-endTimestamp  
  
 ### Example
-**date**:19960101000000-20151022163016    
+**date** :19960101000000-20151022163016    
 In the previous example we are requiring that results captured between 01 January 1996 at 00 hours 00 minutes and 00 seconds; and 22 October 2015 at 16 hours 30 minutes and 16 seconds.
 
-##type (**optional**)
+## type (**optional**)
 Mime type of the results  
   
 ### Format  
-**type**:mimeType  
+**type** :mimeType  
   
 ### Examples  
 * type:png
@@ -52,7 +52,7 @@ Mime type of the results
 * type:jpeg
 * type:pdf
 
-##sort & reverse (**optional**)
+## sort & reverse (**optional**)
 Parameter to sort, and sort order.  
   
 ### Format  
@@ -97,7 +97,7 @@ Maximum number of requests for each site. This parameter is similar to   **dedup
 **hitsPerSite**=2
 
 
-#Examples of Requests: 
+# Examples of Requests: 
 [http://arquivo.pt/opensearch?query=publico -sapo+date:19960101000000-20001022163016&hitsPerPage=100&start=0&dedupField=site&hitsPerDup=3](http://arquivo.pt/opensearch?query=publico%20-sapo+date:19960101000000-20001022163016&hitsPerPage=100&start=0&dedupField=site&hitsPerDup=3)
 
 In the previous example, we are searching for results with the word *publico*, without the word *sapo*, between 01 January 1996, and 22 October 2000. We are expecting a maximum of 100 results, starting from the 1st result, and a maximum of 3 results from the same site.
@@ -106,7 +106,8 @@ http://arquivo.pt/opensearch?query=literaturalusocanadiana+type:pdf
   
 In the previous example we are searching for the file *literaturalusocanadiana* whose type is in pdf format.
 
-#Response Parameters
+# Response Parameters
+
 **&lt;opensearch:totalResults&gt;** Total number of results that exist for the URL  
 **&lt;opensearch:startIndex&gt;** Number of the index of the first hit result that is presented  
 **&lt;opensearch:itemsPerPage&gt;** Maximum number of results to present  
