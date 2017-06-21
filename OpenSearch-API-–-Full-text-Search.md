@@ -2,7 +2,7 @@ The OpenSearch full-text search must contain the query parameter:   **http://arq
 
 # Request Parameters:  
 
-##query (required)  
+## query (required)  
 Main parameter, which contains the whole full-text query
 
 ### Format  
