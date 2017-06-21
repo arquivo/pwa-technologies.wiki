@@ -127,7 +127,7 @@ In the previous example we are searching for the file *literaturalusocanadiana* 
  * **&lt;pwa:primaryType&gt;** Primary Type of the Mime Type of the Document
  * **&lt;pwa:subType&gt;** Sub Type of the Mime Type of the Document
 
-#Example of a Detailed Response
+# Example of a Detailed Response
     <?xml version="1.0" encoding="UTF-8" standalone="no"?>
     <rss xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:pwa="http://arquivo.pt/opensearchrss/1.0/" xmlns:time="http://a9.com/-/opensearch/extensions/time/1.0/" version="2.0">
     <channel>
