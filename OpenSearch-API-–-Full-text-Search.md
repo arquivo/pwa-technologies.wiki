@@ -100,31 +100,6 @@ In the previous example there is a request for the results to have a maximum of 
 ## hitsPerSite (optional) 
 Maximum number of requests for each site. This parameter is similar to   **dedupField**=site&**hitsPerDup**=numberOfHits
 
-### Format  
-**hitsPerSite**=numberOfHits### Format  
-**type** :mimeType  
-  
-### Examples  
-* type:png
-* type:image/jpeg
-* type:jpeg
-* type:pdf
-
-## sort & reverse (**optional**)
-Parameter to sort, and sort order.  
-### Format  
-**type** :mimeType  
-  
-### Examples  
-* type:png
-* type:image/jpeg
-* type:jpeg
-* type:pdf
-
-## sort & reverse (**optional**)
-Parameter to sort, and sort order.  
-
-
 ### Example  
 **hitsPerSite**=2
 
@@ -211,7 +186,7 @@ In the previous example we are searching for the file *literaturalusocanadiana* 
     <pwa:subType>html</pwa:subType>
     </item>
     <item>
-    <title>Google</title>
+    <title>Google</title>-
     <source url="http://www.google.pt/">Original URL of Google</source>
     <link>http://arquivo.pt/wayback/20110401022220/http://www.google.pt/</link>
     <pwa:id>20381</pwa:id>
