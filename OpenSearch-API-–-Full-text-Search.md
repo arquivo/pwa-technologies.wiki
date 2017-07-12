@@ -76,17 +76,6 @@ Position of the first result to display, the **default** is **0**
 **start:0**
 
 ## dedupField & hitsPerDup (**optional**)
-### Format  
-**type** :mimeType  
-  
-### Examples  
-* type:png
-* type:image/jpeg
-* type:jpeg
-* type:pdf
-
-## sort & reverse (**optional**)
-Parameter to sort, and sort order.  
 
 The **dedupField** is the parameter that will be limited to a maximum number of repeated results equal to the specified **hitsPerDup**. The default **dedupField** is the **site**, and the **default** **hitsPerDup** is **2**.
 
