@@ -50,12 +50,13 @@ Search results between 2 dates. The dates are represented in 14 digit format.
 **date** :19960101000000-20151022163016    
 In the previous example we are requiring that results captured between 01 January 1996 at 00 hours 00 minutes and 00 seconds; and 22 October 2015 at 16 hours 30 minutes and 16 seconds.
 
-## type (**optional**)
-Mime type of the results  
-    
+## sort & reverse (**optional**)		
+Parameter to sort, and sort order.
+   
 ### Format  
 **sort**=parameterToSort&**reverse**=boolean  
-  
+
+
 ### Example  
 **sort**=date&**reverse**=true  
 In the previous example the results are sorted by date, from the newest result, to the oldest one
