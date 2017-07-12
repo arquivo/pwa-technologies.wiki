@@ -9,14 +9,15 @@ Main parameter, which contains the whole full-text query
 
 **query**=words to search "expressions to search" -wordToExcludeFromSearchResults
 
-### Advanced Search
 #### Search Operators (query terms)
 | **Search Service** | **Description** | **Example** |
 |:------|:-----------------------|:----------|
-| site: | site-only search | site:sapo.pt 
-| sort: | returns results ordered by  <ul><li>ranking (default)</li><li>New</li><li>Old</li></ul>  | sort:new (sort resources descending  timestamp ) | 
-| type: | returns only docs of the type  | type:pdf |
-| " "     | search pages with a expression | "Edith Piaf" (search pages containing a expression "Edith Piaf") | 
+| terms | Full text search, accepts multiple terms | [Albert Einstein](http://arquivo.pt/opensearch?query=Albert+Einstein) 
+| " "     | search pages with a expression | ["Marie Curie"](http://arquivo.pt/opensearch?query=%22Marie%20Curie%22) (search pages containing a expression "Marie Curie") | 
+| site: | Allows you to restrict searches to a particular preserved site (site-only search) | [sports site:www.nytimes.com ](http://arquivo.pt/opensearch?query=sports%20site:www.nytimes.com) 
+| not: | returns results without any of these words | [Albert -Einstein](http://arquivo.pt/opensearch?query=Albert%20-Einstein) | 
+| type: | returns only docs of the mime-type. Examples: <ul><li>type:png</li><li>type:image/png</li><li>type:jpeg</li><li>type:pdf</li></ul> | [books type:image/jpeg](http://arquivo.pt/opensearch?query=books%20type:image/jpeg)|
+
 
 ### Example  
 http://arquivo.pt/opensearch?query=test  
@@ -51,19 +52,7 @@ In the previous example we are requiring that results captured between 01 Januar
 
 ## type (**optional**)
 Mime type of the results  
-  
-### Format  
-**type** :mimeType  
-  
-### Examples  
-* type:png
-* type:image/jpeg
-* type:jpeg
-* type:pdf
-
-## sort & reverse (**optional**)
-Parameter to sort, and sort order.  
-  
+    
 ### Format  
 **sort**=parameterToSort&**reverse**=boolean  
   
@@ -86,6 +75,17 @@ Position of the first result to display, the **default** is **0**
 **start:0**
 
 ## dedupField & hitsPerDup (**optional**)
+### Format  
+**type** :mimeType  
+  
+### Examples  
+* type:png
+* type:image/jpeg
+* type:jpeg
+* type:pdf
+
+## sort & reverse (**optional**)
+Parameter to sort, and sort order.  
 
 The **dedupField** is the parameter that will be limited to a maximum number of repeated results equal to the specified **hitsPerDup**. The default **dedupField** is the **site**, and the **default** **hitsPerDup** is **2**.
 
@@ -100,7 +100,29 @@ In the previous example there is a request for the results to have a maximum of 
 Maximum number of requests for each site. This parameter is similar to   **dedupField**=site&**hitsPerDup**=numberOfHits
 
 ### Format  
-**hitsPerSite**=numberOfHits
+**hitsPerSite**=numberOfHits### Format  
+**type** :mimeType  
+  
+### Examples  
+* type:png
+* type:image/jpeg
+* type:jpeg
+* type:pdf
+
+## sort & reverse (**optional**)
+Parameter to sort, and sort order.  
+### Format  
+**type** :mimeType  
+  
+### Examples  
+* type:png
+* type:image/jpeg
+* type:jpeg
+* type:pdf
+
+## sort & reverse (**optional**)
+Parameter to sort, and sort order.  
+
 
 ### Example  
 **hitsPerSite**=2
