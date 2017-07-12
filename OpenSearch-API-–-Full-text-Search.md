@@ -56,7 +56,6 @@ Parameter to sort, and sort order.
 ### Format  
 **sort**=parameterToSort&**reverse**=boolean  
 
-
 ### Example  
 **sort**=date&**reverse**=true  
 In the previous example the results are sorted by date, from the newest result, to the oldest one
@@ -66,12 +65,12 @@ Maximum number of results to display, the **default** is **10**
 ### Format
 **hitsPerPage**: numberofResults  
 ### Example  
-**hitsPerPage:**10
+**hitsPerPage:** 10
 
 ## start (**optional**)  
 Position of the first result to display, the **default** is **0**  
 ### Format
-**start:**startIndex  
+**start:** startIndex  
 ### Example
 **start:0**
 
