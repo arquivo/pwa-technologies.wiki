@@ -16,7 +16,7 @@ Main parameter, which contains the whole full-text query
 | " "     | search pages with a expression | ["Marie Curie"](http://arquivo.pt/opensearch?query=%22Marie%20Curie%22) (search pages containing a expression "Marie Curie") | 
 | site: | Allows you to restrict searches to a particular preserved site (site-only search) | [sports site:www.nytimes.com ](http://arquivo.pt/opensearch?query=sports%20site:www.nytimes.com) 
 | - | returns results without any of these words | [Albert -Einstein](http://arquivo.pt/opensearch?query=Albert%20-Einstein) | 
-| type: | returns only docs of the mime-type. Examples: <ul><li>type:png</li><li>type:image/png</li><li>type:jpeg</li><li>type:pdf</li></ul> | [books type:image/jpeg](http://arquivo.pt/opensearch?query=books%20type:image/jpeg)|
+| type: | returns only docs of the mime-type. Examples: <ul><li>type:png</li><li>type:jpeg</li><li>type:pdf</li></ul> | [books type:image/jpeg](http://arquivo.pt/opensearch?query=books%20type:image/jpeg)|
 
 
 ### Example  
