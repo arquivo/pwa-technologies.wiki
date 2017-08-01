@@ -24,4 +24,4 @@ To robustify an web page the following code snippet has to be inserted at the bo
 
 ## How _Robustify_ works
 
-
+### Updating
