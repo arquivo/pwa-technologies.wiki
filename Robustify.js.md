@@ -63,7 +63,7 @@ The JSON service, implemented in PHP, starts by making a GET request to the link
 
 If the service receives as a GET parameter, the value soft404detect indicates that we want to parse the 404 soft. For this, the script generates a random link path that returns 404, and generates a hash with that page. It then generates hash of the final page found in the previous step, if they are the same the script assumes that it is soft 404. It should be noted that to enable being functionality has to be sent the Get soft404detect parameter.
 
-**7. Request to arquivo.pt** 
+**7. Redirect ** 
 
 After receiving the response from the service, it is analyzed whether the status code of the response is a 200. If so, a new url is constructed to which the page will be redirected based on the configured settings, which in our case are:
 
