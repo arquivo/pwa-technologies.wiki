@@ -24,4 +24,5 @@ To robustify an web page the following code snippet has to be inserted at the bo
 
 ## How _Robustify_ works
 
+![Robustify diagram](https://github.com/arquivo/pwa-technologies/blob/master/robustifyDiagram.png)
 ### Updating
