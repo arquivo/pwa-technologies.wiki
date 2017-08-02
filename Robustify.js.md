@@ -53,9 +53,10 @@ Process the link, tests if given link is available by calling a JSON service res
 **4.Call the service** 
 
 Calls the JSON service with the following parameters:
-    * Link: the url to be tested
-    * UA: the user agent of the client page
-    * Origin: current page location
+
+  * Link: the url to be tested
+  * UA: the user agent of the client page
+  * Origin: current page location
 
 **5. Process url and 6. Request to link** 
 
@@ -74,7 +75,7 @@ Onde o yyyymmddhhmmss será substituído pela data actual* e o url pelo o url te
 Where yyyymmddhhmmss will be replaced by the current* date and url by the url tested. Before being redirected a popup with the text that is configured in the settings is shown:
 
 `"offlineToVersionurl" : "Página não encontrada  será redirecionado para uma cópia preservada pelo Arquivo.pt."`
-
+https://github.com/arquivo/pwa-technologies/wiki/Robustify.js
 If the answer is not a 200, be sent to the url tested.
 
 *If the anchor tag contains the data-versiondate attribute, this value will be assumed. Otherwise, the current date is considered.
