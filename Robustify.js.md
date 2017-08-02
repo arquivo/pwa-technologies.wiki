@@ -76,7 +76,7 @@ Where yyyymmddhhmmss will be replaced by the current* date and url by the url te
 
 `"offlineToVersionurl" : "Página não encontrada  será redirecionado para uma cópia preservada pelo Arquivo.pt."`
 
-If the answer is not a 200, be sent to the url tested.
+If the answer is a 200, be redirected to the url tested.
 
 *If the anchor tag contains the data-versiondate attribute, this value will be assumed. Otherwise, the current date is considered.
 
