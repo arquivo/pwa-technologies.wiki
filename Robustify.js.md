@@ -54,9 +54,9 @@ Process the link, tests if given link is available by calling a JSON service res
 
 Calls the JSON service with the following parameters:
 
-  * Link: the url to be tested
-  * UA: the user agent of the client page
-  * Origin: current page location
+  * link: the url to be tested
+  * uA: the user agent of the client page
+  * origin: current page location
 
 **5. Process url and 6. Request to link** 
 
