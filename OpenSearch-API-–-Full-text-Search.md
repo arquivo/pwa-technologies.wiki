@@ -106,83 +106,342 @@ In the previous example we are searching for the file *literaturalusocanadiana* 
  * **&lt;pwa:arcoffset&gt;** Offset of the arc file
  * **&lt;pwa:digest&gt;** Digest of the Document
  * **&lt;pwa:tstamp&gt;** Timestamp of the Document in the 14 digit format
- * **&lt;pwa:date&gt;** Date in Epoch format
- * **&lt;pwa:encoding&gt;** Encoding of the Document
- * **&lt;pwa:collection&gt;** Name of the Collection
  * **&lt;pwa:contentLength&gt;** Length of the Content of the Document
  * **&lt;pwa:primaryType&gt;** Primary Type of the Mime Type of the Document
  * **&lt;pwa:subType&gt;** Sub Type of the Mime Type of the Document
 
 # Example of a Detailed Response
     <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-    <rss xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:pwa="http://arquivo.pt/opensearchrss/1.0/" xmlns:time="http://a9.com/-/opensearch/extensions/time/1.0/" version="2.0">
-    <channel>
-    <title>PWA Search Engine</title>
-    <description>PWA search results for query: closestdate:20141121162807 exacturl:NWWD5YIRDRQE65XZNWCTA6KXNA exacturl:75UKKR6LAREDSZ4NBKDXATCKAU</description>
-    <link>http://archive.pt</link>
-    <opensearch:totalResults>33</opensearch:totalResults>
-    <opensearch:startIndex>5</opensearch:startIndex>
-    <opensearch:itemsPerPage>3</opensearch:itemsPerPage>
-    <opensearch:Query role="request" searchTerms="closestdate:20141121162807 exacturl:NWWD5YIRDRQE65XZNWCTA6KXNA exacturl:75UKKR6LAREDSZ4NBKDXATCKAU" startPage="1"/>
-    <item>
-    <title>Google</title>
-    <source url="http://www.google.pt/">Original URL of Google</source>
-    <link>http://arquivo.pt/wayback/20120122183820/http://www.google.pt/</link>
-    <pwa:id>785</pwa:id>
-    <pwa:index>9</pwa:index>
-    <pwa:arcname>IAH-20120122115551-03657-p13.arquivo.pt</pwa:arcname>
-    <pwa:arcoffset>90721970</pwa:arcoffset>
-    <pwa:segment>20121102194309-AWP12</pwa:segment>
-    <pwa:digest>9886a6fd4f9c2a47e9ea9e3eeb9df969</pwa:digest>
-    <pwa:tstamp>20120122121523000</pwa:tstamp>
-    <pwa:date>1327234523</pwa:date>
-    <pwa:encoding>windows-1252</pwa:encoding>
-    <pwa:collection>AWP12</pwa:collection>
-    <pwa:arcname>IAH-20120122115551-03657-p13.arquivo.pt</pwa:arcname>
-    <pwa:arcoffset>90721970</pwa:arcoffset>
-    <pwa:contentLength>10817</pwa:contentLength>
-    <pwa:primaryType>text</pwa:primaryType>
-    <pwa:subType>html</pwa:subType>
-    </item>
-    <item>
-    <title>Google</title>
-    <source url="http://www.google.pt/">Original URL of Google</source>
-    <link>http://arquivo.pt/wayback/20110622063800/http://www.google.pt/</link>
-    <pwa:id>1234</pwa:id>
-    <pwa:index>10</pwa:index>
-    <pwa:arcname>IAH-20110621183318-00060-p13.arquivo.pt</pwa:arcname>
-    <pwa:arcoffset>64653758</pwa:arcoffset>
-    <pwa:segment>20120822134819-EAWP2</pwa:segment>
-    <pwa:digest>b9c88c44e8aae15f8acb6aa0a65551fd</pwa:digest>
-    <pwa:tstamp>20110621185842000</pwa:tstamp>
-    <pwa:date>1308682722</pwa:date>
-    <pwa:encoding>windows-1252</pwa:encoding>
-    <pwa:collection>EAWP2</pwa:collection>
-    <pwa:arcname>IAH-20110621183318-00060-p13.arquivo.pt</pwa:arcname>
-    <pwa:arcoffset>64653758</pwa:arcoffset>
-    <pwa:contentLength>10244</pwa:contentLength>
-    <pwa:primaryType>text</pwa:primaryType>
-    <pwa:subType>html</pwa:subType>
-    </item>
-    <item>
-    <title>Google</title>-
-    <source url="http://www.google.pt/">Original URL of Google</source>
-    <link>http://arquivo.pt/wayback/20110401022220/http://www.google.pt/</link>
-    <pwa:id>20381</pwa:id>
-    <pwa:index>11</pwa:index>
-    <pwa:arcname>IAH-20110331221911-00050-p12.arquivo.pt</pwa:arcname>
-    <pwa:arcoffset>4215736</pwa:arcoffset>
-    <pwa:segment>20120102152838-FAWP4</pwa:segment>
-    <pwa:digest>21b237a09e2972257bb20db10370e0a5</pwa:digest>
-    <pwa:tstamp>20110331222914000</pwa:tstamp>
-    <pwa:date>1301610554</pwa:date>
-    <pwa:encoding>windows-1252</pwa:encoding>
-    <pwa:collection>FAWP420110331</pwa:collection>
-    <pwa:arcname>IAH-20110331221911-00050-p12.arquivo.pt</pwa:arcname>
-    <pwa:arcoffset>4215736</pwa:arcoffset>
-    <pwa:contentLength>9507</pwa:contentLength>
-    <pwa:primaryType>text</pwa:primaryType>
-    <pwa:subType>html</pwa:subType>
-    </item>
+	<rss xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:pwa="http://arquivo.pt/opensearchrss/1.0/" xmlns:time="http://a9.com/-/opensearch/extensions/time/1.0/" version="2.0">
+	<channel>
+	<title>PWA Search Engine</title>
+	<description>PWA search results for query: publico -sapo date:19960101000000-20001022163016</description>
+	<link>http://archive.pt</link>
+	<opensearch:totalResults>26229</opensearch:totalResults>
+	<opensearch:startIndex>0</opensearch:startIndex>
+	<opensearch:itemsPerPage>100</opensearch:itemsPerPage>
+	<opensearch:Query role="request" searchTerms="publico -sapo date:19960101000000-20001022163016" startPage="1"/>
+	<item>
+	<title>@publico.pt</title>
+	<source url="http://www.publico.pt/">Original URL of @publico.pt</source>
+	<link>http://arquivo.pt/wayback/20000511053400/http://www.publico.pt/</link>
+	<pwa:id>31480</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-EMBEDS-2000-GROUP-BAW-20100830000000-00000</pwa:arcname>
+	<pwa:arcoffset>7243282</pwa:arcoffset>
+	<pwa:digest>d28565d6be25ada612199cd0e57ef0b9</pwa:digest>
+	<pwa:tstamp>20000511012415000</pwa:tstamp>
+	<pwa:contentLength>45149</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>PUBLICO</title>
+	<source url="http://www.publico.pt/">Original URL of PUBLICO</source>
+	<link>http://arquivo.pt/wayback/19961013214700/http://www.publico.pt/</link>
+	<pwa:id>94</pwa:id>
+	<pwa:index>1</pwa:index>
+	<pwa:arcname>AWP-Roteiro-20090510220155-00000</pwa:arcname>
+	<pwa:arcoffset>14049529</pwa:arcoffset>
+	<pwa:digest>b3a7c368761624c1f9c13c533d402edb</pwa:digest>
+	<pwa:tstamp>19961013182712000</pwa:tstamp>
+	<pwa:contentLength>1838</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>PUBLICO</title>
+	<source url="http://www.publico.com/">Original URL of PUBLICO</source>
+	<link>http://arquivo.pt/wayback/19961013214920/http://www.publico.com/</link>
+	<pwa:id>668</pwa:id>
+	<pwa:index>1</pwa:index>
+	<pwa:arcname>AWP-Roteiro-20090510220155-00000</pwa:arcname>
+	<pwa:arcoffset>11798050</pwa:arcoffset>
+	<pwa:digest>47dae33a2d654e4aef92156bbbfd1409</pwa:digest>
+	<pwa:tstamp>19961013175614000</pwa:tstamp>
+	<pwa:contentLength>442</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>Seccoes do PUBLICO</title>
+	<source url="http://www.publico.pt/publico/hoje/">Original URL of Seccoes do PUBLICO</source>
+	<link>http://arquivo.pt/wayback/19961013222020/http://www.publico.pt/publico/hoje/</link>
+	<pwa:id>669</pwa:id>
+	<pwa:index>1</pwa:index>
+	<pwa:arcname>AWP-Roteiro-20090510220155-00000</pwa:arcname>
+	<pwa:arcoffset>14013371</pwa:arcoffset>
+	<pwa:digest>c6981bee2ac59d035105a9a8b4dbd9d7</pwa:digest>
+	<pwa:tstamp>19961013182714000</pwa:tstamp>
+	<pwa:contentLength>3982</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>HTImage error</title>
+	<source url="http://publico.publico.pt/htbin/htimage/ar95/map">Original URL of HTImage error</source>
+	<link>http://arquivo.pt/wayback/19961014100020/http://publico.publico.pt/htbin/htimage/ar95/map</link>
+	<pwa:id>12230</pwa:id>
+	<pwa:index>1</pwa:index>
+	<pwa:arcname>AWP-Roteiro-20090510220155-00000</pwa:arcname>
+	<pwa:arcoffset>14308112</pwa:arcoffset>
+	<pwa:digest>5d2f883f9283e43dcf6f881ae58bbbc0</pwa:digest>
+	<pwa:tstamp>19961013182756000</pwa:tstamp>
+	<pwa:contentLength>315</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>@publico.pt</title>
+	<source url="http://publico.pt/">Original URL of @publico.pt</source>
+	<link>http://arquivo.pt/wayback/19990125200500/http://publico.pt/</link>
+	<pwa:id>16313449</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-EMBEDS-1999-GROUP-AAD-20100830000000-00000</pwa:arcname>
+	<pwa:arcoffset>39435806</pwa:arcoffset>
+	<pwa:digest>0962de2c2c8017fa25ac8c83d04508fd</pwa:digest>
+	<pwa:tstamp>19990125091539000</pwa:tstamp>
+	<pwa:contentLength>24400</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>@publico.pt</title>
+	<source url="http://publico.pt/">Original URL of @publico.pt</source>
+	<link>http://arquivo.pt/wayback/19991111103100/http://publico.pt/</link>
+	<pwa:id>16417108</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-1999-GROUP-AED-20100830000000-00000</pwa:arcname>
+	<pwa:arcoffset>18406135</pwa:arcoffset>
+	<pwa:digest>5aee2156cfaab1e4d652d09f2581e94f</pwa:digest>
+	<pwa:tstamp>19991111035124000</pwa:tstamp>
+	<pwa:contentLength>30392</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>@publico.pt</title>
+	<source url="http://publico.pt/">Original URL of @publico.pt</source>
+	<link>http://arquivo.pt/wayback/19991012191740/http://publico.pt/</link>
+	<pwa:id>31340718</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-EMBEDS-1999-GROUP-AAA-20100830000000-00000</pwa:arcname>
+	<pwa:arcoffset>2066524</pwa:arcoffset>
+	<pwa:digest>50d5d79d2e18f7e0dfee5ec6b488dbca</pwa:digest>
+	<pwa:tstamp>19991012081140000</pwa:tstamp>
+	<pwa:contentLength>30890</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>@publico.pt</title>
+	<source url="http://calvin.publico.pt/">Original URL of @publico.pt</source>
+	<link>http://arquivo.pt/wayback/19990125094000/http://calvin.publico.pt/</link>
+	<pwa:id>1365832</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-1999-GROUP-AEO-20100830000000-00000</pwa:arcname>
+	<pwa:arcoffset>902481</pwa:arcoffset>
+	<pwa:digest>0962de2c2c8017fa25ac8c83d04508fd</pwa:digest>
+	<pwa:tstamp>19990125085003000</pwa:tstamp>
+	<pwa:contentLength>24400</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>@publico.pt</title>
+	<source url="http://hobbes.publico.pt/">Original URL of @publico.pt</source>
+	<link>http://arquivo.pt/wayback/19990125095100/http://hobbes.publico.pt/</link>
+	<pwa:id>76099319</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-1999-GROUP-AEO-20100830000000-00000</pwa:arcname>
+	<pwa:arcoffset>1190543</pwa:arcoffset>
+	<pwa:digest>3f5ae40833eb2ff537134487b0251fb2</pwa:digest>
+	<pwa:tstamp>19990125090103000</pwa:tstamp>
+	<pwa:contentLength>20095</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>PÚBLICO ON-LINE</title>
+	<source url="http://publico.publico.pt/">Original URL of PÚBLICO ON-LINE</source>
+	<link>http://arquivo.pt/wayback/19961221173600/http://publico.publico.pt/</link>
+	<pwa:id>1257150</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-1996-GROUP-AAD-20100830000000-00001</pwa:arcname>
+	<pwa:arcoffset>74399522</pwa:arcoffset>
+	<pwa:digest>fb7d3e20a29f70d96e8dcf73215dc904</pwa:digest>
+	<pwa:tstamp>19961221055642000</pwa:tstamp>
+	<pwa:contentLength>3873</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>Index of /publico</title>
+	<source url="http://calvin.publico.pt/publico/">Original URL of Index of /publico</source>
+	<link>http://arquivo.pt/wayback/19981202160000/http://calvin.publico.pt/publico/</link>
+	<pwa:id>46202449</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-1998-GROUP-ABZ-20100830000000-00000</pwa:arcname>
+	<pwa:arcoffset>5746287</pwa:arcoffset>
+	<pwa:digest>86e87cd9671fd7ed73f2c14e6419c288</pwa:digest>
+	<pwa:tstamp>19981202151003000</pwa:tstamp>
+	<pwa:contentLength>773</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>Serviço Publico</title>
+	<source url="http://bill.publico.pt/servico/index.html">Original URL of Serviço Publico</source>
+	<link>http://arquivo.pt/wayback/20000610144200/http://bill.publico.pt/servico/index.html</link>
+	<pwa:id>1607777</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-2000-GROUP-AQD-20100830000000-00000</pwa:arcname>
+	<pwa:arcoffset>21973882</pwa:arcoffset>
+	<pwa:digest>9a99c82ed6068a91a7b7f78e113cbeeb</pwa:digest>
+	<pwa:tstamp>20000610030242000</pwa:tstamp>
+	<pwa:contentLength>17524</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>Serviço Publico</title>
+	<source url="http://bill.publico.pt/servico/index.html">Original URL of Serviço Publico</source>
+	<link>http://arquivo.pt/wayback/20001002103840/http://bill.publico.pt/servico/index.html</link>
+	<pwa:id>1668414</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-2000-GROUP-AAJ-20100830000000-00000</pwa:arcname>
+	<pwa:arcoffset>22560831</pwa:arcoffset>
+	<pwa:digest>c9829a9f3c3cd82c5bc25fc7b1395f48</pwa:digest>
+	<pwa:tstamp>20001001210249000</pwa:tstamp>
+	<pwa:contentLength>17781</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>Serviço Publico</title>
+	<source url="http://bill.publico.pt/servico/index.html">Original URL of Serviço Publico</source>
+	<link>http://arquivo.pt/wayback/20000308070400/http://bill.publico.pt/servico/index.html</link>
+	<pwa:id>16473668</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>FCCN-PT-HISTORICAL-ia400107.20080826104048</pwa:arcname>
+	<pwa:arcoffset>76215508</pwa:arcoffset>
+	<pwa:digest>128c7c1c7aae1ad63aa0e0d367857035</pwa:digest>
+	<pwa:tstamp>20000307165451000</pwa:tstamp>
+	<pwa:contentLength>16424</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>Publico.pt - Ultima Hora</title>
+	<source url="http://ultimahora.publico.pt/">Original URL of Publico.pt - Ultima Hora</source>
+	<link>http://arquivo.pt/wayback/20001019135240/http://ultimahora.publico.pt/</link>
+	<pwa:id>27927</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>FCCN-PT-HISTORICAL-ia400114.20090107181906</pwa:arcname>
+	<pwa:arcoffset>54775559</pwa:arcoffset>
+	<pwa:digest>38a97bcedc5bd49a6139cc0b570ff400</pwa:digest>
+	<pwa:tstamp>20001018223655000</pwa:tstamp>
+	<pwa:contentLength>1403</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>Publico.pt - Ultima Hora</title>
+	<source url="http://ultimahora.publico.pt/">Original URL of Publico.pt - Ultima Hora</source>
+	<link>http://arquivo.pt/wayback/20000824134640/http://ultimahora.publico.pt/</link>
+	<pwa:id>46498780</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>FCCN-PT-HISTORICAL-ia400114.20090107170454</pwa:arcname>
+	<pwa:arcoffset>52649186</pwa:arcoffset>
+	<pwa:digest>38a97bcedc5bd49a6139cc0b570ff400</pwa:digest>
+	<pwa:tstamp>20000824101013000</pwa:tstamp>
+	<pwa:contentLength>1403</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>publico</title>
+	<source url="http://www.oacaso.pt/dancas/n5-i.html">Original URL of publico</source>
+	<link>http://arquivo.pt/wayback/19980613214700/http://www.oacaso.pt/dancas/n5-i.html</link>
+	<pwa:id>46192946</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-1998-GROUP-AAP-20100830000000-00000</pwa:arcname>
+	<pwa:arcoffset>62501595</pwa:arcoffset>
+	<pwa:digest>32769c9d83cb3ec43f0569c0441489fe</pwa:digest>
+	<pwa:tstamp>19980613200706000</pwa:tstamp>
+	<pwa:contentLength>1591</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>publico</title>
+	<source url="http://www.oacaso.pt/dancas/n5-p.html">Original URL of publico</source>
+	<link>http://arquivo.pt/wayback/19980614044040/http://www.oacaso.pt/dancas/n5-p.html</link>
+	<pwa:id>46192947</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-1998-GROUP-AAP-20100830000000-00000</pwa:arcname>
+	<pwa:arcoffset>62456174</pwa:arcoffset>
+	<pwa:digest>e574a5ee1da5da495c218282c04192ec</pwa:digest>
+	<pwa:tstamp>19980613200431000</pwa:tstamp>
+	<pwa:contentLength>1654</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>publico</title>
+	<source url="http://www.argus.pt/asstinsp/publico.htm">Original URL of publico</source>
+	<link>http://arquivo.pt/wayback/19980113181240/http://www.argus.pt/asstinsp/publico.htm</link>
+	<pwa:id>1310659</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-1998-GROUP-AAZ-20100830000000-00000</pwa:arcname>
+	<pwa:arcoffset>7239961</pwa:arcoffset>
+	<pwa:digest>8d6d356b9a75c155c28581d1b24be092</pwa:digest>
+	<pwa:tstamp>19980113125619000</pwa:tstamp>
+	<pwa:contentLength>1229</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>publico</title>
+	<source url="http://www.terravista.pt/IlhadoMel/4892/publico.htm">Original URL of publico</source>
+	<link>http://arquivo.pt/wayback/20001019110640/http://www.terravista.pt/IlhadoMel/4892/publico.htm</link>
+	<pwa:id>76449484</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>FCCN-PT-HISTORICAL-ia400332.20090107191358</pwa:arcname>
+	<pwa:arcoffset>34655846</pwa:arcoffset>
+	<pwa:digest>30970df2df5eb22a21d5492303cc5608</pwa:digest>
+	<pwa:tstamp>20001019041025000</pwa:tstamp>
+	<pwa:contentLength>4831</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>PUBLICO</title>
+	<source url="http://www.eb23-pataias.rcts.pt/jorjunho/PUBLICO.html">Original URL of PUBLICO</source>
+	<link>http://arquivo.pt/wayback/20000707124900/http://www.eb23-pataias.rcts.pt/jorjunho/PUBLICO.html</link>
+	<pwa:id>16589074</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>FCCN-PT-HISTORICAL-ia400119.20090107084339</pwa:arcname>
+	<pwa:arcoffset>613511</pwa:arcoffset>
+	<pwa:digest>208d102a7705917890ff718df9ebf44c</pwa:digest>
+	<pwa:tstamp>20000707015939000</pwa:tstamp>
+	<pwa:contentLength>3064</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
+	<item>
+	<title>PUBLICO</title>
+	<source url="http://www.eb23-pataias.rcts.pt/jorjunho/PUBLICO.html">Original URL of PUBLICO</source>
+	<link>http://arquivo.pt/wayback/20001006010400/http://www.eb23-pataias.rcts.pt/jorjunho/PUBLICO.html</link>
+	<pwa:id>31575574</pwa:id>
+	<pwa:index>0</pwa:index>
+	<pwa:arcname>PT-HISTORICAL-2000-GROUP-AAP-20100830000000-00000</pwa:arcname>
+	<pwa:arcoffset>25394523</pwa:arcoffset>
+	<pwa:digest>208d102a7705917890ff718df9ebf44c</pwa:digest>
+	<pwa:tstamp>20001005150436000</pwa:tstamp>
+	<pwa:contentLength>3064</pwa:contentLength>
+	<pwa:primaryType>text</pwa:primaryType>
+	<pwa:subType>html</pwa:subType>
+	</item>
     </channel>
     </rss>
