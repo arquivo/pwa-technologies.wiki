@@ -29,17 +29,6 @@ In the previous example we are searching for all the results for the search with
 [http://arquivo.pt/opensearch?query=products -companies](http://arquivo.pt/opensearch?query=products%20-companies)  
 In the previous example we are searching for results with the word *products*, but without the word *companies*.  
   
-## dtstart&dtend (optional)
-Start and end dates to restrict search. It follows the [RFC-3339 - Date and Time on the Internet: Timestamps](http://www.ietf.org/rfc/rfc3339.txt).  
-Both dates must be set.  
-
-### Format
-**dtstart=** beginDate& **dtend=** endDate
-
-### Example
-**dtstart** =2000-01-01T16:39:57-00:00&**dtend**=2003-01-03T23:39:57-00:00  
-In the previous example we are searching for results between 1 January 2000 at 16 hours, 39 minutes and 57 seconds, and 3 January 2003 at 23 hours, 39 minutes and 57 seconds.
-
 ## date (**optional**)
 Search results between 2 dates. The dates are represented in 14 digit format.  
 
