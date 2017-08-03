@@ -28,13 +28,13 @@ In the previous example we are searching for all the results for the search with
 
 [http://arquivo.pt/opensearch?query=products -companies](http://arquivo.pt/opensearch?query=products%20-companies)  
 In the previous example we are searching for results with the word *products*, but without the word *companies*.  
-  
+
 ## date (**optional**)
 Search results between 2 dates. The dates are represented in 14 digit format.  
 
 ### Format
 **date:** beginTimestamp-endTimestamp  
- 
+
 ### Example
 **date** :19960101000000-20151022163016    
 In the previous example we are requiring that results captured between 01 January 1996 at 00 hours 00 minutes and 00 seconds; and 22 October 2015 at 16 hours 30 minutes and 16 seconds.
@@ -106,7 +106,9 @@ In the previous example we are searching for the file *literaturalusocanadiana* 
  * **&lt;pwa:arcoffset&gt;** Offset of the arc file
  * **&lt;pwa:digest&gt;** Digest of the Document
  * **&lt;pwa:tstamp&gt;** Timestamp of the Document in the 14 digit format
- * **&lt;pwa:date&gt;** Digest of the Document
+ * **&lt;pwa:date&gt;** Date in Epoch format
+ * **&lt;pwa:encoding&gt;** Encoding of the Document
+ * **&lt;pwa:collection&gt;** Name of the Collection
  * **&lt;pwa:contentLength&gt;** Length of the Content of the Document
  * **&lt;pwa:primaryType&gt;** Primary Type of the Mime Type of the Document
  * **&lt;pwa:subType&gt;** Sub Type of the Mime Type of the Document
