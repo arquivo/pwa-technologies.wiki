@@ -1,13 +1,13 @@
 API Rest that returns resources (image) collected and accessible by [OpenSearch](https://github.com/arquivo/pywb-opensearch-cdx). All images are taken from each returned site. Then, a selection of images containing at least one search term is made. Delete the duplicates based on the digest returned by the [CDX Server](https://github.com/ikreymer/pywb/wiki/CDX-Server-API) , we developed a ranking based on the quantity/position of each term in the research.
 
 
-# Request
+# Request Parameters
 **Input attributes**
 * ``query``: query is searching (search text with/without search operators)
 * ``start``: start index to search in openSearch (default:0)
 * ``stamp``: time interval to search, format: startDate-endDate (default:"19960101000000-20151022163016") 
 
-# Response
+# Response Elements
 
 **Output attributes**
 * ``url``: link to resource
