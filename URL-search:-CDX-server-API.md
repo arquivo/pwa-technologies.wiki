@@ -36,7 +36,7 @@ Instead of specifying a separate matchType parameter, wildcards may be used in t
 Setting limit= will limit the number of index lines returned. Limit must be set to a positive integer. If no limit is provided, all the matching lines are returned, which may be slow.
 For example [http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&**limit=1500**](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&limit=1500) will show the first 1500 results.
 
-##sort
+## sort
 
 The sort param can be set as follows:
 
