@@ -13,4 +13,4 @@ Setting from=<ts> or to=<ts> will restrict the results to the given date/time ra
 
 Timestamps may be <=14 digits and will be padded to either lower or upper bound.
 
-For example, [http://arquivo.pt/wayback/-cdx?url=sapo.pt&from=2014&to=2014](http://arquivo.pt/wayback/-cdx?url=sapo.pt&from=2014&to=2014) will return results of sapo.pt that have a timestamp between 20140101000000 and 20141231235959
+For example, [http://arquivo.pt/wayback/-cdx?url=sapo.pt&from=**2014**&to=**2014**](http://arquivo.pt/wayback/-cdx?url=sapo.pt&from=2014&to=2014) will return results of sapo.pt that have a timestamp between **20140101000000** and **20141231235959**
