@@ -48,6 +48,8 @@ The sort param can be set as follows:
 
 Setting **output=json** will return each line as a proper JSON dictionary. (**Default format is text** which will return the native format of the underlying CDX index, and may not be consistent). Using output=json is recommended for extensive analysis.
 
+Example: [http://arquivo.pt/wayback/-cdx?url=publico.pt&**output=json**](http://arquivo.pt/wayback/-cdx?url=publico.pt&output=json)
+
 ### `filter`
 
 The `filter` param can be specified multiple times to filter by specific fields in the cdx index. Field names correspond to the fields returned in the JSON output. Filters can be specified as follows:
