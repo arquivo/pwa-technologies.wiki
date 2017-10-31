@@ -35,3 +35,11 @@ Instead of specifying a separate matchType parameter, wildcards may be used in t
 ## limit
 Setting limit= will limit the number of index lines returned. Limit must be set to a positive integer. If no limit is provided, all the matching lines are returned, which may be slow.
 For example [http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&**limit=1500**](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&limit=1500) will show the first 1500 results.
+
+##sort
+
+The sort param can be set as follows:
+
+**reverse** -- will sort the matching captures in reverse order. It is only recommended for exact query as reverse a large match may be very slow.
+
+**closest** -- setting this option also requires setting closest=<ts> where <ts> is a specific timestamp to sort by. This option will only work correctly for exact query and is useful for sorting captures based no time distance from a certain timestamp. 
