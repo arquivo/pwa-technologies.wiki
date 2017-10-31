@@ -21,7 +21,7 @@ The cdx-server supports the following matchType
 
 **exact** -- default setting, will return captures that match the url exactly
 
-**prefix** -- return captures that begin with a specified path, eg: http://example.com/path/*
+**prefix** -- return captures that begin with a specified path, eg: http://sapo.pt/noticias/*
 
 **host** -- return captures which for a begin host (the path segment is ignored if specified)
 
