@@ -29,7 +29,7 @@ The cdx-server supports the following matchType
 
 Instead of specifying a separate matchType parameter, wildcards may be used in the url:
 
- [http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/*](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/*) is equivalent to   [http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix)
-[ http://arquivo.pt/wayback/-cdx?url=*.sapo.pt]( http://arquivo.pt/wayback/-cdx?url=*.sapo.pt) is equivalent to [http://arquivo.pt/wayback/-cdx?url=sapo.pt&matchType=domain](http://arquivo.pt/wayback/-cdx?url=sapo.pt&matchType=domain)
+ * [http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/*](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/*) is equivalent to   [http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix)
+* [ http://arquivo.pt/wayback/-cdx?url=*.sapo.pt]( http://arquivo.pt/wayback/-cdx?url=*.sapo.pt) is equivalent to [http://arquivo.pt/wayback/-cdx?url=sapo.pt&matchType=domain](http://arquivo.pt/wayback/-cdx?url=sapo.pt&matchType=domain)
 
 
