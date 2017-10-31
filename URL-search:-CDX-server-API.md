@@ -14,3 +14,22 @@ Setting from=<ts> or to=<ts> will restrict the results to the given date/time ra
 Timestamps may be <=14 digits and will be padded to either lower or upper bound.
 
 For example, [http://arquivo.pt/wayback/-cdx?url=sapo.pt&from=**2014**&to=**2014**](http://arquivo.pt/wayback/-cdx?url=sapo.pt&from=2014&to=2014) will return results of sapo.pt that have a timestamp between **20140101000000** and **20141231235959**
+
+## matchType
+
+The cdx-server supports the following matchType
+
+**exact** -- default setting, will return captures that match the url exactly
+
+**prefix** -- return captures that begin with a specified path, eg: http://example.com/path/*
+
+**host** -- return captures which for a begin host (the path segment is ignored if specified)
+
+**domain** -- return captures for the current host and all subdomains, eg. *.example.com
+
+Instead of specifying a separate matchType parameter, wildcards may be used in the url:
+
+ [http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/*](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/*) is equivalent to   [http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix)
+[ http://arquivo.pt/wayback/-cdx?url=*.sapo.pt]( http://arquivo.pt/wayback/-cdx?url=*.sapo.pt) is equivalent to [http://arquivo.pt/wayback/-cdx?url=sapo.pt&matchType=domain](http://arquivo.pt/wayback/-cdx?url=sapo.pt&matchType=domain)
+
+
