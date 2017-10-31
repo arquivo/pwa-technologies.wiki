@@ -19,13 +19,13 @@ Example: [http://arquivo.pt/wayback/-cdx?url=sapo.pt&from=**2014**&to=**2014**](
 
 The cdx-server supports the following matchType
 
-**exact** -- default setting, will return captures that match the url exactly
+* **exact** -- default setting, will return captures that match the url exactly
 
-**prefix** -- return captures that begin with a specified path, eg: http://sapo.pt/noticias/*
+* **prefix** -- return captures that begin with a specified path, eg: http://sapo.pt/noticias/*
 
-**host** -- return captures which for a begin host (the path segment is ignored if specified)
+* **host** -- return captures which for a begin host (the path segment is ignored if specified)
 
-**domain** -- return captures for the current host and all subdomains, eg. *.example.com
+* **domain** -- return captures for the current host and all subdomains, eg. *.example.com
 
 Instead of specifying a separate matchType parameter, wildcards may be used in the url:
 
@@ -41,9 +41,9 @@ Example: [http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchT
 
 The sort param can be set as follows:
 
-**reverse** -- will sort the matching captures in reverse order. It is only recommended for exact query as reverse a large match may be very slow.
+* **reverse**: will sort the matching captures in reverse order. It is only recommended for exact query as reverse a large match may be very slow.
 
-**closest** -- setting this option also requires setting closest=<ts> where <ts> is a specific timestamp to sort by. This option will only work correctly for exact query and is useful for sorting captures based no time distance from a certain timestamp. 
+* **closest**: setting this option also requires setting closest=<ts> where <ts> is a specific timestamp to sort by. This option will only work correctly for exact query and is useful for sorting captures based no time distance from a certain timestamp. 
 
 ## output (JSON output)
 
