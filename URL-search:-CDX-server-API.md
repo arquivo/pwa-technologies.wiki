@@ -47,3 +47,34 @@ The sort param can be set as follows:
 ## output (JSON output)
 
 Setting **output=json** will return each line as a proper JSON dictionary. (**Default format is text** which will return the native format of the underlying CDX index, and may not be consistent). Using output=json is recommended for extensive analysis.
+
+### `filter`
+
+The `filter` param can be specified multiple times to filter by specific fields in the cdx index. Field names correspond to the fields returned in the JSON output. Filters can be specified as follows:
+
+ * `...coll-cdx?url=example.com/*&filter==mime:text/html&filter=!=status:200`
+  Return captures from example.com/* where mime is text/html and http status is not 200.
+* `...coll-cdx?url=example.com&matchType=domain&filter=~url:.*\.php$`
+  Return captures from the domain example.com which URL ends in `.php`.
+
+The `!` modifier before `=status` indicates negation. The `=` and `~` modifiers are optional and specify exact resp. regular expression matches. The default (no specific modifier) is to filter whether the  query string is contained in the field value. Negation and exact/regex modifier may be combined, eg. `filter=!~text/.*`
+
+The formal syntax is: `filter=<fieldname>:[!][=|~]<expression>` with the following modifiers:
+
+modifier(s)    | example                   | description
+---------------|---------------------------|---------------------------------------
+ (no modifier) | `filter=mime:html`        | field "mime" contains string "html"
+ `=`           | `filter==mime:text/html`  | exact match: field "mime" is "text/html"
+ `~`           | `filter=~mime:.*/html$`   | regex match: expression matches beginning of field "mime" (cf. [re.match](https://docs.python.org/3/library/re.html#re.match))
+ `!`           | `filter=!mime:html`       | field "mime" does not contain string "html"
+ `!=`          | `filter=!=mime:text/html` | field "mime" is not "text/html"
+ `!~`          | `filter=!~mime:.*/html`   | expression does not match beginning of field "mime"
+
+### `fl`
+
+The `fl` param can be used to specify which fields to include in the output. The standard available fields are usually: `urlkey`, `timestamp`, `url`, `mime`, `status`, `digest`, `length`, `offset`, `filename`
+
+If a minimal cdx index is used, the `mime` and `status` fields may not be available. Additional fields may be introduced in the future, especially in the CDX JSON format.
+
+Fields can be comma delimited, for example `fl=urlkey,timestamp` will only include the `urlkey`, `timestamp` and `filename` in the output.
+
