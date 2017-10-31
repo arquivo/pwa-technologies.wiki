@@ -46,4 +46,4 @@ The sort param can be set as follows:
 
 ## output (JSON output)
 
-Setting **output=json** will return each line as a proper JSON dictionary. (**Default format is text** which will return the native format of the underlying CDX index, and may not be consistent). Using output=json is recommended for extensive analysis.
+Setting **output=json** will return each line as a proper JSON dictionary. ( **Default format is text** which will return the native format of the underlying CDX index, and may not be consistent). Using output=json is recommended for extensive analysis.
