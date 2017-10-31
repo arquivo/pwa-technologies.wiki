@@ -32,4 +32,5 @@ Instead of specifying a separate matchType parameter, wildcards may be used in t
  * [?url=http://www.sapo.pt/noticias/*](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/*) is equivalent to   [?url=http://www.sapo.pt/noticias/&**matchType=prefix**](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix)
 * [?url=*.sapo.pt]( http://arquivo.pt/wayback/-cdx?url=*.sapo.pt) is equivalent to [?url=sapo.pt&**matchType=domain**](http://arquivo.pt/wayback/-cdx?url=sapo.pt&matchType=domain)
 
-
+## limit
+Setting limit= will limit the number of index lines returned. Limit must be set to a positive integer. If no limit is provided, all the matching lines are returned, which may be slow.
