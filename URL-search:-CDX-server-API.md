@@ -55,10 +55,8 @@ Example: [http://arquivo.pt/wayback/-cdx?url=publico.pt&**output=json**](http://
 
 The `filter` param can be specified multiple times to filter by specific fields in the cdx index. Field names correspond to the fields returned in the JSON output. Filters can be specified as follows:
 
- * [`?url=publico.pt/*&filter==mime:text/html&filter=!=status:200`](http://arquivo.pt/wayback/-cdx?url=publico.pt/*&filter==mime:text/html&filter=!=status:200)
+[`?url=publico.pt/*&filter==mime:text/html&filter=!=status:200`](http://arquivo.pt/wayback/-cdx?url=publico.pt/*&filter==mime:text/html&filter=!=status:200)
   Return captures from publico.pt/* where mime is text/html and http status is not 200.
-* [`?url=sapo.pt&matchType=domain&filter=~url:.*\.html$`](http://arquivo.pt/wayback/-cdx?url=sapo.pt&matchType=domain&filter=~url:.*\.html$)
-  Return captures from the domain sapo.pt which URL ends in `.html`.
 
 The `!` modifier before `=status` indicates negation. The `=` and `~` modifiers are optional and specify exact resp. regular expression matches. The default (no specific modifier) is to filter whether the  query string is contained in the field value. Negation and exact/regex modifier may be combined, eg. `filter=!~text/.*`
 
