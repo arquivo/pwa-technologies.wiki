@@ -55,8 +55,8 @@ Example: [http://arquivo.pt/wayback/-cdx?url=publico.pt&**output=json**](http://
 
 The `filter` param can be specified multiple times to filter by specific fields in the cdx index. Field names correspond to the fields returned in the JSON output. Filters can be specified as follows:
 
- * `...coll-cdx?url=example.com/*&filter==mime:text/html&filter=!=status:200`
-  Return captures from example.com/* where mime is text/html and http status is not 200.
+ * [`?url=publico.pt/*&filter==mime:text/html&filter=!=status:200`](http://arquivo.pt/wayback/-cdx?url=publico.pt/*&filter==mime:text/html&filter=!=status:200)
+  Return captures from publico.pt/* where mime is text/html and http status is not 200.
 * `...coll-cdx?url=example.com&matchType=domain&filter=~url:.*\.php$`
   Return captures from the domain example.com which URL ends in `.php`.
 
