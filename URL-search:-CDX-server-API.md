@@ -43,3 +43,7 @@ The sort param can be set as follows:
 **reverse** -- will sort the matching captures in reverse order. It is only recommended for exact query as reverse a large match may be very slow.
 
 **closest** -- setting this option also requires setting closest=<ts> where <ts> is a specific timestamp to sort by. This option will only work correctly for exact query and is useful for sorting captures based no time distance from a certain timestamp. 
+
+## output (JSON output)
+
+Setting **output=json** will return each line as a proper JSON dictionary. (**Default format is text** which will return the native format of the underlying CDX index, and may not be consistent). Using output=json is recommended for extensive analysis and it may become the default option in a future release.
