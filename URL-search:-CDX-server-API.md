@@ -75,5 +75,5 @@ modifier(s)    | example                   | description
 
 The `fl` param can be used to specify which fields to include in the output. The standard available fields are: **`urlkey`**, **`timestamp`**, **`url`**, **`mime`**, **`status`**, **`digest`**, **`length`**, **`offset`**, **`filename`**
 
-Fields can be comma delimited, for example `[?url=publico.pt&fl=url,timestamp,status](http://arquivo.pt/wayback/-cdx?url=publico.pt&fl=url,timestamp,status)` will only include the `url`, `timestamp` and `status` in the output.
+Fields can be comma delimited, for example [`?url=publico.pt&fl=url,timestamp,status`](http://arquivo.pt/wayback/-cdx?url=publico.pt&fl=url,timestamp,status) will only include the `url`, `timestamp` and `status` in the output.
 
