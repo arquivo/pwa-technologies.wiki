@@ -13,7 +13,7 @@ Setting from=<ts> or to=<ts> will restrict the results to the given date/time ra
 
 Timestamps may be <=14 digits and will be padded to either lower or upper bound.
 
-For example, [http://arquivo.pt/wayback/-cdx?url=sapo.pt&from=**2014**&to=**2014**](http://arquivo.pt/wayback/-cdx?url=sapo.pt&from=2014&to=2014) will return results of sapo.pt that have a timestamp between **20140101000000** and **20141231235959**
+Example: [http://arquivo.pt/wayback/-cdx?url=sapo.pt&from=**2014**&to=**2014**](http://arquivo.pt/wayback/-cdx?url=sapo.pt&from=2014&to=2014) will return results of sapo.pt that have a timestamp between **20140101000000** and **20141231235959**
 
 ## matchType
 
@@ -34,7 +34,8 @@ Instead of specifying a separate matchType parameter, wildcards may be used in t
 
 ## limit
 Setting limit= will limit the number of index lines returned. Limit must be set to a positive integer. If no limit is provided, all the matching lines are returned, which may be slow.
-For example [http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&**limit=1500**](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&limit=1500) will show the first 1500 results.
+
+Example: [http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&**limit=1500**](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&limit=1500) will show the first 1500 results.
 
 ## sort
 
