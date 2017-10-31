@@ -57,8 +57,8 @@ The `filter` param can be specified multiple times to filter by specific fields 
 
  * [`?url=publico.pt/*&filter==mime:text/html&filter=!=status:200`](http://arquivo.pt/wayback/-cdx?url=publico.pt/*&filter==mime:text/html&filter=!=status:200)
   Return captures from publico.pt/* where mime is text/html and http status is not 200.
-* `...coll-cdx?url=example.com&matchType=domain&filter=~url:.*\.php$`
-  Return captures from the domain example.com which URL ends in `.php`.
+* [`?url=sapo.pt&matchType=domain&filter=~url:.*\.html$`](http://arquivo.pt/wayback/-cdx?url=sapo.pt&matchType=domain&filter=~url:.*\.html$)
+  Return captures from the domain sapo.pt which URL ends in `.html`.
 
 The `!` modifier before `=status` indicates negation. The `=` and `~` modifiers are optional and specify exact resp. regular expression matches. The default (no specific modifier) is to filter whether the  query string is contained in the field value. Negation and exact/regex modifier may be combined, eg. `filter=!~text/.*`
 
