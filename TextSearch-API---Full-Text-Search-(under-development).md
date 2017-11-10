@@ -167,15 +167,16 @@ The following example uses this approach to display the first page of search res
   <body>
     <div id="content"></div>
     <script>
-      function hndlr(response) {
-      for (var i = 0; i < response.items.length; i++) {
-        var item = response.items[i];
-        // in production code, item.htmlTitle should have the HTML entities escaped.
-        document.getElementById("content").innerHTML += "<br>" + item.htmlTitle;
-      }
+    function hndlr(response) {
+
+      	for (var i = 0; i < response.response_items.length; i++) {
+        	var item = response.response_items[i];
+        	// in production code, item.htmlTitle should have the HTML entities escaped.
+        	document.getElementById("content").innerHTML += "<br>" + item.htmlTitle;
+      	}
     }
     </script>
-    <script src="https://www.googleapis.com/customsearch/v1?key=<span class="apiparam">YOUR-KEY</span>&amp;cx=017576662512468239146:omuauf_lfve&amp;q=cars&amp;callback=hndlr">
+    <script src="http://p18.arquivo.pt/textsearch?q=Eusébio&from=19960101000000&to=20001022163016&limit=10&offset=0&limitPerSite=2&prettyPrint=true&callback=hndlr">
     </script>
   </body>
 </html>
@@ -185,4 +186,4 @@ The following example uses this approach to display the first page of search res
 
 ## Client API JAVA
 
-[https://github.com/jnobre/client-java-api](https://github.com/jnobre/client-java-api)
+[https://github.com/arquivo/client-java-api](https://github.com/arquivo/client-java-api)
