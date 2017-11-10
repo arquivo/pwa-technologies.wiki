@@ -1,4 +1,3 @@
-# TextSearch API – Full text Search
 
 API provides attributes of the web documents preserved by the archive behind full-text search.
 
