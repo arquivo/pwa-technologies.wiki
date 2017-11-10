@@ -160,7 +160,8 @@ You can invoke the JSON TextSearch API using REST from JavaScript, using the cal
 
 The following example uses this approach to display the first page of search results for the query cars:
 
-```<html>
+```
+<html>
   <head>
     <title>JSON TextSearch API Example</title>
   </head>
