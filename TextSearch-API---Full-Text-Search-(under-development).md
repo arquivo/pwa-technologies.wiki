@@ -19,7 +19,7 @@ API provides attributes of the web documents preserved by the archive behind ful
 | prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: true.</li><li>When this is false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | prettyPrint=true |
 
 
-## Advanced Search Operators (query terms)
+### Advanced Search Operators (query terms)
 
 The text search contains advanced operators that can be used in the q parameter. <br>Here is a table with all possible options:
 
