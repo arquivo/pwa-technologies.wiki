@@ -10,7 +10,7 @@ API provides attributes of the web documents preserved by the archive behind ful
 | type | Specify response item formats (pdf, ps, htm, html, xls, ppt, doc, rtf) | type=pdf | 
 | offset | Start index for pagination | offset=0 |
 | siteSearch | Limit search by term to a single site. | site=http://www.publico.pt |
-| limit | Definition of items in the answer.<br>Default: 100. | limit=50 |
+| limit | Definition of items in the answer.<br>Default: **100**.<br> Can not be higher **2000** | limit=50 |
 | limitPerSite | Maximum number of items in each site.<br>Default: limitPerSite = 2 | limitPerSite=5 |
 | sort: | returns results ordered by  <ul><li>relevance (default):Sorted based on internal ranking algorithm.</li><li>New: from the most recent to the oldest item. Based on timestamp.</li><li>Old: from the oldest item to the most recent. Based on timestamp.</li></ul>  | sort=new (sort items descending timestamp ) | 
 | fields | Selector specifying a subset of fields to include in the response. Separated by ",". | fields=ID,title,source,link,tstamp |
