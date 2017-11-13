@@ -14,7 +14,7 @@ API provides attributes of the web documents preserved by the archive behind ful
 | limitPerSite | Maximum number of items in each site.<br>Default: limitPerSite = 2 | limitPerSite=5 |
 | sort: | returns results ordered by  <ul><li>relevance (default):Sorted based on internal ranking algorithm.</li><li>New: from the most recent to the oldest item. Based on timestamp.</li><li>Old: from the oldest item to the most recent. Based on timestamp.</li></ul>  | sort=new (sort items descending timestamp ) | 
 | fields | Selector specifying a subset of fields to include in the response. Separated by ",". | fields=ID,title,source,link,tstamp |
-| callback | Callback function. <ul><li>For more information, see the partial response section in the Performance Tips document. </li><li>Use for better performance.</li></ul> | callback=hndlr |
+| callback | Callback function. <ul><li>For more information, see the partial request section in the _REST from JavaScript_. </li><li>Use for better performance.</li></ul> | callback=hndlr |
 | prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: true.</li><li>When this is false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | prettyPrint=true |
 
 
