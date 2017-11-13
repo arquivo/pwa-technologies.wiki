@@ -1,5 +1,5 @@
 
-API provides attributes of the web documents preserved by the archive behind full-text search.
+API provides attributes of the web documents preserved by the [arquivo.pt](http://www.arquivo.pt) behind full-text search.
 
 ## Request Parameters
 | **Parameter Name** | **Description** | **Example** |
