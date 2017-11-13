@@ -93,7 +93,6 @@ Search for the terms Albert and Einstein, with a limit of 5 resultods, with the 
       "primaryType": "text",
       "subType": "html",
       "screenShotLink": "http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20090627183340%2Fhttp%3A%2F%2Fwww.pensador.info%2Fautor%2FAlbert_Einstein%2F",
-      "itemText": "NOT IMPLEMENTED",
       "date": "1246126621",
       "encoding": "windows-1252"
     },
@@ -108,7 +107,6 @@ Search for the terms Albert and Einstein, with a limit of 5 resultods, with the 
       "primaryType": "text",
       "subType": "html",
       "screenShotLink": "http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20100805111500%2Fhttp%3A%2F%2Fen.wikipedia.org%2Fwiki%2FAlbert_Einstein",
-      "itemText": "NOT IMPLEMENTED",
       "date": "1280967939",
       "encoding": "UTF-8"
     },
@@ -123,7 +121,6 @@ Search for the terms Albert and Einstein, with a limit of 5 resultods, with the 
       "primaryType": "text",
       "subType": "html",
       "screenShotLink": "http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20081025223240%2Fhttp%3A%2F%2Fwww.westegg.com%2Feinstein%2F",
-      "itemText": "NOT IMPLEMENTED",
       "date": "1224969964",
       "encoding": "windows-1252"
     },
@@ -138,7 +135,6 @@ Search for the terms Albert and Einstein, with a limit of 5 resultods, with the 
       "primaryType": "text",
       "subType": "html",
       "screenShotLink": "http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20091008022400%2Fhttp%3A%2F%2Fwww.brainyquote.com%2Fquotes%2Fauthors%2Fa%2Falbert_einstein.html",
-      "itemText": "NOT IMPLEMENTED",
       "date": "1254956652",
       "encoding": "UTF-8"
     },
@@ -153,7 +149,6 @@ Search for the terms Albert and Einstein, with a limit of 5 resultods, with the 
       "primaryType": "text",
       "subType": "html",
       "screenShotLink": "http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20090930210340%2Fhttp%3A%2F%2Fnobelprize.org%2Fnobel_prizes%2Fphysics%2Flaureates%2F1921%2Feinstein-bio.html",
-      "itemText": "NOT IMPLEMENTED",
       "date": "1254340624",
       "encoding": "windows-1252"
     }
