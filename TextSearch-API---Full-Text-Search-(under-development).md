@@ -39,9 +39,9 @@ The text search contains advanced operators that can be used in the q parameter.
 | limit | Value of the input parameter "limit". | "limit":"50" |
 | limitPerSite | Value of the input parameter "limitPerSite" | "limitPerSite":"4"|
 | sort | Value of the input parameter "sort". | “sort”:"relevance" |
-| next_page | URL for the next N results. <br> N = offset.<br> Default = 50. | ???? |
-| previous_page | URL for previous N results.<br>N = offset.<br> Default = 50.|???? |
-| ID* | Single key generated based on url and tstamp: (url + timestamp). | “id”:HASH | 
+| next_page | URL for the next N results. <br> N = offset.<br> Default = 50. | "next_page":"http://p18.arquivo.pt/textsearch?q=hello%20world&offset=50" |
+| previous_page | URL for previous N results.<br>N = offset.<br> Default = 50.| "previous_page":"http://p18.arquivo.pt/textsearch?q=hello%20world&offset=0" |
+| ID* | Single key generated based on url and tstamp: (url + timestamp). | "ID": "quiz.musicbox.sapo.pt/20131108200920" | 
 | title* | Attribute of the html title tag of the collapsed version. | "title": "Antonio Costa" | 
 | source* | Version URL of the preserved web document. | "source": "http://zeca.uminho.pt/~costa/" |
 | link* | URL to the arquivo.pt of the preserved version. | "link": "http://arquivo.pt/wayback<br>/19961013191640/http://zeca.uminho.pt/~costa/" |
