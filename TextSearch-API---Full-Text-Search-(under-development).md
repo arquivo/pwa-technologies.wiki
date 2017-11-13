@@ -6,7 +6,7 @@ API provides attributes of the web documents preserved by the archive behind ful
 |:------|:-------------|:----------|
 | q | Search terms. These terms can be successful in terms of OpenSearch text Full text. | q=James Davis &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|
 | from | Sets a search start date. <br>Format: YYYYMMDDHHMMSS, also accepts a shorter date version, for example (YYYY). <br>Default: 1996 | from=19960101000000 | 
-| to | Sets a search end date.<br>Format: YYYYMMDDHHMMSS, you should also accept a shorter version of the date, for example (YYYY).<br>Default: Current Year-1 | to=20151022163016 |
+| to | Sets a search end date.<br>Format: YYYYMMDDHHMMSS, we also accept a shorter version of the date, for example (YYYY).<br>Default: Current Year-1 | to=20151022163016 |
 | type | Specify response item formats (pdf, ps, htm, html, xls, ppt, doc, rtf) | type=pdf | 
 | offset | Start index for pagination | offset=0 |
 | siteSearch | Limit search by term to a single site. | site=http&#58;//www.publico.pt |
