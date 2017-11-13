@@ -164,7 +164,7 @@ Search for the terms Albert and Einstein, with a limit of 5 resultods, with the 
 ## REST from JavaScript
 You can invoke the JSON TextSearch API using REST from JavaScript, using the callback query parameter and a callback function. This allows you to write rich applications that display Custom Search data without writing any server side code.
 
-The following example uses this approach to display the first page of search results for the query cars:
+The following example uses this approach to display the first page of search results for the query Eusébio:
 
 ```
 <html>
@@ -183,7 +183,7 @@ The following example uses this approach to display the first page of search res
       	}
     }
     </script>
-    <script src="http://p18.arquivo.pt/textsearch?q=Eusébio&from=19960101000000&to=20001022163016&limit=10&offset=0&limitPerSite=2&prettyPrint=true&callback=hndlr">
+    <script src="http://p18.arquivo.pt/textsearch?q=simone%20de%20beauvoir&from=19960101000000&to=20001022163016&limit=10&offset=0&limitPerSite=2&callback=hndlr">
     </script>
   </body>
 </html>
