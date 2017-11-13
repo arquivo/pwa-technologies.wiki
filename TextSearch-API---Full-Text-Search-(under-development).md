@@ -44,7 +44,7 @@ The text search contains advanced operators that can be used in the q parameter.
 | ID* | Single key generated based on url and tstamp: (url + timestamp). | "ID": "quiz.musicbox.sapo.pt/20131108200920" | 
 | htmlTitle* | Attribute of the html title tag of the collapsed version. | "htmlTitle": "Antonio Costa" | 
 | source* | Version URL of the preserved web document. | "source": "http&#58;//zeca.uminho.pt/~costa/" |
-| link* | URL to the arquivo.pt of the preserved version. | "link": "http&#58;//arquivo.pt/wayback/19961013191640/http://zeca.uminho.pt/~costa/" |
+| link* | URL to the arquivo.pt of the preserved version. | "link": "http&#58;//arquivo.pt/wayback/19961013191640/http&#58;//zeca.uminho.pt/~costa/" |
 | tstamp* | timestamp of the preserved web document (YYYYMMDDHHMMSS). | "tstamp": "19961013191640" |
 | contentLength* | Item size preserved. | "contentLength": "1023" |
 | digest* | Item hash preserved. | "digest": "5e8de36a1d6a76677a262e3e71d5c53d" |
