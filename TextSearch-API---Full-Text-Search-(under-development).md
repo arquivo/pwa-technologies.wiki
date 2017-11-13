@@ -9,7 +9,7 @@ API provides attributes of the web documents preserved by the archive behind ful
 | to | Sets a search end date.<br>Format: YYYYMMDDHHMMSS, you should also accept a shorter version of the date, for example (YYYY).<br>Default: Current Year-1 | to=20151022163016 |
 | type | Specify response item formats (pdf, ps, htm, html, xls, ppt, doc, rtf) | type=pdf | 
 | offset | Start index for pagination | offset=0 |
-| siteSearch | Limit search by term to a single site. | site=http://www.publico.pt |
+| siteSearch | Limit search by term to a single site. | site=http&#58;//www.publico.pt |
 | limit | Definition of items in the answer.<br>Default: **100**.<br> Can not be higher **2000** | limit=50 |
 | limitPerSite | Maximum number of items in each site.<br>Default: limitPerSite = 2 | limitPerSite=5 |
 | sort: | returns results ordered by  <ul><li>relevance (default):Sorted based on internal ranking algorithm.</li><li>New: from the most recent to the oldest item. Based on timestamp.</li><li>Old: from the oldest item to the most recent. Based on timestamp.</li></ul>  | sort=new (sort items descending timestamp ) | 
@@ -39,12 +39,12 @@ The text search contains advanced operators that can be used in the q parameter.
 | limit | Value of the input parameter "limit". | "limit":"50" |
 | limitPerSite | Value of the input parameter "limitPerSite" | "limitPerSite":"4"|
 | sort | Value of the input parameter "sort". | “sort”:"relevance" |
-| next_page | URL for the next N results. <br> N = offset.<br> Default = 50. | "next_page":"http://p18.arquivo.pt/textsearch?q=hello%20world&offset=50" |
-| previous_page | URL for previous N results.<br>N = offset.<br> Default = 50.| "previous_page":"http://p18.arquivo.pt/textsearch?q=hello%20world&offset=0" |
+| next_page | URL for the next N results. <br> N = offset.<br> Default = 50. | "next_page":"http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=50" |
+| previous_page | URL for previous N results.<br>N = offset.<br> Default = 50.| "previous_page":"http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=0" |
 | ID* | Single key generated based on url and tstamp: (url + timestamp). | "ID": "quiz.musicbox.sapo.pt/20131108200920" | 
 | title* | Attribute of the html title tag of the collapsed version. | "title": "Antonio Costa" | 
-| source* | Version URL of the preserved web document. | "source": "http://zeca.uminho.pt/~costa/" |
-| link* | URL to the arquivo.pt of the preserved version. | "link": "http://arquivo.pt/wayback<br>/19961013191640/http://zeca.uminho.pt/~costa/" |
+| source* | Version URL of the preserved web document. | "source": "http&#58;//zeca.uminho.pt/~costa/" |
+| link* | URL to the arquivo.pt of the preserved version. | "link": "http&#58;//arquivo.pt/wayback/19961013191640/http://zeca.uminho.pt/~costa/" |
 | tstamp* | timestamp of the preserved web document (YYYYMMDDHHMMSS). | "tstamp": "19961013191640" |
 | contentLength* | Item size preserved. | "contentLength": "1023" |
 | digest* | Item hash preserved. | "digest": "5e8de36a1d6a76677a262e3e71d5c53d" |
@@ -52,7 +52,7 @@ The text search contains advanced operators that can be used in the q parameter.
 | subType* | SubType is the sub type of the version. | "subType": "html" |
 | encoding* | Encoding of the preserved version. | "encoding": "windows-1252" |
 | date* | Date of collection of the web document.<br> Format: epoch | "date": "0845224210" | 
-| screenShotLink* | URL to the preserved version screenshot. | "screenShotLink": "http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2F<br>replay%2F19961013191640%2Fhttp%3A%2F%2Fzeca.uminho.pt%2F%7Ecosta%2F"|
+| screenShotLink* | URL to the preserved version screenshot. | "screenShotLink": "http&#58;//arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F19961013191640%2Fhttp%3A%2F%2Fzeca.uminho.pt%2F%7Ecosta%2F"|
 
 
 
