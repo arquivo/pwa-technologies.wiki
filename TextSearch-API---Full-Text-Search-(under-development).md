@@ -13,7 +13,7 @@ API provides attributes of the web documents preserved by the archive behind ful
 | limit | Definition of items in the answer.<br>Default: **100**.<br> Can not be higher **2000** | limit=50 |
 | limitPerSite | Maximum number of items in each site.<br>Default: limitPerSite = 2 | limitPerSite=5 |
 | sort: | returns results ordered by  <ul><li>relevance (default):Sorted based on internal ranking algorithm.</li><li>New: from the most recent to the oldest item. Based on timestamp.</li><li>Old: from the oldest item to the most recent. Based on timestamp.</li></ul>  | sort=new (sort items descending timestamp ) | 
-| fields | Selector specifying a subset of fields to include in the response. Separated by ",". | fields=ID,title,source,link,tstamp |
+| fields | Selector specifying a subset of fields to include in the response. Separated by ",". | fields=ID,htmlTitle,source,link,tstamp |
 | callback | Callback function. <ul><li>For more information, see the partial request section in the _REST from JavaScript_. </li><li>Use for better performance.</li></ul> | callback=hndlr |
 | prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: true.</li><li>When this is false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | prettyPrint=true |
 
@@ -42,7 +42,7 @@ The text search contains advanced operators that can be used in the q parameter.
 | next_page | URL for the next N results. <br> N = offset.<br> Default = 50. | "next_page":"http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=50" |
 | previous_page | URL for previous N results.<br>N = offset.<br> Default = 50.| "previous_page":"http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=0" |
 | ID* | Single key generated based on url and tstamp: (url + timestamp). | "ID": "quiz.musicbox.sapo.pt/20131108200920" | 
-| title* | Attribute of the html title tag of the collapsed version. | "title": "Antonio Costa" | 
+| htmlTitle* | Attribute of the html title tag of the collapsed version. | "htmlTitle": "Antonio Costa" | 
 | source* | Version URL of the preserved web document. | "source": "http&#58;//zeca.uminho.pt/~costa/" |
 | link* | URL to the arquivo.pt of the preserved version. | "link": "http&#58;//arquivo.pt/wayback/19961013191640/http://zeca.uminho.pt/~costa/" |
 | tstamp* | timestamp of the preserved web document (YYYYMMDDHHMMSS). | "tstamp": "19961013191640" |
@@ -69,83 +69,90 @@ Search for the terms Albert and Einstein, with a limit of 5 resultods, with the 
 ```{
   "serviceName": "Arquivo.pt - the Portuguese web-archive",
   "linkToService": "http://arquivo.pt",
-  "request-parameters": {
+  "next_page": "http://p18.arquivo.pt/textsearch?q=Albert%20Einstein&limit=5&offset=15&prettyPrint=true",
+  "previous_page": "http://p18.arquivo.pt/textsearch?q=Albert%20Einstein&limit=5&offset=5&prettyPrint=true",
+  "request_parameters": {
     "q": "Albert Einstein",
-    "start": 10,
+    "offset": 10,
     "limit": 5,
     "limitPerSite": 2,
     "sort": "relevance",
     "type": "",
-    "site": "",
+    "siteSearch": "",
     "prettyPrint": "true"
   },
-  "response-items": [
+  "response_items": [
     {
-      "title": "Albert Einstein - Pensador",
+      "ID": "www.pensador.info/20090627183340",
+      "htmlTitle": "Albert Einstein - Pensador",
       "source": "http://www.pensador.info/autor/Albert_Einstein/",
-      "link": "http://arquivo.pt/wayback/20090627183340/http://www.pensador.info/autor/Albert_Einstein/",
+      "link": "http://p18.arquivo.pt/wayback/20090627183340/http://www.pensador.info/autor/Albert_Einstein/",
       "tstamp": "20090627183340",
       "contentLength": "25728",
       "digest": "17e83d7bbbbd460e5471b581606b61ca",
       "primaryType": "text",
       "subType": "html",
-      "screenShotLink": "http://arquivo.pt/screenshot/?url\u003dhttp%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20090627183340%2Fhttp%3A%2F%2Fwww.pensador.info%2Fautor%2FAlbert_Einstein%2F",
+      "screenShotLink": "http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20090627183340%2Fhttp%3A%2F%2Fwww.pensador.info%2Fautor%2FAlbert_Einstein%2F",
       "itemText": "NOT IMPLEMENTED",
       "date": "1246126621",
       "encoding": "windows-1252"
     },
     {
-      "title": "Albert Einstein - Wikipedia, the free encyclopedia",
+      "ID": "en.wikipedia.org/20100805111500",
+      "htmlTitle": "Albert Einstein - Wikipedia, the free encyclopedia",
       "source": "http://en.wikipedia.org/wiki/Albert_Einstein",
-      "link": "http://arquivo.pt/wayback/20100805111500/http://en.wikipedia.org/wiki/Albert_Einstein",
+      "link": "http://p18.arquivo.pt/wayback/20100805111500/http://en.wikipedia.org/wiki/Albert_Einstein",
       "tstamp": "20100805111500",
       "contentLength": "414606",
       "digest": "4fbe9b29720a16a4f648aed4e6c8f720",
       "primaryType": "text",
       "subType": "html",
-      "screenShotLink": "http://arquivo.pt/screenshot/?url\u003dhttp%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20100805111500%2Fhttp%3A%2F%2Fen.wikipedia.org%2Fwiki%2FAlbert_Einstein",
+      "screenShotLink": "http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20100805111500%2Fhttp%3A%2F%2Fen.wikipedia.org%2Fwiki%2FAlbert_Einstein",
       "itemText": "NOT IMPLEMENTED",
       "date": "1280967939",
       "encoding": "UTF-8"
     },
     {
-      "title": "Albert Einstein Online",
+      "ID": "www.westegg.com/20081025223240",
+      "htmlTitle": "Albert Einstein Online",
       "source": "http://www.westegg.com/einstein/",
-      "link": "http://arquivo.pt/wayback/20081025223240/http://www.westegg.com/einstein/",
+      "link": "http://p18.arquivo.pt/wayback/20081025223240/http://www.westegg.com/einstein/",
       "tstamp": "20081025223240",
       "contentLength": "17447",
       "digest": "6a6378ae90fe70a685a85a4b293c260c",
       "primaryType": "text",
       "subType": "html",
-      "screenShotLink": "http://arquivo.pt/screenshot/?url\u003dhttp%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20081025223240%2Fhttp%3A%2F%2Fwww.westegg.com%2Feinstein%2F",
+      "screenShotLink": "http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20081025223240%2Fhttp%3A%2F%2Fwww.westegg.com%2Feinstein%2F",
       "itemText": "NOT IMPLEMENTED",
       "date": "1224969964",
       "encoding": "windows-1252"
     },
     {
-      "title": "Albert Einstein Quotes",
+      "ID": "www.brainyquote.com/20091008022400",
+      "htmlTitle": "Albert Einstein Quotes",
       "source": "http://www.brainyquote.com/quotes/authors/a/albert_einstein.html",
-      "link": "http://arquivo.pt/wayback/20091008022400/http://www.brainyquote.com/quotes/authors/a/albert_einstein.html",
+      "link": "http://p18.arquivo.pt/wayback/20091008022400/http://www.brainyquote.com/quotes/authors/a/albert_einstein.html",
       "tstamp": "20091008022400",
       "contentLength": "17109",
       "digest": "9870bbfd88c56b94503dde5c9cd6b8d0",
       "primaryType": "text",
       "subType": "html",
-      "screenShotLink": "http://arquivo.pt/screenshot/?url\u003dhttp%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20091008022400%2Fhttp%3A%2F%2Fwww.brainyquote.com%2Fquotes%2Fauthors%2Fa%2Falbert_einstein.html",
+      "screenShotLink": "http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20091008022400%2Fhttp%3A%2F%2Fwww.brainyquote.com%2Fquotes%2Fauthors%2Fa%2Falbert_einstein.html",
       "itemText": "NOT IMPLEMENTED",
       "date": "1254956652",
       "encoding": "UTF-8"
     },
     {
-      "title": "Albert Einstein - Biography",
+      "ID": "nobelprize.org/20090930210340",
+      "htmlTitle": "Albert Einstein - Biography",
       "source": "http://nobelprize.org/nobel_prizes/physics/laureates/1921/einstein-bio.html",
-      "link": "http://arquivo.pt/wayback/20090930210340/http://nobelprize.org/nobel_prizes/physics/laureates/1921/einstein-bio.html",
+      "link": "http://p18.arquivo.pt/wayback/20090930210340/http://nobelprize.org/nobel_prizes/physics/laureates/1921/einstein-bio.html",
       "tstamp": "20090930210340",
       "contentLength": "18684",
       "digest": "2e03447dc4f607f81f9b7a31e2202fd2",
       "primaryType": "text",
       "subType": "html",
-      "screenShotLink": "http://arquivo.pt/screenshot/?url\u003dhttp%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20090930210340%2Fhttp%3A%2F%2Fnobelprize.org%2Fnobel_prizes%2Fphysics%2Flaureates%2F1921%2Feinstein-bio.html",
+      "screenShotLink": "http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20090930210340%2Fhttp%3A%2F%2Fnobelprize.org%2Fnobel_prizes%2Fphysics%2Flaureates%2F1921%2Feinstein-bio.html",
       "itemText": "NOT IMPLEMENTED",
       "date": "1254340624",
       "encoding": "windows-1252"
