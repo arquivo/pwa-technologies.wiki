@@ -4,7 +4,7 @@ API provides attributes of the web documents preserved by the [arquivo.pt](http:
 ## Request Parameters
 | **Parameter Name** | **Description** | **Example** |
 |:------|:-------------|:----------|
-| q | Search terms. These terms can be successful in terms of OpenSearch text Full text. | q=James Davis &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|
+| q | Search terms. <br>The query can contain advanced operators and search, the operators are in the section _Advanced Search Operators (query terms)_ | q=James Davis &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|
 | from | Sets a search start date. <br>Format: YYYYMMDDHHMMSS, also accepts a shorter date version, for example (YYYY). <br>Default: 1996 | from=19960101000000 | 
 | to | Sets a search end date.<br>Format: YYYYMMDDHHMMSS, we also accept a shorter version of the date, for example (YYYY).<br>Default: Current Year-1 | to=20151022163016 |
 | type | Specify response item formats (pdf, ps, htm, html, xls, ppt, doc, rtf) | type=pdf | 
