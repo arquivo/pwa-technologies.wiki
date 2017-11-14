@@ -60,7 +60,7 @@ The text search contains advanced operators that can be used in the q parameter.
 
 
 ## Example Request
-Search for the terms Albert and Einstein, with a limit of 5 resultods, with the offset to 10. Finally, returns the results with formatting.
+Search for the terms Albert and Einstein, with a limit of 5 results, with the offset to 10. Finally, returns the results with formatting.
 
 `http://arquivo.pt/textsearch?q=Albert%20Einstein&limit=5&offset=10&prettyPrint=true
 `
