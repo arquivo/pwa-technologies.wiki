@@ -178,7 +178,7 @@ The following example uses this approach to display the first page of search res
       	}
     }
     </script>
-    <script src="http://p18.arquivo.pt/textsearch?q=simone%20de%20beauvoir&from=19960101000000&to=20001022163016&limit=10&offset=0&limitPerSite=2&callback=hndlr">
+    <script src="http://arquivo.pt/textsearch?q=simone%20de%20beauvoir&from=19960101000000&to=20001022163016&limit=10&offset=0&limitPerSite=2&callback=hndlr">
     </script>
   </body>
 </html>
