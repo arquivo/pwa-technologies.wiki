@@ -32,8 +32,8 @@ Full-text Search API enables search and access to preserved web content and rela
 | tstamp* | timestamp of the content version (YYYYMMDDHHMMSS). | "tstamp": "19961013191640" |
 | contentLength* | Version size preserved. | "contentLength": "1023" |
 | digest* | Version hash preserved.<br>Algorithm: SHA-1. | "digest": "5e8de36a1d6a76677a262e3e71d5c53d" |
-| primaryType* | It is the primary MIME type of the character set version. | "primaryType": "text" |
-| subType* | SubType is the sub type of the character set version. | "subType": "html" |
+| primaryType* | Primary MIME type of the character set version. | "primaryType": "text" |
+| subType* | Sub MIME type of the primary MIME type version.  | "subType": "html" |
 | encoding* | Encoding of the content. | "encoding": "windows-1252" |
 | date* | Date of crawl of the version.<br> Format: epoch | "date": "0845224210" | 
 | screenShotLink* | URL to download in image format.| "screenShotLink": "http&#58;//arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F19961013191640%2Fhttp%3A%2F%2Fzeca.uminho.pt%2F%7Ecosta%2F"|
