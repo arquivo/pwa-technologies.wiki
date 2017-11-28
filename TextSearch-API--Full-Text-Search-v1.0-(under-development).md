@@ -1,58 +1,42 @@
 
-API provides attributes of the web documents preserved by the [arquivo.pt](http://www.arquivo.pt) behind full-text search.
+Full-text Search API enables search and access to preserved web content and related metadata.
 
 ## Request Parameters
-| **Parameter Name** | **Description** | **Example** |
+| **Parameter Name** | **Description** | **Examples** |
 |:------|:-------------|:----------|
-| q | Search terms. <br>The query can contain advanced operators and search, the operators are in the section _Advanced Search Operators (query terms)_ | q=James Davis &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|
-| from | Sets a search start date. <br>Format: YYYYMMDDHHMMSS, also accepts a shorter date version, for example (YYYY). <br>Default: 1996 | from=19960101000000 | 
-| to | Sets a search end date.<br>Format: YYYYMMDDHHMMSS, we also accept a shorter version of the date, for example (YYYY).<br>Default: Current Year-1 | to=20151022163016 |
-| type | Specify response item formats. <br>It's the subtype of the mime type of the preserved version. (pdf, ps, htm, html, xls, ppt, doc, rtf, etc..) | type=pdf | 
-| offset | Start index for pagination | offset=0 |
-| siteSearch | Limit search by term to a single site. | site=http&#58;//www.publico.pt |
-| limit | Definition of items in the answer.<br>Default: **100**.<br> Can not be higher **2000** | limit=50 |
-| limitPerSite | Maximum number of items in each site.<br>Default: limitPerSite = 2 | limitPerSite=5 |
-| sort | returns results ordered by  <ul><li>relevance (default):Sorted based on internal ranking algorithm.</li><li>New: from the most recent to the oldest item. Based on timestamp.</li><li>Old: from the oldest item to the most recent. Based on timestamp.</li></ul>  | sort=new (sort items descending timestamp ) | 
+| q | Query search terms. <br>The query can contain advanced search operators. Advanced search operators can be:  <ul><li> " " : search for items containing expression composed by search terms (e.g. phrase or named entity).</li><li> - : excludes items that contains the given terms. </li></ul> | q=James Davis &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>q="Antonio Costa"<br>q=Albert -Einstein|
+| from | Set an initial date. <br>Format: YYYYMMDDHHMMSS, also accepts a shorter date fotmat, e.g. (YYYY). <br>Default: 1996 | from=19960101000000 | 
+| to | Set a end date fot the time span of the search.<br>Format: YYYYMMDDHHMMSS, also accepts a shorter the date format, for example (YYYY).<br>Default: Current Year-1 | to=20151022163016 |
+| type | Specify accepted formats fot the response items. <br>Subtype of the MIME types e.g. pdf, ps, htm, html, xls, ppt, doc, rtf, etc. | type=pdf | 
+| offset | Start search position in full-text indexes.<br>Default:**0** | offset=0 |
+| siteSearch | Limit search within a given site. | site=http&#58;//www.publico.pt |
+| limit |  Maximum number of items on the response. <br>Default: **100**.<br> Max: **2000** | limit=50 |
+| limitPerSite | Maximum number of items per each site. (hostname)<br>Default: limitPerSite = 2 | limitPerSite=5 |
 | fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: _ID, htmlTitle, source, link, tstamp, contentLength, digest, primaryType, subType, screenShotLink, date, encoding_ | fields=ID,htmlTitle,source,link,tstamp |
-| callback | Callback function. <ul><li>For more information, see the partial request section in the _REST from JavaScript_. </li><li>Use for better performance.</li></ul> | callback=hndlr |
+| callback | Callback function. <ul><li>For more information, see the partial request section in the REST from JavaScript_. </li><li>Use for better performance.</li></ul> | callback=hndlr |
 | prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: true.</li><li>When this is false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | prettyPrint=true |
-
-
-### Advanced Search Operators (query terms)
-
-The text search contains advanced operators that can be used in the q parameter. <br>Here is a table with all possible options:
-
-| **Search Service** | **Description** | **Example** |
-|:------|:-----------------------|:----------|
-| " "     | search items with a expression | "Antonio Costa" (search items containing a expression "Antonio Costa") | 
-| - | returns results without any of these words | Albert -Einstein
-
 
 ## Response fields
 
-| **Field Name** | **Description** | **Example** |
-|:------|:-----------------------|:----------|
-| Service Name &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Service Name. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| "serviceName": "Arquivo.pt - the Portuguese web-archive"|
-|Link to the Service | URL for the service, in the case arquivo.pt | "linkToService": "http://arquivo.pt" |
-| queryTerms | Value of the input parameter "q". | "queryTerms": "Antonio Costa" |
-| offset | Value of the input parameter "offset". | “offset”:”0” |
-| limit | Value of the input parameter "limit". | "limit":"50" |
-| limitPerSite | Value of the input parameter "limitPerSite" | "limitPerSite":"4"|
-| sort | Value of the input parameter "sort". | “sort”:"relevance" |
-| next_page | URL for the next N results. <br> N = offset.<br> Default = 50. | "next_page":"http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=50" |
-| previous_page | URL for previous N results.<br>N = offset.<br> Default = 50.| "previous_page":"http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=0" |
-| ID* | Single key generated based on url and tstamp: (url + timestamp). | "ID": "quiz.musicbox.sapo.pt/20131108200920" | 
-| htmlTitle* | Attribute of the html title tag of the collapsed version. | "htmlTitle": "Antonio Costa" | 
-| source* | Version URL of the preserved web document. | "source": "http&#58;//zeca.uminho.pt/~costa/" |
-| link* | URL to the arquivo.pt of the preserved version. | "link": "http&#58;//arquivo.pt/wayback/19961013191640/http&#58;//zeca.uminho.pt/~costa/" |
-| tstamp* | timestamp of the preserved web document (YYYYMMDDHHMMSS). | "tstamp": "19961013191640" |
-| contentLength* | Item size preserved. | "contentLength": "1023" |
-| digest* | Item hash preserved. | "digest": "5e8de36a1d6a76677a262e3e71d5c53d" |
-| primaryType* | It is the primary mime type of the version. | "primaryType": "text" |
-| subType* | SubType is the sub type of the version. | "subType": "html" |
-| encoding* | Encoding of the preserved version. | "encoding": "windows-1252" |
-| date* | Date of collection of the web document.<br> Format: epoch | "date": "0845224210" | 
-| screenShotLink* | URL to the preserved version screenshot. | "screenShotLink": "http&#58;//arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F19961013191640%2Fhttp%3A%2F%2Fzeca.uminho.pt%2F%7Ecosta%2F"|
+| **Field Name** | **Description** | **Examples** |
+|:------|:-----------------------------|:--------|
+| serviceName &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Service Name. &nbsp; &nbsp;| "serviceName": "Arquivo.pt - the Portuguese web-archive"|
+| linkToService | URL for the service, in the case arquivo.pt | "linkToService": "http://arquivo.pt" |
+| request_parameters | field with all request parameters.| `"request_parameters": {"q": "Albert Einstein", "offset": 10, "limit": 5, "limitPerSite": 2, "sort": "relevance", "type": "", "siteSearch": "", "prettyPrint": "true" }` |
+| next_page | URL for the next N items. <br> N = offset + limit.<br> Default=50 (offset=0 and limit=50). | "next_page":"http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=50" |
+| previous_page | URL for previous N items.<br>N = offset - limit.<br> Default=0 (offset=0 and limit=50).| "previous_page":"http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=0" |
+| ID* | Single key generated based on URL and tstamp: (url + timestamp of crawl). | "ID": "quiz.musicbox.sapo.pt/20131108200920" | 
+| htmlTitle* | Attribute of the HTML <title> tag of the collapsed version. | "htmlTitle": "Antonio Costa" | 
+| source* | Version URL of the preserved version content. | "source": "http&#58;//zeca.uminho.pt/~costa/" |
+| link* | URL to the at Arquivo.pt version. | "link": "http&#58;//arquivo.pt/wayback/19961013191640/http&#58;//zeca.uminho.pt/~costa/" |
+| tstamp* | timestamp of the content version (YYYYMMDDHHMMSS). | "tstamp": "19961013191640" |
+| contentLength* | Version size preserved. | "contentLength": "1023" |
+| digest* | Version hash preserved.<br>Algorithm: SHA-1. | "digest": "5e8de36a1d6a76677a262e3e71d5c53d" |
+| primaryType* | It is the primary MIME type of the character set version. | "primaryType": "text" |
+| subType* | SubType is the sub type of the character set version. | "subType": "html" |
+| encoding* | Encoding of the content. | "encoding": "windows-1252" |
+| date* | Date of crawl of the version.<br> Format: epoch | "date": "0845224210" | 
+| screenShotLink* | URL to download in image format.| "screenShotLink": "http&#58;//arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F19961013191640%2Fhttp%3A%2F%2Fzeca.uminho.pt%2F%7Ecosta%2F"|
 
 
 
