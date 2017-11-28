@@ -8,7 +8,7 @@ Full-text Search API enables search and access to preserved web content and rela
 | from | Set an initial date. <br>Format: YYYYMMDDHHMMSS, also accepts a shorter date fotmat, e.g. (YYYY). <br>Default: 1996 | from=19960101000000 | 
 | to | Set a end date fot the time span of the search.<br>Format: YYYYMMDDHHMMSS, also accepts a shorter the date format, for example (YYYY).<br>Default: Current Year-1 | to=20151022163016 |
 | type | Specify accepted formats fot the response items. <br>Subtype of the MIME types e.g. pdf, ps, htm, html, xls, ppt, doc, rtf, etc. | type=pdf | 
-| offset | Start search position in full-text indexes.<br>Default:**0** | offset=0 |
+| offset | The position of the text indices where the search begins.<br>Default:**0** | offset=0 |
 | siteSearch | Limit search within a given site. | site=http&#58;//www.publico.pt |
 | limit |  Maximum number of items on the response. <br>Default: **100**.<br> Max: **2000** | limit=50 |
 | limitPerSite | Maximum number of items per each site. (hostname)<br>Default: limitPerSite = 2 | limitPerSite=5 |
