@@ -14,7 +14,7 @@ The TextSearch API allows full-text search and access preserved web content and 
 | siteSearch | Limit search within a given site. | site=http&#58;//www.publico.pt |
 | maxItems |  Maximum number of items on the response. <br>Default: **100**.<br> Max: **2000** | limit=50 |
 | itemsPerSite | Maximum number of items per each site. (hostname)<br>Default: limitPerSite = 2 | limitPerSite=5 |
-| fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: _ID, htmlTitle, source, link, tstamp, contentLength, digest, primaryType, subType, screenShotLink, date, encoding_ | fields=ID,htmlTitle,source,link,tstamp |
+| fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: _versionID, title, originalURL, linkToArchive, tstamp, contentLength, digest, mimeType, linkToScreenshot, date, encoding, linkToNoFrame, collection, snippet, linkToExtractedText_ | fields=versionID, title, originalURL, linkToArchive, tstamp |
 | callback | Callback function. <ul><li>For more information, see the partial request section in the [REST from JavaScript](#rest-from-javascript). </li><li>Use for better performance.</li></ul> | callback=hndlr |
 | prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: true.</li><li>When this is false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | prettyPrint=true |
 
