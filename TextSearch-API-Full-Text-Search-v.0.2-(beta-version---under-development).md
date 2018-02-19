@@ -52,16 +52,16 @@ Search by metadata allows to obtain all information related to the *versionID* p
 | [Full-text](#full-text-search), [URL](#search-for-url), [Metadata](#search-for-metadata) | contentLength* | Version size preserved. | "contentLength": "1023" |
 | [Full-text](#full-text-search), [URL](#search-for-url), [Metadata](#search-for-metadata) | digest* | Version hash preserved.<br>Algorithm: MD5. | "digest": "5e8de36a1d6a76677a262e3e71d5c53d" |
 | [Full-text](#full-text-search), [URL](#search-for-url), [Metadata](#search-for-metadata) | mimeType* | MIME type of the character set. | "mimeType": "text" |
-| [Full-text](#full-text-search), [URL](#search-for-url), [Metadata](#search-for-metadata) | encoding* | Encoding of the content. | "encoding": "windows-1252" |
+| [Full-text](#full-text-search), [URL](#search-for-url), [Metadata](#search-for-metadata) | encoding* | Encoding of the content. <br> This field may return **empty**.  | "encoding": "windows-1252" |
 | [Full-text](#full-text-search), [URL](#search-for-url), [Metadata](#search-for-metadata) | date* | Date of crawl of the version.<br> Format: epoch | "date": "0845224210" | 
 | [Full-text](#full-text-search), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToScreenshot* | URL to download in image format.| "linkToScreenshot": "http&#58;//arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F19961013191640%2Fhttp%3A%2F%2Fzeca.uminho.pt%2F%7Ecosta%2F"|
 | [Full-text](#full-text-search), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToNoFrame* | Link to the reproduction of the item, without the identifying sidebars of the [Arquivo.pt](http://www.arquivo.pt). | "linkToNoFrame": "http://arquivo.pt/noFrame/replay/20010919060531/http://www.expresso.pt/" |
-| [Full-text](#full-text-search), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToExtractedText* | URL for file download with filtered text extracted from preserved version. | "extractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20010628221949"|
+| [Full-text](#full-text-search), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToExtractedText* | URL for file download with filtered text extracted from preserved version. <br> This field may return **empty**.  | "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20010628221949"|
 | [Full-text](#full-text-search) | snippet* | Snippet is a block of text extracted from preserved web content that contains matches with search terms. HTML format, same as snippet displayed on [Arquivo.pt](http://www.arquivo.pt) search page. | "snippet": "\<em\>Antonio\</em\> \<em\>Costa\</em\> Ant&oacute;nio \<em\>Costa\</em\> Personal Information Position: Lecturer, Computer Communications Group\<span class=\"ellipsis\"\> ... \</span\> Address: \<em\>costa\</em\>@uminho.pt X.500 Information Entry . Curriculum vitae Ant&oacute;nio \<em\>Costa\</em\> , Page last modified: Fri Jun 16 19:16:13 MET DST 1995 Internet URL- http&#58;/zeca.uminho.pt:80/~\<em\>costa\</em\>/\<span class=\"ellipsis\"\> ... \</span\>" |
 | [URL](#search-for-url), [Metadata](#search-for-metadata) | status* | Crawl request HTTP status-code to the preserved version. | "status": "200" | The HTTP request status code of the crawl for the preserved URL. |
-| [Full-text](#full-text-search), [URL](#search-for-url), [Metadata](#search-for-metadata) | collection* | The crawling of the [Arquivo.pt](http://www.arquivo.pt) are divided by collections. This field returns the collection identifier of the preserved version. | "collection": "IA20010919" |
-| [Metadata](#search-for-metadata) | filename | Name of the ARC file where the item was extracted. | "filename": "IAH-20110425150147-00016-p12.arquivo.pt.arc.gz" |
-| [Metadata](#search-for-metadata) | offset | The position of the CDX indices where the item is. | "offset": "9537529" |
+| [Full-text](#full-text-search), [URL](#search-for-url), [Metadata](#search-for-metadata) | collection* | The crawling of the [Arquivo.pt](http://www.arquivo.pt) are divided by collections. This field returns the collection identifier of the preserved version.<br> This field may return **empty**. | "collection": "IA20010919" |
+| [Metadata](#search-for-metadata) | filename | Name of the ARC file where the item was extracted. <br> This field may return **empty**.| "filename": "IAH-20110425150147-00016-p12.arquivo.pt.arc.gz" |
+| [Metadata](#search-for-metadata) | offset | The position of the CDX indices where the item is.<br> This field may return **empty**.| "offset": "9537529" |
 
 
 *Response fields are repeated N times. Where N is the number of response items.
@@ -104,7 +104,7 @@ Full-text Search for the terms Albert and Einstein, with a limit of 5 results, w
       "noFrameLink": "http://arquivo.pt/noFrame/replay/20141125161326/http://www.citaty.emamut.eu/autor/einstein,-albert",
       "snippet": "Cit&aacute;ty a v&yacute;roky <em>Albert</em> <em>Einstein</em> | citaty.emamut.eu Poh&#318;adnice Cit&aacute;ty Vtipy Texty Medzin&aacute;rodn&eacute; dni<span class=\"ellipsis\"> ... </span> - <em>Albert</em> <em>Einstein</em> &#8250; cit&aacute;ty &#8250; autori &#8250; e &#8250; <em>Albert</em> <em>Einstein</em> Fyzik, teoretik, vedec <em>Albert</em> <em>Einstein</em> - <em>Albert</em> <em>Einstein</em> &#382;idovsko-nemecko-&#353;vaj&#269;iarsko-americk&yacute; teoretick&yacute; fyzik, ktor&yacute; je pova&#382;ovan&yacute; za<span class=\"ellipsis\"> ... </span>",
       "collection": "EAWP6",
-      "extractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.citaty.emamut.eu%2Fautor%2Feinstein%2C-albert%2F20141125161326"
+      "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.citaty.emamut.eu%2Fautor%2Feinstein%2C-albert%2F20141125161326"
     },
     {
       "versionId": "http://en.wikipedia.org/wiki/Albert_Einstein/20141129073423",
@@ -121,7 +121,7 @@ Full-text Search for the terms Albert and Einstein, with a limit of 5 results, w
       "noFrameLink": "http://arquivo.pt/noFrame/replay/20141129073423/http://en.wikipedia.org/wiki/Albert_Einstein",
       "snippet": "<em>Albert</em> <em>Einstein</em> - Wikipedia, the free encyclopedia <em>Albert</em> <em>Einstein</em> From Wikipedia, the free encyclopedia Jump to: navigation , search &quot;<em>Einstein</em>&quot; redirects here. For other uses, see <em>Albert</em> <em>Einstein</em> (disambiguation) and <em>Einstein</em> (disambiguation) . <em>Albert</em> <em>Einstein</em> <em>Albert</em> <em>Einstein</em> in 1921 Born ( 1879<span class=\"ellipsis\"> ... </span>",
       "collection": "EAWP6",
-      "extractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fen.wikipedia.org%2Fwiki%2FAlbert_Einstein%2F20141129073423"
+      "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fen.wikipedia.org%2Fwiki%2FAlbert_Einstein%2F20141129073423"
     },
     {
       "versionId": "http://alberteinstein.ro//20130810055030",
@@ -138,7 +138,7 @@ Full-text Search for the terms Albert and Einstein, with a limit of 5 results, w
       "noFrameLink": "http://arquivo.pt/noFrame/replay/20130810055030/http://alberteinstein.ro/",
       "snippet": "<em>Albert</em> <em>Einstein</em> Acasa <em>Albert</em> <em>Einstein</em> Fenomene fizice si experimente Introducere in forta a 5-a<span class=\"ellipsis\"> ... </span> 13, 2010 <em>Albert</em> <em>Einstein</em> &#8211; Structurarea magnetica, structurarea biologica, campul biostructural&#8230; In<span class=\"ellipsis\"> ... </span> <em>Albert</em> <em>Einstein</em> &#8211; Modalitatile de structurare Afectarile odata transmise prin reteaua fundamentala se<span class=\"ellipsis\"> ... </span>",
       "collection": "FAWP1420130810",
-      "extractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Falberteinstein.ro%2F%2F20130810055030"
+      "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Falberteinstein.ro%2F%2F20130810055030"
     },
     {
       "versionId": "http://alberteinstein.ro//20130813073403",
@@ -155,7 +155,7 @@ Full-text Search for the terms Albert and Einstein, with a limit of 5 results, w
       "noFrameLink": "http://arquivo.pt/noFrame/replay/20130813073403/http://alberteinstein.ro/",
       "snippet": "<em>Albert</em> <em>Einstein</em> Acasa <em>Albert</em> <em>Einstein</em> Fenomene fizice si experimente Introducere in forta a 5-a<span class=\"ellipsis\"> ... </span> 13, 2010 <em>Albert</em> <em>Einstein</em> &#8211; Structurarea magnetica, structurarea biologica, campul biostructural&#8230; In<span class=\"ellipsis\"> ... </span> <em>Albert</em> <em>Einstein</em> &#8211; Modalitatile de structurare Afectarile odata transmise prin reteaua fundamentala se<span class=\"ellipsis\"> ... </span>",
       "collection": "FAWP1420130813",
-      "extractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Falberteinstein.ro%2F%2F20130813073403"
+      "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Falberteinstein.ro%2F%2F20130813073403"
     },
     {
       "versionId": "http://brasil.terravista.pt/albufeira/3379/albert.htm/20030319235502",
@@ -172,7 +172,7 @@ Full-text Search for the terms Albert and Einstein, with a limit of 5 results, w
       "noFrameLink": "http://arquivo.pt/noFrame/replay/20030319235502/http://brasil.terravista.pt/albufeira/3379/albert.htm",
       "snippet": "<em>Albert</em> <em>Einstein</em> <em>Albert</em> <em>Einstein</em> &quot;A maioria de n&oacute;s prefere olhar para fora e n&atilde;o para dentro de si mesmos. &quot; &quot;A sabedoria sempre tem ascend&ecirc;ncia sobre a ignor&acirc;ncia&quot; &quot;O ser humano viv&ecirc;ncia a si mesmo, seus pensamentos, como algo separado do resto do universo - numa esp&eacute;cie de ilus&atilde;o de &oacute;tica de sua<span class=\"ellipsis\"> ... </span>",
       "collection": "IA20030319",
-      "extractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fbrasil.terravista.pt%2Falbufeira%2F3379%2Falbert.htm%2F20030319235502"
+      "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fbrasil.terravista.pt%2Falbufeira%2F3379%2Falbert.htm%2F20030319235502"
     }
   ]
 }
@@ -215,7 +215,7 @@ URL Search for the *expresso.pt* versions, with a limit of 5 results. Finally, r
       "noFrameLink": "http://arquivo.pt/noFrame/replay/19980110124958/http://www.expresso.pt/",
       "status": "200",
       "collection": "IA19980110",
-      "extractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F19980110124958"
+      "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F19980110124958"
     },
     {
       "versionId": "http://www.expresso.pt//19981212024831",
@@ -232,7 +232,7 @@ URL Search for the *expresso.pt* versions, with a limit of 5 results. Finally, r
       "noFrameLink": "http://arquivo.pt/noFrame/replay/19981212024831/http://www.expresso.pt/",
       "status": "200",
       "collection": "IA19981212",
-      "extractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F19981212024831"
+      "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F19981212024831"
     },
     {
       "versionId": "http://www.expresso.pt//19990421135501",
@@ -249,7 +249,7 @@ URL Search for the *expresso.pt* versions, with a limit of 5 results. Finally, r
       "noFrameLink": "http://arquivo.pt/noFrame/replay/19990421135501/http://www.expresso.pt/",
       "status": "200",
       "collection": "IA19990421",
-      "extractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F19990421135501"
+      "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F19990421135501"
     },
     {
       "versionId": "http://www.expresso.pt//20000302151731",
@@ -266,7 +266,7 @@ URL Search for the *expresso.pt* versions, with a limit of 5 results. Finally, r
       "noFrameLink": "http://arquivo.pt/noFrame/replay/20000302151731/http://www.expresso.pt/",
       "status": "200",
       "collection": "IA20000302",
-      "extractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731"
+      "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731"
     },
     {
       "versionId": "http://www.expresso.pt//20000303215339",
@@ -283,7 +283,7 @@ URL Search for the *expresso.pt* versions, with a limit of 5 results. Finally, r
       "noFrameLink": "http://arquivo.pt/noFrame/replay/20000303215339/http://www.expresso.pt/",
       "status": "200",
       "collection": "IA20000303",
-      "extractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20000303215339"
+      "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20000303215339"
     },
     {
       "versionId": "http://www.expresso.pt//20000304003451",
@@ -300,7 +300,7 @@ URL Search for the *expresso.pt* versions, with a limit of 5 results. Finally, r
       "noFrameLink": "http://arquivo.pt/noFrame/replay/20000304003451/http://www.expresso.pt/",
       "status": "200",
       "collection": "IA20000304",
-      "extractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20000304003451"
+      "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20000304003451"
     }
   ]
 }
@@ -342,7 +342,7 @@ Metadata search for the *expresso.pt* versions, with a limit of 5 results. Final
       "noFrameLink": "http://arquivo.pt/noFrame/replay/20000302151731/http://www.expresso.pt/",
       "status": "200",
       "collection": "IA20000302",
-      "extractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731",
+      "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731",
       "filename": "FCCN-PT-HISTORICAL-ia400125.20090107113335.arc.gz",
       "offset": "11319239"
     }
