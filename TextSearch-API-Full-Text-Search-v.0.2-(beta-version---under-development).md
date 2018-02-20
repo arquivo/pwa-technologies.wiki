@@ -32,7 +32,7 @@ Search by metadata allows to obtain all information related to the *versionID* p
 
 | **Field Name** | **Description** | **Examples** |
 |:------|:-----------------------------|:--------|
-| metadata | *VersionID* of the item.<br> The versionID is composed of URL + tstamp, it is necessary to make the *versionID* encode for url.|  metadata=http&#58;//www.expresso.pt//19980110124958 |
+| metadata | *VersionID* of the item.<br> The versionID is composed of URL + tstamp, it is necessary to make the *versionID* encode for url.|  metadata=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731 |
 
 # Response fields
 
