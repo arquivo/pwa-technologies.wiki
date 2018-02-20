@@ -11,7 +11,7 @@ The TextSearch API allows full-text search and access preserved web content and 
 | to | Set a end date fot the time span of the search.<br>Format: YYYYMMDDHHMMSS, also accepts a shorter the date format, for example (YYYY).<br>Default: Current Year-1 | to=20151022163016 |
 | type | Specify accepted formats for the response items. <br>Subtype of the MIME types e.g. pdf, ps, html, xls, ppt, doc, rtf, etc. | type=pdf | 
 | offset | The position of the text indices where the search begins.<br>Default:**0** | offset=0 |
-| siteSearch | Limit search within a given site. | site=http&#58;//www.publico.pt |
+| siteSearch | Limit search within a given site. | siteSearch=http&#58;//www.publico.pt |
 | maxItems |  Maximum number of items on the response. <br>Default: **100**.<br> Max: **2000** | limit=50 |
 | itemsPerSite | Maximum number of items per each site. (hostname)<br>Default: limitPerSite = 2 | limitPerSite=5 |
 | fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: _versionID, title, originalURL, linkToArchive, tstamp, contentLength, digest, mimeType, linkToScreenshot, date, encoding, linkToNoFrame, collection, snippet, linkToExtractedText_ | fields=versionID, title, originalURL, linkToArchive, tstamp |
