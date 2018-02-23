@@ -1,5 +1,7 @@
 The TextSearch API allows full-text search and access preserved web content and related metadata. It is also possible to search by URL, accessing all versions of preserved web content.
 <br>API returns a **JSON** object.
+<br>**EndPoint**: [http://arquivo.pt/textsearch](http://arquivo.pt/textsearch)
+
 # Request Parameters
 
 ### Search for terms
