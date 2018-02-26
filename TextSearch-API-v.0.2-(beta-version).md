@@ -15,7 +15,7 @@ The TextSearch API allows full-text search and access preserved web content and 
 | offset | The position of the text indices where the search begins.<br>Default:**0** | offset=0 |
 | siteSearch | Limit search within a given site. | siteSearch=http&#58;//www.publico.pt |
 | maxItems |  Maximum number of items on the response. <br>Default: **50**.<br> Max: **2000** | maxItems=50 |
-| itemsPerSite | Maximum number of items per each site. (hostname)<br>Default: limitPerSite = 2 | limitPerSite=5 |
+| itemsPerSite | Maximum number of items per each site. (hostname)<br>Default: itemsPerSite = 2 | itemsPerSite=5 |
 | fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: _versionID, title, originalURL, linkToArchive, tstamp, contentLength, digest, mimeType, linkToScreenshot, date, encoding, linkToNoFrame, collection, snippet, linkToExtractedText_ | fields=versionID, title, originalURL, linkToArchive, tstamp |
 | callback | Callback function. <ul><li>For more information, see the partial request section in the [REST from JavaScript](#rest-from-javascript). </li><li>Use for better performance.</li></ul> | callback=hndlr |
 | prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: true.</li><li>When this is false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | prettyPrint=true |
