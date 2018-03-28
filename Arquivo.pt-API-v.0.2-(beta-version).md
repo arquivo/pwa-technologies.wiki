@@ -26,8 +26,8 @@ The TextSearch API allows full-text search and access preserved web content and 
 Search by URL, allows automatic access to all preserved versions of a respective preserved URL. The items are returned from the most recent to the old one.
 
 | **Field Name** | **Description** | **Examples** |
-|:------|:-----------------------------|:--------|
-| versionHistory |  The only parameter required for URL search.<br> It's the URL that we want to see all versions.<br> It will return a list of versions.<br> The URL may or may not contain the protocol, eg. http. Being strongly advised to define the url with the respective protocol. You must encode the originalURL with the percent-encoding (URL encoding).| versionHistory=[publico.pt](http://arquivo.pt/textsearch?prettyPrint=true&versionHistory=publico.pt) |
+|:------|:--------------------------------------------|:--------|
+| versionHistory |  The only parameter required for URL search.<br> It's the URL that we want to see all versions.<br> It will return a list of versions.<br> The URL may or may not contain the protocol, eg. http. Being strongly advised to define the url with the respective protocol. You must encode the originalURL with the percent-encoding (URL encoding).| versionHistory=[publico.pt](http://arquivo.pt/textsearch?prettyPrint=true&versionHistory=publico.pt) <br>versionHistory=[http%3A%2F%2Fwww.imooty.pt%2F/<br/>Opiniao.php%3Fsort%3Dlanguage%26action%3Dsort](http://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fwww.imooty.pt%2FOpiniao.php%3Fsort%3Dlanguage%26action%3Dsort&prettyPrint=true)|
  
 ### Search for Metadata
 Search by metadata allows to obtain all information related to the *versionID* provided. 
