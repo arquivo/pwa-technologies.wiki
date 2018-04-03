@@ -29,13 +29,6 @@ Search by URL, allows automatic access to all preserved versions of a respective
 |:------|:--------------------------------------------|:--------|
 | versionHistory |  The only parameter required for URL search.<br> It's the URL that we want to see all versions.<br> It will return a list of versions.<br> The URL may or may not contain the protocol, eg. http. Being strongly advised to define the url with the respective protocol. You must encode the originalURL with the percent-encoding (URL encoding).| versionHistory=[publico.pt](http://arquivo.pt/textsearch?prettyPrint=true&versionHistory=publico.pt) <br>OR<br>versionHistory=[http%3A%2F%2Fwww.imooty.pt/<br/>%2FOpiniao.php%3Fsort/<br/>%3Dlanguage%26action%3Dsort](http://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fwww.imooty.pt%2FOpiniao.php%3Fsort%3Dlanguage%26action%3Dsort&prettyPrint=true)|
  
-### Search for Metadata
-Search by metadata allows to obtain all information related to the *versionID* provided. 
-
-| **Field Name** | **Description** | **Examples** |
-|:------|:-----------------------------------------|:--------|
-| metadata | *VersionID* of the item.<br> The versionID is composed of URL + tstamp, it is necessary to make the *versionID* encode for url.|  metadata=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731 |
-
 # Response fields
 
 | **Type of Search** | **Field Name** | **Description** | **Examples** |
@@ -45,8 +38,7 @@ Search by metadata allows to obtain all information related to the *versionID* p
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | request_parameters | field with all request parameters.| `"request_parameters": {"q": "Albert Einstein", "offset": 10, "limit": 5, "itemsPerSite": 2, "type": "", "siteSearch": "", "prettyPrint": "true" }` |
 | [Full-text](#search-for-terms), [URL](#search-for-url)| next_page | URL for the next N items. <br> N = offset + limit.<br> Default=50 (offset=0 and limit=50). | "next_page":"http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=50" |
 | [Full-text](#search-for-terms), [URL](#search-for-url) | previous_page | URL for previous N items.<br>N = offset - limit.<br> Default=0 (offset=0 and limit=50).| "previous_page":"http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=0" |
-| [Full-text](#search-for-terms), [URL](#search-for-url) | total_items | Total number of items for the search, without paging. | "total_items": "8654051" |
-| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | versionID* | Single key generated based on URL and tstamp: (URL + timestamp of crawl). | "versionID": "quiz.musicbox.sapo.pt/20131108200920" | 
+| [Full-text](#search-for-terms), [URL](#search-for-url) | total_items | Total number of items for the search, without paging. | "total_items": "8654051" | 
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | title* | Attribute of the HTML \<title\> tag of the original version. | "title": "Antonio Costa" | 
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | originalURL* | Version URL of the preserved version content. | "originalURL": "http&#58;//zeca.uminho.pt/~costa/" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToArchive* | URL to the at Arquivo.pt version. | "linkToArchive": "http&#58;//arquivo.pt/wayback/19961013191640/http&#58;//zeca.uminho.pt/~costa/" |
@@ -59,6 +51,7 @@ Search by metadata allows to obtain all information related to the *versionID* p
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToScreenshot* | URL to download in image format.| "linkToScreenshot": "http&#58;//arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F19961013191640%2Fhttp%3A%2F%2Fzeca.uminho.pt%2F%7Ecosta%2F"|
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToNoFrame* | Link to the reproduction of the item, without the identifying sidebars of the [Arquivo.pt](http://www.arquivo.pt). | "linkToNoFrame": "http://arquivo.pt/noFrame/replay/20010919060531/http://www.expresso.pt/" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToExtractedText* | URL for file download with filtered text extracted from preserved version. <br> This field can return **empty**.  | "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20010628221949"|
+| [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToMetadata* | Link to web document metadata. | "linkToMetadata": "http://arquivo.pt/textsearch?metadata=http%3A%2F%2Fsapo.pt%2Fhomepages%2Fm%2Fmarcelo%2Findex.html%2F19991023104844" | 
 | [Full-text](#search-for-terms) | snippet* | Snippet is a block of text extracted from preserved web content that contains matches with search terms. HTML format, same as snippet displayed on [Arquivo.pt](http://www.arquivo.pt) search page. | "snippet": "\<em\>Antonio\</em\> \<em\>Costa\</em\> Ant&oacute;nio \<em\>Costa\</em\> Personal Information Position: Lecturer, Computer Communications Group\<span class=\"ellipsis\"\> ... \</span\> Address: \<em\>costa\</em\>@uminho.pt X.500 Information Entry . Curriculum vitae Ant&oacute;nio \<em\>Costa\</em\> , Page last modified: Fri Jun 16 19:16:13 MET DST 1995 Internet URL- http&#58;/zeca.uminho.pt:80/~\<em\>costa\</em\>/\<span class=\"ellipsis\"\> ... \</span\>" |
 | [URL](#search-for-url), [Metadata](#search-for-metadata) | status* | Crawl request HTTP status-code to the preserved version. | "status": "200" | The HTTP request status code of the crawl for the preserved URL. |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | collection* | The crawling of the [Arquivo.pt](http://www.arquivo.pt) are divided by collections. This field returns the collection identifier of the preserved version.<br> This field can return **empty**. | "collection": "IA20010919" |
@@ -309,28 +302,23 @@ URL Search for the *expresso.pt* versions, with a limit of 5 results. Finally, r
 ```
 
 
-## Example Request - Metadata Search
+## Example Response - Metadata Search
 
-Metadata search for the *expresso.pt* versions, with a limit of 5 results. Finally, returns the results with formatting.
+Metadata search for the *expresso.pt* version, with **20000302151731** timestamp. Finally, returns the results with formatting.
 
+Metadata Link:
 `http://arquivo.pt/textsearch?metadata=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731&prettyPrint=true
 `
 
-
-## Example Response -Metadata Search
 ```
 {
   "serviceName": "Arquivo.pt - the Portuguese web-archive",
   "linkToService": "http://arquivo.pt",
   "request_parameters": {
-    "offset": 0,
-    "maxItems": 50,
-    "itemsPerSite": 2,
     "prettyPrint": "true"
   },
   "response_items": [
     {
-      "versionId": "http://www.expresso.pt//20000302151731",
       "title": "EXPRESSO",
       "originalURL": "http://www.expresso.pt/",
       "linkToArchive": "http://arquivo.pt/wayback/20000302151731/http://www.expresso.pt/",
@@ -341,11 +329,12 @@ Metadata search for the *expresso.pt* versions, with a limit of 5 results. Final
       "linkToScreenshot": "http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20000302151731%2Fhttp%3A%2F%2Fwww.expresso.pt%2F",
       "date": "0952010251",
       "encoding": "windows-1252",
-      "noFrameLink": "http://arquivo.pt/noFrame/replay/20000302151731/http://www.expresso.pt/",
+      "linkToNoFrame": "http://arquivo.pt/noFrame/replay/20000302151731/http://www.expresso.pt/",
       "status": "200",
       "collection": "IA20000302",
       "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731",
-      "filename": "FCCN-PT-HISTORICAL-ia400125.20090107113335.arc.gz",
+      "linkToMetadata": "http://arquivo.pt/textsearch?metadata=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731",
+      "filename": "PT-HISTORICAL-2000-GROUP-ALV-20100830000000-00000.arc.gz",
       "offset": "11319239"
     }
   ]
