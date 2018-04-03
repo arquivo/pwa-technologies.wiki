@@ -304,7 +304,7 @@ URL Search for the *expresso.pt* versions, with a limit of 5 results. Finally, r
 
 ## Example Response - Metadata Search
 
-Metadata search for the *expresso.pt* version, with **20000302151731** timestamp. Finally, returns the results with formatting.
+Metadata search for the *expresso.pt* version, with *20000302151731* timestamp. Finally, returns the results with formatting.
 
 Metadata Link:
 `http://arquivo.pt/textsearch?metadata=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731&prettyPrint=true
