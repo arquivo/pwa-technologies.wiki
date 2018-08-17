@@ -10,5 +10,5 @@ Developing a web archive raised significant challenges in areas such as [Web Arc
 
 Since 2016, Arquivo.pt has been focusing its development efforts on [image search over web-archived content](https://github.com/arquivo/pwa-technologies/wiki/Search-Image-API-(under-development)).
 
-In 2017, [Arquivo.pt celebrated 10 years since the project start](http://sobre.arquivo.pt/en/videos-slides-and-photos-of-arquivo-pt-event-2017/). During this year, Arquivo.pt received 100 000 users with a growing trend as the service is disseminated (90% are new users and 53% are originated outside of Portugal). 
+In 2017, [Arquivo.pt celebrated 10 years since the project start](http://sobre.arquivo.pt/en/videos-slides-and-photos-of-arquivo-pt-event-2017/). During this year, Arquivo.pt received 100 000 users with a growing trend as the service is disseminated (90% were new users and 53% were originated outside of Portugal). 
 
