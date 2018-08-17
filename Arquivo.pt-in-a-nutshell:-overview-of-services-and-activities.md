@@ -8,7 +8,7 @@ Arquivo.pt has also been raising awareness about the importance of web preservat
 
 Developing a web archive raised significant challenges in areas such as [Web Archive Information Retrieval](https://educast.fccn.pt/vod/clips/1esn6g2j8n/flash.html?locale=pt), User Experience or [Quality Assurance](https://youtu.be/tH-k3UJCTW0). The members of the Arquivo.pt team have been publishing [technical and scientific articles related to web archiving in open-access](http://arquivo.pt/publications) for the past 15 years. All the developed [software is available as open source projects](https://github.com/arquivo/). 
 
-Since 2017, Arquivo.pt has been focusing its development efforts on [image search over web-archived content](https://github.com/arquivo/pwa-technologies/wiki/Search-Image-API-(under-development)).
+Since 2016, Arquivo.pt has been focusing its development efforts on [image search over web-archived content](https://github.com/arquivo/pwa-technologies/wiki/Search-Image-API-(under-development)).
 
 In 2017, [Arquivo.pt celebrated 10 years since the project start](http://sobre.arquivo.pt/en/videos-slides-and-photos-of-arquivo-pt-event-2017/). During this year, Arquivo.pt received 100 000 users with a growing trend as the service is disseminated (90% are new users and 53% are originated outside of Portugal). 
 
