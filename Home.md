@@ -2,7 +2,7 @@
 
 The main goal of the [Arquivo.pt](http://www.arquivo.pt) web archive is to preserve and provide access to web content that is longer available online on their original websites. Arquivo.pt was formerly known as the Portuguese Web Archive (PWA).
 
-Our [https://github.com/arquivo/](GitHub account arquivo) aggregates source code and technical documentation about the several components of our service. We are a public service, funded by public grants and all the output is publicly available in open-access.
+Our [GitHub account arquivo](https://github.com/arquivo/) aggregates source code and technical documentation about the several components of our service. We are a public service, funded by public grants and all the output is publicly available in open-access.
 
 To know more:
 * [Overview of all the services and activities of Arquivo.pt]()
