@@ -1,4 +1,4 @@
-The main goal of the [Arquivo.pt](http://www.arquivo.pt) web archive is to preserve and provide access to web content that is longer available online on their original websites. 
+The main goal of the [Arquivo.pt](http://www.arquivo.pt) web archive is to preserve and provide access to web content that is longer available online on their original websites. Arquivo.pt was formerly known as the Portuguese Web Archive.
 
 During the developing of the Arquivo.pt Information Retrieval system we faced limitations in searching speed, quality of results, scalability and usability. To cope with this, we modified the [Archive-access project](http://archive-access.sourceforge.net/) to support our web archive IR requirements. Nutchwax, Nutch and Wayback’s code were adapted to meet the requirements. 
 
