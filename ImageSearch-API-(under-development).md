@@ -40,13 +40,5 @@ The ImageSearch API allows full-text search and access preserved web content and
 | imgMimeType | The  MIME type of the preserved image | "imgMimeType": "image/jpeg" |
 | pageURL | The URL of the Web page that contained the preserved image |  "pageURL": "http://sapo.pt" | http://www.hardwareboard.eu/page/4/ | 
 | pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | 
-| originalURL* | Version URL of the preserved version content. | "originalURL": "http&#58;//zeca.uminho.pt/~costa/" |
-| linkToArchive* | URL to the at Arquivo.pt version. | "linkToArchive": "http&#58;//arquivo.pt/wayback/19961013191640/http&#58;//zeca.uminho.pt/~costa/" |
-| tstamp* | timestamp of the content version (YYYYMMDDHHMMSS). | "tstamp": "19961013191640" |
-| contentLength* | Version size preserved. | "contentLength": "1023" |
-| digest* | Version hash preserved.<br>Algorithm: MD5. | "digest": "5e8de36a1d6a76677a262e3e71d5c53d" |
-| mimeType* | MIME type of the character set. | "mimeType": "text" |
-| encoding* | Encoding of the content. <br> This field can return **empty**.  | "encoding": "windows-1252" |
-| date* | Date of crawl of the version.<br> Format: epoch | "date": "0845224210" | 
 
 *Response fields are repeated N times. Where N is the number of response docs.
