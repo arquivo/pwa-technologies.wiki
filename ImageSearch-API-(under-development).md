@@ -32,6 +32,7 @@ The ImageSearch API allows full-text search and access preserved web content and
 | imgSrcBase64 | A thumbnail of the preserved image in Base64 | "imgSrcBase64": "/9j/4AAQSkZJRgABAgAAAQABAAD/2wBDAAgGBgcGB..." |
 | imgWidtht | The width of the preserved image in pixels | "imgWidth": 150 |
 | imgHeight | The height of the preserved image in pixels | "imgHeight": 132 |
+| imgTitle | The title attribute of the preserved image | "imgTitle": "Cristiano Ronaldo"
 | originalURL* | Version URL of the preserved version content. | "originalURL": "http&#58;//zeca.uminho.pt/~costa/" |
 | linkToArchive* | URL to the at Arquivo.pt version. | "linkToArchive": "http&#58;//arquivo.pt/wayback/19961013191640/http&#58;//zeca.uminho.pt/~costa/" |
 | tstamp* | timestamp of the content version (YYYYMMDDHHMMSS). | "tstamp": "19961013191640" |
