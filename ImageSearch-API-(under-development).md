@@ -1,4 +1,4 @@
-The ImageSearch API allows full-text search and access preserved web content and related metadata.
+The ImageSearch API allows keyword to image search and access to preserved web content and related metadata.
 <br>API returns a **JSON** object.
 <br>**EndPoint**: [http://arquivo.pt/imagesearch](http://arquivo.pt/imagesearch)
 
