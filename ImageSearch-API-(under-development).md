@@ -37,7 +37,7 @@ The ImageSearch API allows full-text search and access preserved web content and
 | imgAlt | The alt attribute of the preserved image | "imgAlt": "Photo of Cristiano Ronaldo in Manchester United" | 
 | imgTstamp | The timestamp of the preserved image version (YYYYMMDDHHMMSS). | "imgTstamp": [20141122045204] | 
 | imgDigest | Digest of the bytes of the preserved image.<br>Algorithm: MD5. |  "imgDigest":"fa142b6ac1d23ba262e43bd35b0e63bdf0072f23532375afde077fabd2da421a" |
-| pageURL | The URL of the Web page that contained the preserved image |  "pageURL":"fa142b6ac1d23ba262e43bd35b0e63bdf0072f23532375afde077fabd2da421a" | http://www.hardwareboard.eu/page/4/ | 
+| pageURL | The URL of the Web page that contained the preserved image |  "pageURL": "http://sapo.pt" | http://www.hardwareboard.eu/page/4/ | 
 | pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | 
 | originalURL* | Version URL of the preserved version content. | "originalURL": "http&#58;//zeca.uminho.pt/~costa/" |
 | linkToArchive* | URL to the at Arquivo.pt version. | "linkToArchive": "http&#58;//arquivo.pt/wayback/19961013191640/http&#58;//zeca.uminho.pt/~costa/" |
