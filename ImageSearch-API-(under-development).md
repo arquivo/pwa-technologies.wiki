@@ -41,4 +41,4 @@ The ImageSearch API allows full-text search and access preserved web content and
 | pageURL | The URL of the Web page that contained the preserved image |  "pageURL": "http://sapo.pt" | http://www.hardwareboard.eu/page/4/ | 
 | pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | 
 
-*Response fields are repeated N times. Where N is the number of response docs.
+*Response fields are repeated N times. Where N is the number of response items.
