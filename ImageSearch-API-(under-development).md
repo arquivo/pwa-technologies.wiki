@@ -30,9 +30,12 @@ The ImageSearch API allows full-text search and access preserved web content and
 | previous_page | URL for previous N items.<br>N = offset - limit.<br> Default=0 (offset=0 and limit=50).| "previous_page":"http&#58;//arquivo.pt/imagesearch?q=hello%20world&offset=0" |
 | total_items | Total number of items for the search, without paging. | "total_items": "8654051" | 
 | imgSrcBase64 | A thumbnail of the preserved image in Base64 | "imgSrcBase64": "/9j/4AAQSkZJRgABAgAAAQABAAD/2wBDAAgGBgcGB..." |
-| imgWidtht | The width of the preserved image in pixels | "imgWidth": 150 |
+| imgSrc | The src attribute of the preserved image | "imgSrc": "http://www.hardwareboard.eu/cms/files/samsung_galaxy_s3_teaser.jpg"
+| imgWidth | The width of the preserved image in pixels | "imgWidth": 150 |
 | imgHeight | The height of the preserved image in pixels | "imgHeight": 132 |
 | imgTitle | The title attribute of the preserved image | "imgTitle": "Cristiano Ronaldo"
+| imgAlt | The alt attribute of the preserved image | "imgAlt": "Photo of Cristiano Ronaldo in Manchester United" |
+
 | originalURL* | Version URL of the preserved version content. | "originalURL": "http&#58;//zeca.uminho.pt/~costa/" |
 | linkToArchive* | URL to the at Arquivo.pt version. | "linkToArchive": "http&#58;//arquivo.pt/wayback/19961013191640/http&#58;//zeca.uminho.pt/~costa/" |
 | tstamp* | timestamp of the content version (YYYYMMDDHHMMSS). | "tstamp": "19961013191640" |
