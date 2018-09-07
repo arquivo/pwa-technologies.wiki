@@ -29,7 +29,9 @@ The ImageSearch API allows full-text search and access preserved web content and
 | next_page | URL for the next N items. <br> N = offset + limit.<br> Default=50 (offset=0 and limit=50). | "next_page":"http&#58;//arquivo.pt/imagesearch?q=hello%20world&offset=50" |
 | previous_page | URL for previous N items.<br>N = offset - limit.<br> Default=0 (offset=0 and limit=50).| "previous_page":"http&#58;//arquivo.pt/imagesearch?q=hello%20world&offset=0" |
 | total_items | Total number of items for the search, without paging. | "total_items": "8654051" | 
-| imgSrcBase64 | A thumbnail of the preserved image | "imgSrcBase64": "/9j/4AAQSkZJRgABAgAAAQABAAD/2wBDAAgGBgcGB..." |
+| imgSrcBase64 | A thumbnail of the preserved image in Base64 | "imgSrcBase64": "/9j/4AAQSkZJRgABAgAAAQABAAD/2wBDAAgGBgcGB..." |
+| imgWidtht | The width of the preserved image in pixels | "imgWidth": 150 |
+| imgHeight | The height of the preserved image in pixels | "imgHeight": 132 |
 | originalURL* | Version URL of the preserved version content. | "originalURL": "http&#58;//zeca.uminho.pt/~costa/" |
 | linkToArchive* | URL to the at Arquivo.pt version. | "linkToArchive": "http&#58;//arquivo.pt/wayback/19961013191640/http&#58;//zeca.uminho.pt/~costa/" |
 | tstamp* | timestamp of the content version (YYYYMMDDHHMMSS). | "tstamp": "19961013191640" |
