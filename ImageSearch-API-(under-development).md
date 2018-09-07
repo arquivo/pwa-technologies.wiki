@@ -47,7 +47,7 @@ The ImageSearch API allows full-text search and access preserved web content and
 
 Search for images related with the keyword _sapo_. Start in result 50, and show only 5 results.
 
-`http://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true
+http://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true
 
 
 ## Example Response - Image Search
