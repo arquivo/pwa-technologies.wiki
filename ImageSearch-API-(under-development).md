@@ -40,5 +40,6 @@ The ImageSearch API allows full-text search and access preserved web content and
 | imgMimeType | The  MIME type of the preserved image | "imgMimeType": "image/jpeg" |
 | pageURL | The URL of the Web page that contained the preserved image |  "pageURL": "http://sapo.pt" | http://www.hardwareboard.eu/page/4/ | 
 | pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | 
+| pageImages | The number of images found in the Web page that contained the preserved image | "PageImages": 105 |
 
 *Response fields are repeated N times. Where N is the number of response items.
