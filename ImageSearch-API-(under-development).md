@@ -43,8 +43,14 @@ The ImageSearch API allows full-text search and access preserved web content and
 | pageImages | The number of images found in the Web page that contained the preserved image | "PageImages": 105 |
 
 *Response fields are repeated N times. Where N is the number of response items.
+## Example Request - Image Search
 
-## Example Response - URL Search
+Search for images related with the keyword _sapo_. Start in result 50, and show only 5 results.
+
+`http://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true
+
+
+## Example Response - Image Search
 ```
 {
   "response": {
