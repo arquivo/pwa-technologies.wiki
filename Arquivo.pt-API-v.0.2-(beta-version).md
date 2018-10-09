@@ -56,6 +56,8 @@ Search by URL, allows automatic access to all preserved versions of a respective
 | [URL](#search-for-url), [Metadata](#search-for-metadata) | status* | Crawl request HTTP status-code to the preserved version. | "status": "200" | The HTTP request status code of the crawl for the preserved URL. |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | collection* | The crawling of the [Arquivo.pt](http://www.arquivo.pt) are divided by collections. This field returns the collection identifier of the preserved version.<br> This field can return **empty**. | "collection": "IA20010919" |
 | [Metadata](#search-for-metadata) | filename | Name of the ARC file where the item was extracted. <br> This field can return **empty**.| "filename": "IAH-20110425150147-00016-p12.arquivo.pt.arc.gz" |
+| [Metadata](#search-for-metadata) | offset | The position of the CDX indices where the item is.<br> This field can return **empty**.| "offset": "9537529" |
+
 
 *Response fields are repeated N times. Where N is the number of response items.
 
