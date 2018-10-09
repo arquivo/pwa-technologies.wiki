@@ -51,7 +51,7 @@ Search by URL, allows automatic access to all preserved versions of a respective
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToScreenshot* | URL to download in image format.| "linkToScreenshot": "http&#58;//arquivo.pt/screenshot/?<br>url=http%3A%2F%2Farquivo.pt%2Fno<br>Frame%2Freplay%2F199610<br>13191640%2Fhttp%3A%2F%2Fzeca.<br>uminho.pt%2F%7Ecosta%2F"|
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToNoFrame* | Link to the reproduction of the item, without the identifying sidebars of the [Arquivo.pt](http://www.arquivo.pt). | "linkToNoFrame": "http://arquivo.pt/noFrame/rep<br>lay/20010919060531/http://www.ex<br>presso.pt/" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToExtractedText* | URL for file download with filtered text extracted from preserved version. <br> This field can return **empty**.  | "linkToExtractedText": "http://arquivo.pt/texte<br>xtracted?m=http%3A%2F%2Fwww.exp<br>resso.pt%2F%2F20010628221949"|
-
+| [Full-text](#search-for-terms), [URL](#search-for-url)| linkToMetadata* | Link to web document metadata. | "linkToMetadata": "http://arquivo.pt/textsearch?metadata=http%3A%2F%2Fsapo.pt%2Fhomepages%2Fm%2Fmarcelo%2Findex.html%2F19991023104844" | 
 
 
 
