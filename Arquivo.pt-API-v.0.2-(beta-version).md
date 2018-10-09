@@ -35,7 +35,13 @@ Search by URL, allows automatic access to all preserved versions of a respective
 |:------|:------|:-----------------------------|:--------|
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | serviceName &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Service Name. &nbsp; &nbsp;| "serviceName": "Arquivo.pt - the Portuguese web-archive"|
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToService | URL for the service, in the case arquivo.pt | "linkToService": "http://arquivo.pt" |
-
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | request_parameters | field with all request parameters.| `"request_parameters": {"q": "Albert Einstein", "offset": 10, "limit": 5, "itemsPerSite": 2, "type": "", "siteSearch": "", "prettyPrint": "true" }` |
+| [Full-text](#search-for-terms), [URL](#search-for-url)| next_page | URL for the next N items. <br> N = offset + limit.<br> Default=50 (offset=0 and limit=50). | "next_page":"http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=50" |
+| [Full-text](#search-for-terms), [URL](#search-for-url) | previous_page | URL for previous N items.<br>N = offset - limit.<br> Default=0 (offset=0 and limit=50).| "previous_page":"http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=0" |
+| [Full-text](#search-for-terms), [URL](#search-for-url) | total_items | Total number of items for the search, without paging. | "total_items": "8654051" | 
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | title* | Attribute of the HTML \<title\> tag of the original version. | "title": "Antonio Costa" | 
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | originalURL* | Version URL of the preserved version content. | "originalURL": "http&#58;//zeca.uminho.pt/~costa/" |
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToArchive* | URL to the at Arquivo.pt version. | "linkToArchive": "http&#58;//arquivo.pt/wayback/19961013191640/http&#58;//zeca.uminho.pt/~costa/" |
 
 
 *Response fields are repeated N times. Where N is the number of response items.
