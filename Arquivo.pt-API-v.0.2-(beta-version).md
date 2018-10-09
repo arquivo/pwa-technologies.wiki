@@ -49,7 +49,7 @@ Search by URL, allows automatic access to all preserved versions of a respective
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | encoding* | Encoding of the content. <br> This field can return **empty**.  | "encoding": "windows-1252" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | date* | Date of crawl of the version.<br> Format: epoch | "date": "0845224210" | 
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToScreenshot* | URL to download in image format.| "linkToScreenshot": "http&#58;//arquivo.pt/screenshot/?<br>url=http%3A%2F%2Farquivo.pt%2Fno<br>Frame%2Freplay%2F199610<br>13191640%2Fhttp%3A%2F%2Fzeca.<br>uminho.pt%2F%7Ecosta%2F"|
-| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToNoFrame* | Link to the reproduction of the item, without the identifying sidebars of the [Arquivo.pt](http://www.arquivo.pt). | "linkToNoFrame": "http://arquivo.pt/noFrame/replay/20010919060531/http://www.expresso.pt/" |
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToNoFrame* | Link to the reproduction of the item, without the identifying sidebars of the [Arquivo.pt](http://www.arquivo.pt). | "linkToNoFrame": "http://arquivo.pt/noFrame/rep<br>lay/20010919060531/http://www.expresso.pt/" |
 
 
 
