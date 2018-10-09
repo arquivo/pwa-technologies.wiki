@@ -31,17 +31,7 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 | previous_page | URL for previous N items.<br>N = offset - limit.<br> Default=0 (offset=0 and limit=50).| "previous_page":"http&#58;//arquivo.pt/imagesearch?q=hello%20world&offset=0" |
 | total_items | Total number of items for the search, without paging. | "total_items": "8654051" |
 | imgSrcBase64 | A thumbnail of the preserved image in Base64 | "imgSrcBase64": "/9j/4AAQAQD/2wBDAAgGBgcGB..." |
-| imgSrc | The src attribute of the preserved image | "imgSrc": "http://www.hardwareboard.eu/cms/files/samsung_galaxy_s3_teaser.jpg"
-| imgWidth | The width of the preserved image in pixels | "imgWidth": 150 |
-| imgHeight | The height of the preserved image in pixels | "imgHeight": 132 |
-| imgTitle | The title attribute of the preserved image | "imgTitle": "Cristiano Ronaldo"
-| imgAlt | The alt attribute of the preserved image | "imgAlt": "Photo of Cristiano Ronaldo in Manchester United" | 
-| imgTstamp | The timestamp of the preserved image version (YYYYMMDDHHMMSS). | "imgTstamp": [20141122045204] | 
-| imgDigest | Digest of the bytes of the preserved image.<br>Algorithm: MD5. |  "imgDigest":"fa142b6ac1d23ba262e43bd35b0e63bdf0072f23532375afde077fabd2da421a" |
-| imgMimeType | The  MIME type of the preserved image | "imgMimeType": "image/jpeg" |
-| pageURL | The URL of the Web page that contained the preserved image |  "pageURL": "http://sapo.pt" | http://www.hardwareboard.eu/page/4/ | 
-| pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | 
-| pageImages | The number of images found in the Web page that contained the preserved image | "PageImages": 105 |
+
 
 
 
