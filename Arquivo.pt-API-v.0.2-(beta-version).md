@@ -44,6 +44,7 @@ Search by URL, allows automatic access to all preserved versions of a respective
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToArchive* | URL to the at Arquivo.pt version. | "linkToArchive": "http&#58;//arquivo.pt/wayback<br>/19961013191640/http&#58;//zeca.umi<br>nho.pt/~costa/"
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | tstamp* | timestamp of the<br> content version <br> YYYY<br>MM<br>DD<br>HH<br>MM<br>SS<br>. | "tstamp": "19961013191640" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | contentLength* | Version size preserved. | "contentLength": "1023" |
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | digest* | Version hash preserved.<br>Algorithm: MD5. | "digest": "5e8de36a1d6a76677a262e3e71d5c53d" |
 
 
 
