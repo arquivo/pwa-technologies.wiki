@@ -39,7 +39,8 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 | imgTstamp | The timestamp of the preserved image | "imgTstamp": 20141122045204
 | imgDigest | Digest of the bytes of the preserved image.<br>Algorithm: MD5. | "imgDigest":"fa142b6ac1d...da421a" |
 | imgMimeType | The  MIME type of the preserved image | "imgMimeType": "image/jpeg" |
-| pageURL | The URL of the Web page that contained the preserved image |  "pageURL": "http://sapo.pt" | http://www.hardwareboard.eu/page/4/ | 
+| pageURL | The URL of the Web page that contained the preserved image |  "pageURL": "http://sapo.pt" | http://www.hardwareboard.eu/page/4/ |
+| pageTstamp | The timestamp of the preserved Web page that contained the preserved image |  "pageTstamp": 20141122045204" | http://www.hardwareboard.eu/page/4/ |  
 | pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | 
 | pageImages | The number of images found in the Web page that contained the preserved image | "PageImages": 105 |
 
