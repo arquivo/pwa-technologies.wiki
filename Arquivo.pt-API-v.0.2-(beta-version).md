@@ -40,6 +40,8 @@ Search by URL, allows automatic access to all preserved versions of a respective
 | [Full-text](#search-for-terms), [URL](#search-for-url) | previous_page | URL for previous N items.<br> N = offset - limit.<br> Default=0 (offset=0 and limit=50). | "previous_page":"http&#58;//arquivo.pt/text<br>search?q=hello%20world&offset=0" |
 | [Full-text](#search-for-terms), [URL](#search-for-url) | total_items | Total number of items for the search, without paging. | "total_items": "8654051" | 
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | title* | Attribute of the HTML \<title\> tag of the original version. | "title": "Antonio Costa" | 
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | originalURL* | Version URL of the preserved version content. | "originalURL": "http&#58;//zeca.uminho.pt/~costa/" |
+
 
 
 
