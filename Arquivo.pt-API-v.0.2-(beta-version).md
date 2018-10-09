@@ -48,7 +48,7 @@ Search by URL, allows automatic access to all preserved versions of a respective
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | mimeType* | MIME type of the character set. | "mimeType": "text" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | encoding* | Encoding of the content. <br> This field can return **empty**.  | "encoding": "windows-1252" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | date* | Date of crawl of the version.<br> Format: epoch | "date": "0845224210" | 
-| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToScreenshot* | URL to download in image format.| "linkToScreenshot": "http&#58;//arquivo.pt/screen<br>shot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F199610<br>13191640%2Fhttp%3A%2F%2Fzeca.umin<br>ho.pt%2F%7Ecosta%2F"|
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToScreenshot* | URL to download in image format.| "linkToScreenshot": "http&#58;//arquivo.pt/screen<br>shot/?url=http%3A%2F%2Farquivo.pt%2FnoFra<br>me%2Freplay%2F199610<br>13191640%2Fhttp%3A%2F%2Fzeca.umin<br>ho.pt%2F%7Ecosta%2F"|
 
 
 
