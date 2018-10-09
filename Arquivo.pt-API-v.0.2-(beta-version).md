@@ -48,6 +48,7 @@ Search by URL, allows automatic access to all preserved versions of a respective
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | mimeType* | MIME type of the character set. | "mimeType": "text" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | encoding* | Encoding of the content. <br> This field can return **empty**.  | "encoding": "windows-1252" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | date* | Date of crawl of the version.<br> Format: epoch | "date": "0845224210" | 
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToScreenshot* | URL to download in image format.| "linkToScreenshot": "http&#58;//arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F19961013191640%2Fhttp%3A%2F%2Fzeca.uminho.pt%2F%7Ecosta%2F"|
 
 
 
