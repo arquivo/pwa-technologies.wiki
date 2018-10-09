@@ -41,7 +41,9 @@ Search by URL, allows automatic access to all preserved versions of a respective
 | [Full-text](#search-for-terms), [URL](#search-for-url) | total_items | Total number of items for the search, without paging. | "total_items": "8654051" | 
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | title* | Attribute of the HTML \<title\> tag of the original version. | "title": "Antonio Costa" | 
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | originalURL* | Version URL of the preserved version content. | "originalURL": "http&#58;//zeca.uminho.pt/~costa/" |
-| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToArchive* | URL to the at Arquivo.pt version. | "linkToArchive": "http&#58;//arquivo.pt/wayback<br>/19961013191640/http&#58;//zeca.umi<br>nho.pt/~costa/" |
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToArchive* | URL to the at Arquivo.pt version. | "linkToArchive": "http&#58;//arquivo.pt/wayback<br>/19961013191640/http&#58;//zeca.umi<br>nho.pt/~costa/"
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | tstamp* | timestamp of the<br> content version (YYYYMMDDHHMMSS). | "tstamp": "19961013191640" |
+
 
 
 
