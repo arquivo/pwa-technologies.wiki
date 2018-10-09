@@ -36,7 +36,7 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 | imgHeight | The height of the preserved image in pixels | "imgHeight": 132 |
 | imgTitle | The title attribute of the preserved image | "imgTitle": "Cristiano Ronaldo"
 | imgAlt | The alt attribute of the preserved image | "imgAlt": "Photo of Cristiano Ronaldo in Manchester United"
-| imgTstamp | The timestamp of the preserved image version YYYYMMDDHHMMSS | "imgTstamp": 20141122045204 |
+| imgTstamp | The timestamp of the preserved image version YYYYMMDDHHMMSS | "imgTstamp": 20141122045204
 | imgDigest | Digest of the bytes of the preserved image.<br>Algorithm: MD5. | "imgDigest":"fa142b6ac1d...da421a" |
 | imgMimeType | The  MIME type of the preserved image | "imgMimeType": "image/jpeg" |
 | pageURL | The URL of the Web page that contained the preserved image |  "pageURL": "http://sapo.pt" | http://www.hardwareboard.eu/page/4/ | 
