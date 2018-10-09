@@ -12,7 +12,7 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 | from | Set an initial date for the time span of the search. <br>Format: YYYYMMDDHHMMSS, also accepts a shorter date fotmat, e.g. (YYYY). <br>Default: 1996 | from=19960101000000 | 
 | to | Set a end date fot the time span of the search.<br>Format: YYYYMMDDHHMMSS, also accepts a shorter the date format, for example (YYYY).<br>Default: Current Year-1 | to=20151022163016 |
 | type | Specify accepted formats for the response items. <br>Subtype of the image MIME types e.g. png, jpeg, gif, tiff, etc| type=png |
-| size | Size of the images on the response. <br>Default: **size=all**.<br> size=**sm** - images up to 65536pixels² of area <br> size=**md** - images between 65537pixels² of area , up to  810000px² of area <br> size=**lg** - images bigger than 810000px² of area | size=md | 
+| size | Size of the images on the response. <br>Default: **size=all**.<br> **size=sm** - images up to 65536pixels² of area <br> **size=md** - images between 65537pixels² of area , up to  810000px² of area <br> **size=lg** - images bigger than 810000px² of area | size=md | 
 | offset | The position of the text indices where the search begins.<br>Default:**0** | offset=0 |
 | siteSearch | Limit search within a given site. | siteSearch=http&#58;//www.publico.pt |
 | maxItems |  Maximum number of items on the response. <br>Default: **50**.<br> Max: **2000** | maxItems=50 |
