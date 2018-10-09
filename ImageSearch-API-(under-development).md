@@ -32,7 +32,7 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 | total_items | Total number of items for the search, without paging. | "total_items": "8654051" |
 | imgSrcBase64 | A thumbnail of the preserved image in Base64 | "imgSrcBase64": "/9j/4AAQAQD/2wBDAAgGBgcGB..." |
 | imgSrc | The src attribute of the preserved image | "imgSrc": "http://www.hardwareboard.eu/cms/files/samsung_galaxy_s3_teaser.jpg"
-| 
+|
 
 
 
