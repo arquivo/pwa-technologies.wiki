@@ -9,4 +9,5 @@
 ## Under development
 * [Image Search API (under development)](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-(under-development))
 
+If you have any trouble using our APIs, [please contact us](https://sobre.arquivo.pt/en/contact/) so that we can try to help you.
 
