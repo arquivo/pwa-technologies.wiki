@@ -31,7 +31,7 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 | previous_page | URL for previous N items.<br>N = offset - limit.<br> Default=0 (offset=0 and limit=50).| "previous_page":"http&#58;//arquivo.pt/imagesearch?q=hello%20world&offset=0" |
 | total_items | Total number of items for the search, without paging. | "total_items": "8654051" |
 
-## Response Item
+## Response Item - Default fields
  **Field Name** | **Description** | **Examples** |
 |:------|:-----------------------------|:--------|
 | imgSrcBase64 | A thumbnail of the preserved image in Base64 | "imgSrcBase64": "/9j/4AAQAQD/2wBDAAgGBgcGB..." 
