@@ -18,7 +18,7 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 | maxItems |  Maximum number of items on the response. <br>Default: **50**.<br> Max: **200** | maxItems=50 |
 | fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: imgAlt, imgDigest, imgHeight, imgMimeType, imgSrc, imgThumbnailBase64, imgSrcTokens, imgSrcURLDigest, imgTitle, imgTstamp, imgWidth, pageHost, pageImages, pageProtocol, pageTitle, pageTstamp, pageURL, pageURLTokens, collection, safe    | fields=collection, imgSrc, pageURLTokens, imgMimeType, imgTstamp |
 | callback | Callback function. <ul><li>For more information, see the partial request section in the [REST from JavaScript](#rest-from-javascript). </li><li>Use for better performance.</li></ul> | callback=hndlr |
-| prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: true.</li><li>When this is false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | prettyPrint=true |
+| prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: false.</li><li>When this is false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | prettyPrint=true |
 
 # Response fields
 ## Response Header
