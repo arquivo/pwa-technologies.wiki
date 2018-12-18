@@ -7,7 +7,7 @@
 * [Full-text search: OpenSearch-based (deprecated)](https://github.com/arquivo/pwa-technologies/wiki/OpenSearch-API-%E2%80%93-Full-text-Search-(deprecated))
 
 ## Under development
-* [Image Search API (under development)](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-(under-development))
+* [Image Search API v1 (beta)](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1-(beta))
 
 If you have any trouble using our APIs, [please contact us](https://sobre.arquivo.pt/en/contact/) so that we can try to help you.
 
