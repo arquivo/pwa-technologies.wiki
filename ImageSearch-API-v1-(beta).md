@@ -70,7 +70,6 @@ e.g. [https://arquivo.pt/imagesearch?q=europe&fields=imgSrc,imgTstamp,safe,imgTh
 | safe | Automatic classification score of the image. Number between 0 and 1 If the score is less than 0.5 the image is considered Not Safe for Work | "safe":":0.925" |
 
 
-*Response fields are repeated N times. Where N is the number of response items.
 ## Example Request - Image Search
 
 Search for images related with the keyword _sapo_. Start in result 50, and show only 5 results.
