@@ -293,7 +293,7 @@ The following example uses this approach to display 10 results for the query 'Li
         	var item = response.responseItems[i];
         	document.getElementById("content").innerHTML += "<a  class=\"center\" href=\""+item.pageLinkToArchive+"\">"+
           "<img class=\"center\" src=\""+item.imgLinkToArchive+"\"/></a>"+
-          "<p class=\"center\"> "+item.pageTstamp.toString().substr(0,4)+"</p><br/>";
+          "<p class=\"center\"> "+item.imgTstamp.toString().substr(0,4)+"</p><br/>";
 
       	}
     }
