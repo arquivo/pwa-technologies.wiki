@@ -46,7 +46,8 @@ List of response results.
 | imgAlt | The alt attribute of the preserved image | "imgAlt": "Photo of Cristiano Ronaldo in Manchester United"
 | imgTstamp | The timestamp of the preserved image | "imgTstamp": 20141122045204
 | imgMimeType | The  MIME type of the preserved image | "imgMimeType": "image/jpeg" |
-| imgLinkToArchive | Link to archived image | "imgLinkToArchive": "https://arquivo.pt/wayback/20141122045033/http://www.hardwareboard.eu/cms/files/sandy_bridge_extreme_teaser.jpg"
+| imgLinkToArchive | Link to archived image | "imgLinkToArchive": "https://arquivo.pt/wayback/20141122045033/http://www.hardware
+board.eu/cms/files/sandy_bridge_extreme_teaser.jpg"
 | pageURL | The URL of the Web page that contained the preserved image |  "pageURL": "http://sapo.pt" | http://www.hardwareboard.eu/page/4/ |
 | pageTstamp | The timestamp of the preserved Web page that contained the preserved image |  "pageTstamp": 20141122045204" | http://www.hardwareboard.eu/page/4/ |  
 | pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | pageLinkToArchive | Link to archived page | "pageLinkToArchive": "https://arquivo.pt/wayback/20141122053505/http://www.hardwareboard.eu/page/4/" |
