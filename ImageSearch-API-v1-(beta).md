@@ -168,3 +168,8 @@ http://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true
     }
   ]
 ```
+
+## Example Advanced Request - Image Search
+Search for images related with the keyword _Obama_ from the website nytimes.com. Return all response fields
+
+https://arquivo.pt/imagesearch/?q=Obama&siteSearch=nytimes.com&offset=0&maxItems=50&safeSearch=on&more=imgThumbnailBase64,imgSrcURLDigest,imgDigest,pageProtocol,pageHost,pageImages,safe&size=all&prettyPrint=true
