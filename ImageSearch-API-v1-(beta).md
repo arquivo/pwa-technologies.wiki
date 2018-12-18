@@ -25,12 +25,14 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 ## Response Header
  **Field Name** | **Description** | **Examples** |
 |:------|:-----------------------------|:--------|
-| serviceName &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Service Name. &nbsp; &nbsp;| "serviceName": "Arquivo.pt - the Portuguese web-archive"|
-| linkToService | URL for the service, in the case arquivo.pt | "linkToService": "http://arquivo.pt" |
-| request_parameters | field with all request parameters.| "request_parameters": <br>{<br>&nbsp;&nbsp;"q": "Albert Einstein",<br>&nbsp;&nbsp;"offset": 10,<br>&nbsp;&nbsp;"limit": 5,<br>&nbsp;&nbsp;"itemsPerSite": 2,<br>&nbsp;&nbsp;"prettyPrint": "true"<br> } |
-| next_page | URL for the next N items. <br> N = offset + limit.<br> Default=50 (offset=0 and limit=50). | "next_page":"http&#58;//arquivo.pt/imagesearch?q=hello%20world&offset=50" |
-| previous_page | URL for previous N items.<br>N = offset - limit.<br> Default=0 (offset=0 and limit=50).| "previous_page":"http&#58;//arquivo.pt/imagesearch?q=hello%20world&offset=0" |
-| total_items | Total number of items for the search, without paging. | "total_items": "8654051" |
+| serviceName &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Service Name. &nbsp; &nbsp;| "serviceName": "Arquivo.pt - image search service."|
+| linkToService | URL for the service, in the case arquivo.pt image search| "linkToService": "https://arquivo.pt/images.jsp" |
+| nextPage | URL for the next N items. <br> N = offset + limit.<br> Default=50 (offset=0 and limit=50). | "nextPage":"http://arquivo.pt/imagesearch/?q=test&maxItems=5&prettyPrint=true&offset=55" |
+| previousPage | URL for previous N items.<br>N = offset - limit.<br> Default=0 (offset=0 and limit=50).| "previousPage":"http://arquivo.pt/imagesearch/?q=sapo&maxItems=5&prettyPrint=true&offset=45" |
+| totalItems | Total number of items for the search, without paging. | "totalItems": "554005" |
+| offset | Offset of the response  | "offset": "100" |
+| numberOfResponseItems | Total number of response items  | "responseItems": "50" |
+
 
 ## Response Items 
 List of response results.
