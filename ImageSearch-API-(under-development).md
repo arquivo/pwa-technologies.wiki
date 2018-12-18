@@ -50,6 +50,7 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 
 ## Response Item - hidden fields
 Use the **more** parameter, to add hidden fields in the response 
+
 e.g. https://arquivo.pt/imagesearch?q=europe&more=safe,imgThumbnailBase64
 
  **Field Name** | **Description** | **Examples** |
