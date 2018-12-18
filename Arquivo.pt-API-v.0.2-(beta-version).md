@@ -66,8 +66,8 @@ Search by URL, allows automatic access to all preserved versions of a respective
 ## Example Request - Full-text Search
 Full-text Search for the terms Albert and Einstein, with a limit of 5 results, with the offset to 10. Finally, returns the results with formatting.
 
-`http://arquivo.pt/textsearch?q=Albert%20Einstein&maxItems=5&prettyPrint=true
-`
+http://arquivo.pt/textsearch?q=Albert%20Einstein&maxItems=5&prettyPrint=true
+
 ## Example Response - Full-text Search
 
 ```
@@ -176,8 +176,8 @@ Full-text Search for the terms Albert and Einstein, with a limit of 5 results, w
 
 URL Search for the *expresso.pt* versions, with a limit of 5 results. Finally, returns the results with formatting.
 
-`http://arquivo.pt/textsearch?prettyPrint=true&versionHistory=expresso.pt&maxItems=5
-`
+http://arquivo.pt/textsearch?prettyPrint=true&versionHistory=expresso.pt&maxItems=5
+
 
 ## Example Response - URL Search
 ```
@@ -289,8 +289,8 @@ URL Search for the *expresso.pt* versions, with a limit of 5 results. Finally, r
 Metadata search for the *expresso.pt* version, with *20000302151731* timestamp. Finally, returns the results with formatting.
 
 Metadata Link:
-`http://arquivo.pt/textsearch?metadata=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731&prettyPrint=true
-`
+http://arquivo.pt/textsearch?metadata=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731&prettyPrint=true
+
 
 ```
 {
