@@ -39,19 +39,18 @@ List of response results.
 ## Response Item - default fields
  **Field Name** | **Description** | **Examples** |
 |:------|:-----------------------------|:--------|
-| imgThumbnailBase64 | A thumbnail of the preserved image in Base64 | "imgThumbnailBase64": "/9j/4AAQAQD/2wBDAAgGBgcGB..." 
 | imgSrc | The src attribute of the preserved image | "imgSrc": "www.hardwareboard.eu<br>/samsung_galaxy_s3_teaser.jpg" |
 | imgWidth | The width of the preserved image in pixels | "imgWidth": 150 |
 | imgHeight | The height of the preserved image in pixels | "imgHeight": 132 |
 | imgTitle | The title attribute of the preserved image | "imgTitle": "Cristiano Ronaldo"
 | imgAlt | The alt attribute of the preserved image | "imgAlt": "Photo of Cristiano Ronaldo in Manchester United"
 | imgTstamp | The timestamp of the preserved image | "imgTstamp": 20141122045204
-| imgDigest | Digest of the bytes of the preserved image.<br>Algorithm: MD5. | "imgDigest":"fa142b6ac1d...da421a" |
 | imgMimeType | The  MIME type of the preserved image | "imgMimeType": "image/jpeg" |
+| imgLinkToArchive | Link to archived image | "imgLinkToArchive": "https://arquivo.pt/wayback/20141122045033/http://www.hardwareboard.eu/cms/files/sandy_bridge_extreme_teaser.jpg"
 | pageURL | The URL of the Web page that contained the preserved image |  "pageURL": "http://sapo.pt" | http://www.hardwareboard.eu/page/4/ |
 | pageTstamp | The timestamp of the preserved Web page that contained the preserved image |  "pageTstamp": 20141122045204" | http://www.hardwareboard.eu/page/4/ |  
-| pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | 
-| pageImages | The number of images found in the Web page that contained the preserved image | "PageImages": 105 |
+| pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | pageLinkToArchive | Link to archived page | "pageLinkToArchive": "https://arquivo.pt/wayback/20141122053505/http://www.hardwareboard.eu/page/4/" |
+
 ## Response Item - hidden fields
 * Use the **more** parameter, to add hidden fields in the response 
 e.g. [https://arquivo.pt/imagesearch?q=europe&more=safe,imgThumbnailBase64](https://arquivo.pt/imagesearch?q=europe&more=safe,imgThumbnailBase64&prettyPrint=true)
