@@ -31,6 +31,11 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 | previous_page | URL for previous N items.<br>N = offset - limit.<br> Default=0 (offset=0 and limit=50).| "previous_page":"http&#58;//arquivo.pt/imagesearch?q=hello%20world&offset=0" |
 | total_items | Total number of items for the search, without paging. | "total_items": "8654051" |
 
+## Response Items 
+List of response results.
+
+**Field Name:** responseItems
+
 ## Response Item - default fields
  **Field Name** | **Description** | **Examples** |
 |:------|:-----------------------------|:--------|
@@ -47,11 +52,6 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 | pageTstamp | The timestamp of the preserved Web page that contained the preserved image |  "pageTstamp": 20141122045204" | http://www.hardwareboard.eu/page/4/ |  
 | pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | 
 | pageImages | The number of images found in the Web page that contained the preserved image | "PageImages": 105 |
-## Response Items 
-List of response results.
-
-**Field Name:** responseItems
-
 ## Response Item - hidden fields
 * Use the **more** parameter, to add hidden fields in the response 
 e.g. [https://arquivo.pt/imagesearch?q=europe&more=safe,imgThumbnailBase64](https://arquivo.pt/imagesearch?q=europe&more=safe,imgThumbnailBase64&prettyPrint=true)
