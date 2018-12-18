@@ -47,8 +47,9 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 | pageTstamp | The timestamp of the preserved Web page that contained the preserved image |  "pageTstamp": 20141122045204" | http://www.hardwareboard.eu/page/4/ |  
 | pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | 
 | pageImages | The number of images found in the Web page that contained the preserved image | "PageImages": 105 |
-## responseItems 
-List of response results
+## Response Items 
+List of response results.
+**fieldname:** responseItems
 ## Response Item - hidden fields
 * Use the **more** parameter, to add hidden fields in the response 
 e.g. [https://arquivo.pt/imagesearch?q=europe&more=safe,imgThumbnailBase64](https://arquivo.pt/imagesearch?q=europe&more=safe,imgThumbnailBase64&prettyPrint=true)
