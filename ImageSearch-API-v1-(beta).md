@@ -27,8 +27,8 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 |:------|:-----------------------------|:--------|
 | serviceName &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Service Name. &nbsp; &nbsp;| "serviceName": "Arquivo.pt - image search service."|
 | linkToService | URL for the service, in the case arquivo.pt image search| "linkToService": "https://arquivo.pt/images.jsp" |
-| nextPage | URL for the next N items. <br> N = offset + limit.<br> Default=50 (offset=0 and limit=50). | "nextPage":"http://arquivo.pt/imagesearch/?q=test&maxItems=5&prettyPrint=true&offset=55" |
-| previousPage | URL for previous N items.<br>N = offset - limit.<br> Default=0 (offset=0 and limit=50).| "previousPage":"http://arquivo.pt/imagesearch/?q=sapo&maxItems=5&prettyPrint=true&offset=45" |
+| nextPage | URL for the next N items. <br> N = offset + limit.<br> (offset=0 and limit=50). Default=50 | "nextPage":"http://arquivo.pt/imagesearch/?q=test&maxItems=5&prettyPrint=true&offset=55" |
+| previousPage | URL for previous N items.<br>N = offset - limit.<br> (offset=0 and limit=50). Default=0 | "previousPage":"http://arquivo.pt/imagesearch/?q=sapo&maxItems=5&prettyPrint=true&offset=45" |
 | totalItems | Total number of items for the search, without paging. | "totalItems": "554005" |
 | offset | The position of the text indices where the search begins. | "offset": "100" |
 | numberOfResponseItems | Total number of response items  | "responseItems": "50" |
