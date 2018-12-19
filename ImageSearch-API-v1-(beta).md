@@ -17,7 +17,7 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 | siteSearch | Limit search within a given site. | siteSearch=http&#58;//www.publico.pt |
 | safeSearch | Request only images that were automatically classified as Safe for Work. Default: **safeSearch=on** | safeSearch=off
 | maxItems |  Maximum number of items on the response. <br>Default: **50**.<br> Max: **200** | maxItems=50 |
-| fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: imgSrc, imgMimeType, imgHeight, imgWidth, imgTstamp, imgTitle, imgAlt, pageURL, pageTstamp, pageTitle, collection, imgThumbnailBase64, imgSrcURLDigest, imgDigest, pageProtocol, pageHost, pageImages, safe | fields=collection, imgSrc, pageURLTokens, imgMimeType, imgTstamp |
+| fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: imgSrc, imgMimeType, imgHeight, imgWidth, imgTstamp, imgTitle, imgAlt, pageURL, pageTstamp, pageTitle, collection, imgThumbnailBase64, imgSrcURLDigest, imgDigest, pageProtocol, pageHost, pageImages, safe | fields=collection, imgSrc, imgMimeType, imgTstamp |
 | callback | Callback function. <ul><li>For more information, see the partial request section in the [REST from JavaScript](#rest-from-javascript). </li><li>Use for better performance.</li></ul> | callback=hndlr |
 | prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: false.</li><li>When this is false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | prettyPrint=true |
 
