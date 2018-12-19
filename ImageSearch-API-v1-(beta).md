@@ -13,7 +13,7 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 | to | Set a end date for the time span of the search.<br>Format: YYYYMMDDHHMMSS, also accepts a shorter date format, for example (YYYY).<br>Default: Current Year-1 | [to=20151022163016](https://arquivo.pt/imagesearch/?q=soccer&to=20151022163016&prettyPrint=true) |
 | type | Specify accepted formats for the response items. <br>Subtype of the image MIME types e.g. png, jpeg, gif, tiff, etc| [type=png](https://arquivo.pt/imagesearch/?q=soccer&type=png&prettyPrint=true) |
 | size | Size of the images on the response. <br>Default: **size=all**.<br> **size=sm** - small size, images up to 65536px²  <br> **size=md** - medium size, images between 65537px² and  810000px².<br> **size=lg** - large size, images bigger than 810000px² | [size=md](https://arquivo.pt/imagesearch/?q=soccer&size=md&prettyPrint=true) | 
-| offset | The position of the text indices where the search begins.<br>Default:**0** | offset=0 |
+| offset | The position of the text indices where the search begins.<br>Default:**0** | [offset=0](https://arquivo.pt/imagesearch/?q=soccer&offset=0&prettyPrint=true) |
 | siteSearch | Limit search within a given site. | siteSearch=http&#58;//www.publico.pt |
 | safeSearch | Request only images that were automatically classified as Safe for Work. Default: **safeSearch=on** | safeSearch=off
 | maxItems |  Maximum number of items on the response. <br>Default: **50**.<br> Max: **200** | maxItems=50 |
