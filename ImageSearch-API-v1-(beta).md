@@ -8,7 +8,7 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 
 | **Parameter Name** | **Description** | **Examples** |
 |:------|:-------------|:----------|
-| q | Query search terms. <br>The query can contain advanced search operators. Advanced search operators can be:  <ul><li> " " : search for items containing expression composed by search terms (e.g. phrase or named entity).</li><li> - : excludes items that contains the given terms. </li></ul> | q=Cristiano Ronaldo &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>q="Antonio Costa"|
+| q | Query search terms. <br>The query can contain advanced search operators. Advanced search operators can be:  <ul><li> " " : search for items containing expression composed by search terms (e.g. phrase or named entity).</li><li> - : excludes items that contains the given terms. </li></ul> | q=[Cristiano Ronaldo](https://arquivo.pt/imagesearch/?q=Cristiano%20Ronaldo&prettyPrint=true) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>q=["Antonio Costa"](https://arquivo.pt/imagesearch/?q=%22Ant%C3%B3nio%20Costa%22&prettyPrint=true)|
 | from | Set an initial date for the time span of the search. <br>Format: YYYYMMDDHHMMSS, also accepts a shorter date fotmat, e.g. (YYYY). <br>Default: 1996 | from=19960101000000 | 
 | to | Set a end date for the time span of the search.<br>Format: YYYYMMDDHHMMSS, also accepts a shorter date format, for example (YYYY).<br>Default: Current Year-1 | to=20151022163016 |
 | type | Specify accepted formats for the response items. <br>Subtype of the image MIME types e.g. png, jpeg, gif, tiff, etc| type=png |
