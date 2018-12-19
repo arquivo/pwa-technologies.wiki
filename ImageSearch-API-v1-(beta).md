@@ -37,7 +37,7 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 ## Response Items 
  **Field Name** | **Description** | **Examples** |
 |:------|:-----------------------------|:--------|
-| responseItems | Array of response item | "responseItems": "[[...]](#example-response---image-search)" |
+| responseItems | Array of response item | "responseItems": [[...]](#example-response---image-search) |
 
 ## Response Item - default fields
  **Field Name** | **Description** | **Examples** |
