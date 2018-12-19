@@ -71,7 +71,7 @@ e.g. [https://arquivo.pt/imagesearch?q=europe&fields=imgSrc,imgTstamp,safe,imgTh
 | pageProtocol | The protocol of the preserved page that contains the image | "pageProtocol":"http" |
 | pageHost | The host of the preserved page that contains the image | "pageHost":"www.sapo.pt" |
 | pageImages | The number of images found in the Web page that contained the preserved image | "PageImages": 105 |
-| safe | Automatic classification score of the image. Number between 0 and 1 If the score is less than 0.5 the image is considered Not Safe for Work | "safe":":0.925" |
+| safe | Automatic classification score of the image. Number between 0.000 and 1.000. If the score is less than 0.500 the image is considered Not Safe for Work | "safe":":0.925" |
 
 
 ## Example Request - Image Search
