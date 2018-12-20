@@ -8,18 +8,18 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 
 | **Parameter Name** | **Description** | **Examples** |
 |:------|:-------------|:----------|
-| q | Query search terms. <br>The query can contain advanced search operators. Advanced search operators can be:  <ul><li> " " : search for items containing expression composed by search terms (e.g. phrase or named entity).</li><li> - : excludes items that contains the given terms. </li></ul> | [q=Cristiano Ronaldo](https://arquivo.pt/imagesearch/?q=Cristiano%20Ronaldo&prettyPrint=true) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>[q="Antonio Costa"](https://arquivo.pt/imagesearch/?q=%22Ant%C3%B3nio%20Costa%22&prettyPrint=true)|
-| from | Set an initial date for the time span of the search. <br>Format: YYYYMMDDHHMMSS, also accepts a shorter date fotmat, e.g. (YYYY). <br>Default: 1996 | [from=19960101000000](https://arquivo.pt/imagesearch/?q=soccer&from=19960101000000&prettyPrint=true) | 
-| to | Set a end date for the time span of the search.<br>Format: YYYYMMDDHHMMSS, also accepts a shorter date format, for example (YYYY).<br>Default: Current Year-1 | [to=20151022163016](https://arquivo.pt/imagesearch/?q=soccer&to=20151022163016&prettyPrint=true) |
-| type | Specify accepted formats for the response items. <br>Subtype of the image MIME types e.g. png, jpeg, gif, tiff, etc| [type=png](https://arquivo.pt/imagesearch/?q=soccer&type=png&prettyPrint=true) |
-| size | Size of the images on the response. <br>Default: **size=all**.<br> **size=sm** - small size, images up to 65536px²  <br> **size=md** - medium size, images between 65537px² and  810000px².<br> **size=lg** - large size, images bigger than 810000px² | [size=md](https://arquivo.pt/imagesearch/?q=soccer&size=md&prettyPrint=true) | 
-| offset | The position of the text indices where the search begins.<br>Default:**0** | [offset=0](https://arquivo.pt/imagesearch/?q=soccer&offset=0&prettyPrint=true) |
-| siteSearch | Limit search within a given site. | [siteSearch=www.publico.pt](https://arquivo.pt/imagesearch/?q=Obama&siteSearch=www.publico.pt&prettyPrint=true) |
-| safeSearch | Request only images that were automatically classified as Safe for Work. Default: **safeSearch=on** | [safeSearch=on](https://arquivo.pt/imagesearch/?q=girl&safeSearch=on&prettyPrint=true)
-| maxItems |  Maximum number of items on the response. <br>Default: **50**.<br> Max: **200** | [maxItems=50](https://arquivo.pt/imagesearch/?q=soccer&maxItems=50&prettyPrint=true) |
-| fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: imgSrc, imgMimeType, imgHeight, imgWidth, imgTstamp, imgTitle, imgAlt, imgLinkToArchive, pageURL, pageTstamp, pageLinkToArchive, pageTitle, collection, imgThumbnailBase64, imgSrcURLDigest, imgDigest, pageProtocol, pageHost, pageImages, safe | [fields=collection, imgSrc, imgMimeType, imgTstamp,imgLinkToArchive](https://arquivo.pt/imagesearch/?q=soccer&fields=collection,%20imgSrc,%20imgMimeType,%20imgTstamp,imgLinkToArchive&prettyPrint=true) |
-| callback | Callback function. <ul><li>For more information, see the partial request section in the [REST from JavaScript](#rest-from-javascript). </li><li>Use for better performance.</li></ul> | [callback=hndlr](https://arquivo.pt/imagesearch/?q=soccer&callback=hnldr&prettyPrint=true) |
-| prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: false.</li><li>Whenever false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | [prettyPrint=true](https://arquivo.pt/imagesearch/?q=soccer&prettyPrint=true) |
+| q | Query search terms. <br>The query can contain advanced search operators. Advanced search operators can be:  <ul><li> " " : search for items containing expression composed by search terms (e.g. phrase or named entity).</li><li> - : excludes items that contains the given terms. </li></ul> | [q=Cristiano Ronaldo](https://arquivo.pt/imagesearch?q=Cristiano%20Ronaldo&prettyPrint=true) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>[q="Antonio Costa"](https://arquivo.pt/imagesearch?q=%22Ant%C3%B3nio%20Costa%22&prettyPrint=true)|
+| from | Set an initial date for the time span of the search. <br>Format: YYYYMMDDHHMMSS, also accepts a shorter date fotmat, e.g. (YYYY). <br>Default: 1996 | [from=19960101000000](https://arquivo.pt/imagesearch?q=soccer&from=19960101000000&prettyPrint=true) | 
+| to | Set a end date for the time span of the search.<br>Format: YYYYMMDDHHMMSS, also accepts a shorter date format, for example (YYYY).<br>Default: Current Year-1 | [to=20151022163016](https://arquivo.pt/imagesearch?q=soccer&to=20151022163016&prettyPrint=true) |
+| type | Specify accepted formats for the response items. <br>Subtype of the image MIME types e.g. png, jpeg, gif, tiff, etc| [type=png](https://arquivo.pt/imagesearch?q=soccer&type=png&prettyPrint=true) |
+| size | Size of the images on the response. <br>Default: **size=all**.<br> **size=sm** - small size, images up to 65536px²  <br> **size=md** - medium size, images between 65537px² and  810000px².<br> **size=lg** - large size, images bigger than 810000px² | [size=md](https://arquivo.pt/imagesearch?q=soccer&size=md&prettyPrint=true) | 
+| offset | The position of the text indices where the search begins.<br>Default:**0** | [offset=0](https://arquivo.pt/imagesearch?q=soccer&offset=0&prettyPrint=true) |
+| siteSearch | Limit search within a given site. | [siteSearch=www.publico.pt](https://arquivo.pt/imagesearch?q=Obama&siteSearch=www.publico.pt&prettyPrint=true) |
+| safeSearch | Request only images that were automatically classified as Safe for Work. Default: **safeSearch=on** | [safeSearch=on](https://arquivo.pt/imagesearch?q=girl&safeSearch=on&prettyPrint=true)
+| maxItems |  Maximum number of items on the response. <br>Default: **50**.<br> Max: **200** | [maxItems=50](https://arquivo.pt/imagesearch?q=soccer&maxItems=50&prettyPrint=true) |
+| fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: imgSrc, imgMimeType, imgHeight, imgWidth, imgTstamp, imgTitle, imgAlt, imgLinkToArchive, pageURL, pageTstamp, pageLinkToArchive, pageTitle, collection, imgThumbnailBase64, imgSrcURLDigest, imgDigest, pageProtocol, pageHost, pageImages, safe | [fields=collection, imgSrc, imgMimeType, imgTstamp,imgLinkToArchive](https://arquivo.pt/imagesearch?q=soccer&fields=collection,%20imgSrc,%20imgMimeType,%20imgTstamp,imgLinkToArchive&prettyPrint=true) |
+| callback | Callback function. <ul><li>For more information, see the partial request section in the [REST from JavaScript](#rest-from-javascript). </li><li>Use for better performance.</li></ul> | [callback=hndlr](https://arquivo.pt/imagesearch?q=soccer&callback=hnldr&prettyPrint=true) |
+| prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: false.</li><li>Whenever false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | [prettyPrint=true](https://arquivo.pt/imagesearch?q=soccer&prettyPrint=true) |
 
 # Response fields
 ## Response Header
@@ -27,8 +27,8 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 |:------|:-----------------------------|:--------|
 | serviceName &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Service Name. &nbsp; &nbsp;| "serviceName": "Arquivo.pt - image search service."|
 | linkToService | URL for the service, in the case arquivo.pt image search| "linkToService": "https://arquivo.pt/images.jsp" |
-| nextPage | URL for the next N items. <br> N = offset + limit.<br> (offset=0 and limit=50). Default=50 | "nextPage":"https://arquivo.pt/imagesearch/?q=test&maxItems=5&prettyPrint=true&offset=55" |
-| previousPage | URL for previous N items.<br>N = offset - limit.<br> (offset=0 and limit=50). Default=0 | "previousPage":"https://arquivo.pt/imagesearch/?q=sapo&maxItems=5&prettyPrint=true&offset=45" |
+| nextPage | URL for the next N items. <br> N = offset + limit.<br> (offset=0 and limit=50). Default=50 | "nextPage":"https://arquivo.pt/imagesearch?q=test&maxItems=5&prettyPrint=true&offset=55" |
+| previousPage | URL for previous N items.<br>N = offset - limit.<br> (offset=0 and limit=50). Default=0 | "previousPage":"https://arquivo.pt/imagesearch?q=sapo&maxItems=5&prettyPrint=true&offset=45" |
 | totalItems | Total number of items for the search, without paging. | "totalItems": "554005" |
 | offset | The position of the text indices where the search begins. | "offset": "100" |
 | numberOfResponseItems | Total number of response items  | "responseItems": "50" |
@@ -86,9 +86,9 @@ https://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true
 {
   "serviceName": "Arquivo.pt - image search service.",
   "linkToService": "https://arquivo.pt/images.jsp",
-  "linkToMoreFields": "https://arquivo.pt/imagesearch/?q=sapo&offset=50&maxItems=5&prettyPrint=true&more=imgThumbnailBase64,imgSrcURLDigest,imgDigest,pageProtocol,pageHost,pageImages,safe",
-  "nextPage": "https://arquivo.pt/imagesearch/?q=sapo&maxItems=5&prettyPrint=true&offset=55",
-  "previousPage": "https://arquivo.pt/imagesearch/?q=sapo&maxItems=5&prettyPrint=true&offset=45",
+  "linkToMoreFields": "https://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true&more=imgThumbnailBase64,imgSrcURLDigest,imgDigest,pageProtocol,pageHost,pageImages,safe",
+  "nextPage": "https://arquivo.pt/imagesearch?q=sapo&maxItems=5&prettyPrint=true&offset=55",
+  "previousPage": "https://arquivo.pt/imagesearch?q=sapo&maxItems=5&prettyPrint=true&offset=45",
   "totalItems": 554005,
   "numberOfResponseItems": 5,
   "offset": 50,
@@ -172,16 +172,16 @@ https://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true
 ## Example Advanced Request - Image Search
 Search for images related with the keyword _Obama_ from the website nytimes.com. Return all response fields
 
-https://arquivo.pt/imagesearch/?q=Obama&siteSearch=nytimes.com&offset=0&maxItems=50&safeSearch=on&more=imgThumbnailBase64,imgSrcURLDigest,imgDigest,pageProtocol,pageHost,pageImages,safe&size=all&prettyPrint=true
+https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&offset=0&maxItems=50&safeSearch=on&more=imgThumbnailBase64,imgSrcURLDigest,imgDigest,pageProtocol,pageHost,pageImages,safe&size=all&prettyPrint=true
 
 ## Example Advanced Response - Image Search
 ```
 {
   "serviceName": "Arquivo.pt - image search service.",
   "linkToService": "https://arquivo.pt/images.jsp",
-  "linkToMoreFields": "https://arquivo.pt/imagesearch/?q=Obama&siteSearch=nytimes.com&offset=0&maxItems=50&safeSearch=on&size=all&prettyPrint=true&more=imgThumbnailBase64,imgSrcURLDigest,imgDigest,pageProtocol,pageHost,pageImages,safe",
-  "nextPage": "https://arquivo.pt/imagesearch/?q=Obama&siteSearch=nytimes.com&maxItems=50&safeSearch=on&more=imgThumbnailBase64%2CimgSrcURLDigest%2CimgDigest%2CpageProtocol%2CpageHost%2CpageImages%2Csafe&size=all&prettyPrint=true&offset=4",
-  "previousPage": "https://arquivo.pt/imagesearch/?q=Obama&siteSearch=nytimes.com&maxItems=50&safeSearch=on&more=imgThumbnailBase64%2CimgSrcURLDigest%2CimgDigest%2CpageProtocol%2CpageHost%2CpageImages%2Csafe&size=all&prettyPrint=true&offset=0",
+  "linkToMoreFields": "https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&offset=0&maxItems=50&safeSearch=on&size=all&prettyPrint=true&more=imgThumbnailBase64,imgSrcURLDigest,imgDigest,pageProtocol,pageHost,pageImages,safe",
+  "nextPage": "https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&maxItems=50&safeSearch=on&more=imgThumbnailBase64%2CimgSrcURLDigest%2CimgDigest%2CpageProtocol%2CpageHost%2CpageImages%2Csafe&size=all&prettyPrint=true&offset=4",
+  "previousPage": "https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&maxItems=50&safeSearch=on&more=imgThumbnailBase64%2CimgSrcURLDigest%2CimgDigest%2CpageProtocol%2CpageHost%2CpageImages%2Csafe&size=all&prettyPrint=true&offset=0",
   "totalItems": 4,
   "numberOfResponseItems": 4,
   "offset": 0,
