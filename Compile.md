@@ -23,7 +23,7 @@ Checkout Hadoop (branch-0.14):
   * `git clone -b branch-0.14 https://github.com/arquivo/hadoop-common`
 
 Install Hadoop:
-  * `cd hadoop`
+  * `cd hadoop-common`
  * `mvn install`
 <li><ul><blockquote>This version of Hadoop (<a href='http://hadoop.apache.org/'>http://hadoop.apache.org/</a>) must be used for all mapreduce processing.<br>
 Checkout PwaLucene + PwaArchiveAccess:<br>
