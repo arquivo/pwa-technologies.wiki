@@ -2,8 +2,8 @@ This code was developed and tested in the Linux environment (Red Hat Enterprise 
 
 # Requirements
 
-Maven 3.x
-(to compile most of the repositories)
+Maven 3.x 
+(to compile most of the repositories) 
 Maven 2.x:
   * download from http://maven.apache.org/download.html
   * add bin directory to PATH
