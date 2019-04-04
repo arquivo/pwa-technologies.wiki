@@ -76,7 +76,6 @@ http://arquivo.pt/textsearch?q=Albert%20Einstein&maxItems=5&prettyPrint=true
   "linkToService": "https://arquivo.pt",
   "next_page": "https://arquivo.pt/textsearch?q=Albert%20Einstein&maxItems=5&prettyPrint=true&offset=5",
   "previous_page": "https://arquivo.pt/textsearch?q=Albert%20Einstein&maxItems=5&prettyPrint=true&offset=0",
-  "total_items": "7544096",
   "request_parameters": {
     "q": "Albert Einstein",
     "maxItems": "5",
@@ -186,7 +185,6 @@ http://arquivo.pt/textsearch?prettyPrint=true&versionHistory=expresso.pt&maxItem
   "linkToService": "https://arquivo.pt",
   "next_page": "https://arquivo.pt/textsearch?prettyPrint=true&versionHistory=expresso.pt&maxItems=5&offset=5",
   "previous_page": "https://arquivo.pt/textsearch?prettyPrint=true&versionHistory=expresso.pt&maxItems=5&offset=0",
-  "total_items": "717",
   "request_parameters": {
     "maxItems": "5",
     "from": "19960101000000",
