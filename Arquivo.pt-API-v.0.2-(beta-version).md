@@ -2,6 +2,8 @@ The TextSearch API allows full-text search and access preserved web content and 
 <br>API returns a **JSON** object.
 <br>**EndPoint**: [https://arquivo.pt/textsearch](https://arquivo.pt/textsearch)
 
+<br>**Note:** a text search query returns a **maximum of 2000 response results**
+
 # Request Parameters
 
 ### Search for terms
