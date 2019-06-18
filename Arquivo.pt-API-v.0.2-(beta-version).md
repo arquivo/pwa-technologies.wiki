@@ -1,8 +1,9 @@
 The TextSearch API allows full-text search and access preserved web content and related metadata. It is also possible to search by URL, accessing all versions of preserved web content.  
-API returns a **JSON** object.  
-<br>**EndPoint**: [https://arquivo.pt/textsearch](https://arquivo.pt/textsearch)
+API returns a **JSON** object.
 
-<br>**Note:** a text search query returns a **maximum of 2000 response results**
+**EndPoint**: [https://arquivo.pt/textsearch](https://arquivo.pt/textsearch)
+
+**Note:** a text search query returns a **maximum of 2000 response results**
 
 # Request Parameters
 
@@ -16,6 +17,7 @@ API returns a **JSON** object.
 | type | Specify accepted formats for the response items. <br>Subtype of the MIME types (e.g. pdf, ps, html, xls, ppt, doc, rtf, etc). | [type=pdf](https://arquivo.pt/textsearch?q=euro&type=pdf&prettyPrint=true) | 
 | offset | The position of the text indices where the search begins.<br>Default:**0** | [offset=0](https://arquivo.pt/textsearch?q=soccer&offset=0) |
 | siteSearch | Limit search within a given site. | [siteSearch=http&#58;//www.publico.pt](https://arquivo.pt/textsearch?q=Obama&siteSearch=http://www.publico.pt&prettyPrint=true) |
+| collection | Limit search within a given collection. Only results from the specified collections are return. | [collection=EAWP20,EAWP21](https://arquivo.pt/textsearch?q=war&collection=EAWP21,EAWP20) |
 | maxItems |  Maximum number of items on the response. <br>Default: **50**.<br> Max: **2000** | [maxItems=50](https://arquivo.pt/textsearch?q=soccer&maxItems=50) |
 | itemsPerSite | Maximum number of items per each site. (hostname)<br>Default: itemsPerSite = 2 | [itemsPerSite=5](https://arquivo.pt/textsearch?q=soccer&itemsPerSite=5&prettyPrint=true) |
 | fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: title, originalURL, linkToArchive, tstamp, contentLength, digest, mimeType, linkToScreenshot, date, encoding, linkToNoFrame, collection, snippet, linkToExtractedText | [fields=title, originalURL, linkToArchive, tstamp](https://arquivo.pt/textsearch?q=soccer&fields=title,originalURL,linkToArchive,tstamp&prettyPrint=true) |
