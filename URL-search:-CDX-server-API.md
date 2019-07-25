@@ -6,7 +6,7 @@ CDX-server API allows automatic access in order to list, sort, and filter preser
 
 ## url
 
-The only **required** parameter to the cdx-server api is the url, eg: [http://arquivo.pt/wayback/-cdx?url=publico.pt](http://arquivo.pt/wayback/cdx?url=publico.pt)
+The only **required** parameter to the cdx-server api is the url, eg: [http://arquivo.pt/wayback/cdx?url=publico.pt](http://arquivo.pt/wayback/cdx?url=publico.pt)
 
 will return a list of captures for 'publico.pt'
 
@@ -16,7 +16,7 @@ Setting from=<ts> or to=<ts> will restrict the results to the given date/time ra
 
 Timestamps may be <=14 digits and will be padded to either lower or upper bound.
 
-Example: [http://arquivo.pt/wayback/-cdx?url=sapo.pt&from=**2014**&to=**2014**](http://arquivo.pt/wayback/-cdx?url=sapo.pt&from=2014&to=2014) will return results of sapo.pt that have a timestamp between **20140101000000** and **20141231235959**
+Example: [http://arquivo.pt/wayback/cdx?url=sapo.pt&from=**2014**&to=**2014**](http://arquivo.pt/wayback/cdx?url=sapo.pt&from=2014&to=2014) will return results of sapo.pt that have a timestamp between **20140101000000** and **20141231235959**
 
 ## matchType
 
@@ -32,13 +32,13 @@ The cdx-server supports the following matchType
 
 Instead of specifying a separate matchType parameter, wildcards may be used in the url:
 
- * [?url=http://www.sapo.pt/noticias/*](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/*) is equivalent to   [?url=http://www.sapo.pt/noticias/&**matchType=prefix**](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix)
-* [?url=*.sapo.pt]( http://arquivo.pt/wayback/-cdx?url=*.sapo.pt) is equivalent to [?url=sapo.pt&**matchType=domain**](http://arquivo.pt/wayback/-cdx?url=sapo.pt&matchType=domain)
+ * [?url=http://www.sapo.pt/noticias/*](http://arquivo.pt/wayback/cdx?url=http://www.sapo.pt/noticias/*) is equivalent to   [?url=http://www.sapo.pt/noticias/&**matchType=prefix**](http://arquivo.pt/wayback/cdx?url=http://www.sapo.pt/noticias/&matchType=prefix)
+* [?url=*.sapo.pt]( http://arquivo.pt/wayback/cdx?url=*.sapo.pt) is equivalent to [?url=sapo.pt&**matchType=domain**](http://arquivo.pt/wayback/cdx?url=sapo.pt&matchType=domain)
 
 ## limit
 Setting limit= will limit the number of index lines returned. Limit must be set to a positive integer. If no limit is provided, all the matching lines are returned, which may be slow.
 
-Example: [http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&**limit=1500**](http://arquivo.pt/wayback/-cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&limit=1500) will show the first 1500 results.
+Example: [http://arquivo.pt/wayback/cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&**limit=1500**](http://arquivo.pt/wayback/cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&limit=1500) will show the first 1500 results.
 
 ## sort
 
@@ -52,13 +52,13 @@ The sort param can be set as follows:
 
 Setting **output=json** will return each line as a proper JSON dictionary. (**Default format is text** which will return the native format of the underlying CDX index, and may not be consistent). Using output=json is recommended for extensive analysis.
 
-Example: [http://arquivo.pt/wayback/-cdx?url=publico.pt&**output=json**](http://arquivo.pt/wayback/-cdx?url=publico.pt&output=json)
+Example: [http://arquivo.pt/wayback/cdx?url=publico.pt&**output=json**](http://arquivo.pt/wayback/cdx?url=publico.pt&output=json)
 
 ### `filter`
 
 The `filter` param can be specified multiple times to filter by specific fields in the cdx index. Field names correspond to the fields returned in the JSON output. Filters can be specified as follows:
 
-[`?url=publico.pt/*&filter==mime:text/html&filter=!=status:200`](http://arquivo.pt/wayback/-cdx?url=publico.pt/*&filter==mime:text/html&filter=!=status:200)
+[`?url=publico.pt/*&filter==mime:text/html&filter=!=status:200`](http://arquivo.pt/wayback/cdx?url=publico.pt/*&filter==mime:text/html&filter=!=status:200)
   Return captures from publico.pt/* where mime is text/html and http status is not 200.
 
 The `!` modifier before `=status` indicates negation. The `=` and `~` modifiers are optional and specify exact resp. regular expression matches. The default (no specific modifier) is to filter whether the  query string is contained in the field value. Negation and exact/regex modifier may be combined, eg. `filter=!~text/.*`
@@ -78,5 +78,5 @@ modifier(s)    | example                   | description
 
 The `fl` param can be used to specify which fields to include in the output. The standard available fields are: **`urlkey`**, **`timestamp`**, **`url`**, **`mime`**, **`status`**, **`digest`**, **`length`**, **`offset`**, **`filename`**
 
-Fields can be comma delimited, for example [`?url=publico.pt&fl=url,timestamp,status`](http://arquivo.pt/wayback/-cdx?url=publico.pt&fl=url,timestamp,status) will only include the **`url`**, **`timestamp`** and **`status`** in the output.
+Fields can be comma delimited, for example [`?url=publico.pt&fl=url,timestamp,status`](http://arquivo.pt/wayback/cdx?url=publico.pt&fl=url,timestamp,status) will only include the **`url`**, **`timestamp`** and **`status`** in the output.
 
