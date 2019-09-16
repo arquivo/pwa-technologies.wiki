@@ -1,3 +1,5 @@
+Arquivo.pt have removed the OpenSearch API.
+
 The OpenSearch full-text search must contain the query parameter:   **http://arquivo.pt/opensearch?query=**
 
 # Request Parameters:  
