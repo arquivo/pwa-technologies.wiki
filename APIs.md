@@ -1,4 +1,4 @@
-* [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API-v.0.2-(beta-version))
+* [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API-v.0.2)
 * [CDX-server API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/URL-search:-CDX-server-API)
 * [Memento Timetravel API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/Memento---Time-travel-API)
 
