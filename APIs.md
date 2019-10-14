@@ -1,6 +1,6 @@
 * [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API-v.0.2)
 * [CDX-server API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/URL-search:-CDX-server-API)
-* [Memento Timetravel API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/Memento---Time-travel-API)
+* [Memento API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/Memento--API)
 
 Each API as a [usage limits (thresholds)](https://docs.google.com/spreadsheets/d/1f4OZWE1BOtMS7JJcruNh8Rpem-MbmBVnLrERcmP9OZU/edit?usp=sharing), please consult those limits if you start receiving the HTTP response status 429 too many requests.
 
