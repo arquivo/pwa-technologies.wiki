@@ -1,12 +1,12 @@
-Example: http://arquivo.pt/wayback/timemap/*/www.google.pt
+Example: http://arquivo.pt/wayback/timemap/link/www.google.pt
 
-The above example returns a file (timemap), with all the archived versions (mementos) in arquivo.pt for the URL www.google.pt
+The above example returns a file (TimeMap), with all the archived versions (Mementos) in arquivo.pt for the URL www.google.pt
 
-In order to retrieve all mementos in arquivo.pt for a given URL (suppose testURL) use:
-**http://arquivo.pt/wayback/timemap/*/** testURL
+In order to retrieve all mementos in arquivo.pt for a given **<url\>** use:
+http://arquivo.pt/wayback/timemap/link/**<url\>**
 
 # Example of a Detailed Response
-    <http://arquivo.pt/wayback/timemap/*/http://www.google.pt>; rel="self"; type="application/link-format"; from="Tue, 29 Feb 2000 03:17:20 GMT", 
+    <http://arquivo.pt/wayback/timemap/link/http://www.google.pt>; rel="self"; type="application/link-format"; from="Tue, 29 Feb 2000 03:17:20 GMT", 
     <http://www.google.pt>; rel="original", 
     <http://arquivo.pt/wayback/http://www.google.pt>; rel="timegate",
     <http://arquivo.pt/wayback/20000229031720/http://www.google.pt/>; rel="memento"; datetime="Tue, 29 Feb 2000 03:17:20 GMT", 
