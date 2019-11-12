@@ -20,7 +20,7 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 | fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: imgSrc, imgMimeType, imgHeight, imgWidth, imgTstamp, imgTitle, imgAlt, imgLinkToArchive, pageURL, pageTstamp, pageLinkToArchive, pageTitle, collection, imgThumbnailBase64, imgSrcURLDigest, imgDigest, pageProtocol, pageHost, pageImages, safe | [fields=collection, imgSrc, imgMimeType, imgTstamp,imgLinkToArchive](https://arquivo.pt/imagesearch?q=soccer&fields=collection,%20imgSrc,%20imgMimeType,%20imgTstamp,imgLinkToArchive&prettyPrint=true) |
 | callback | Callback function. <ul><li>For more information, see the partial request section in the [REST from JavaScript](#rest-from-javascript). </li><li>Use for better performance.</li></ul> | [callback=hndlr](https://arquivo.pt/imagesearch?q=soccer&callback=hnldr&prettyPrint=true) |
 | prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: false.</li><li>Whenever false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | [prettyPrint=true](https://arquivo.pt/imagesearch?q=soccer&prettyPrint=true) |
-| collection | Filter requested images by Arquivo.pt collection |
+| collection | Filter requested images by Arquivo.pt collection | [collection=AWP10](https://arquivo.pt/imagesearch?q=soccer&collection=AWP10) |
 
 # Response fields
 ## Response Header
