@@ -2,7 +2,7 @@ PWA-Technologies software supports [Memento Protocol](https://tools.ietf.org/htm
 
 "[Memento API](https://pywb.readthedocs.io/en/latest/manual/memento.html) helps you find and view versions of web pages that existed at some time in the past" 
 
-Arquivo.pt has the following  memento configurations:
+Arquivo.pt has the following Memento endpoints:
 
 * TimeGate: http://arquivo.pt/wayback/**<url\>**
 * TimeMap: http://arquivo.pt/wayback/timemap/**<type\>**/<url\>
