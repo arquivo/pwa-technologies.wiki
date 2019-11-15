@@ -15,7 +15,7 @@ Arquivo.pt has the following  memento configurations:
 
 Memento API **only allows URL Search**. 
 For more informations visit:
-* [How to make a URL Search in arquivo.pt using memento time travel API](https://github.com/arquivo/pwa-technologies/wiki/Memento-API-----URL-Search-in-Arquivo.pt) 
+* [How to make a URL Search in arquivo.pt using memento time travel API](https://github.com/arquivo/pwa-technologies/wiki/Memento-API---URL-Search-in-Arquivo.pt) 
  
 
 * [How to make a URL Search in World Web Archives, using memento time travel API](https://github.com/arquivo/pwa-technologies/wiki/Memento-API-%E2%80%93-URL-Search-in-World-Web-Archives)
