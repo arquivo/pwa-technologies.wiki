@@ -29,7 +29,7 @@ IR tasks with different goals in mind.
 
 The PWA9609 test collection is distributed by the [Portuguese Foundation for National Scientific Computation](http://www.fccn.pt/en/) strictly for research purposes only. The collection may be obtained by signing a data license agreement with the Portuguese Foundation for National Scientific Computing.
 
-Please contact miguel.costa (at) fccn.pt for further information.
+Please [contact us](https://sobre.arquivo.pt/en/contact/).
 
 
 # Topics
