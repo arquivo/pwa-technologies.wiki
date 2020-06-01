@@ -62,4 +62,4 @@ Results can be computed with the [trec\_eval](http://trec.nist.gov/trec_eval/) t
 
 # Other Issues
 
-Information about the methodology used to create the PWA9609 collection was published at the 13th [International Conference on Web Information System Engineering](http://www.wise2012.cs.ucy.ac.cy/) in a paper named [Evaluating Web Archive Search Systems](http://xldb.fc.ul.pt/xldb/publications/Costa.etal:EvaluatingWebArchive:2012_document.pdf).
+Information about the methodology used to create the PWA9609 collection was published at the 13th [International Conference on Web Information System Engineering](http://www.wise2012.cs.ucy.ac.cy/) in a paper named [Evaluating Web Archive Search Systems](https://arquivo.pt/noFrame/replay/20181014111707/http://xldb.fc.ul.pt/xldb/publications/Costa.etal:EvaluatingWebArchive:2012_document.pdf).
