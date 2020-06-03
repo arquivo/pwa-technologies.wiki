@@ -16,8 +16,8 @@ In total, the corpus contains 255 million web pages' versions collected between 
 | 1     | 1996      | 75                | 0.316         | selective crawl of most popular sites |Roteiro|
 | 2     |1996 - 2000 | 5 047             | 48            | broad crawls periodically made by the Internet Archive |IA|
 | 3     | 2000 - 2008 | 118 842           | 1 900         | broad crawls periodically made by the Internet Archive |IA|
-| 4     | 2004 - 2006 | 14 374            | 165           | selective crawls made by the Portuguese National Library ||
-| 5     | 2008      | 48 718            | 1 600         | [exhaustive crawl of mostly the .pt domain](http://sobre.arquivo.pt/sobre-o-arquivo/an-updated-portrait-of-the-portuguese-web) ||
+| 4     | 2004 - 2006 | 14 374            | 165           | selective crawls made by the Portuguese National Library |BN|
+| 5     | 2008      | 48 718            | 1 600         | [exhaustive crawl of mostly the .pt domain](http://sobre.arquivo.pt/sobre-o-arquivo/an-updated-portrait-of-the-portuguese-web) | AWP2|
 | 6     | 2009      | 68 776            | 2 500         | exhaustive crawl of mostly the .pt domain | AWP4|
 |       | **TOTAL** | **255 832**       | **6 213**     ||
 
