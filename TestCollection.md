@@ -35,7 +35,6 @@ Please [contact us](https://sobre.arquivo.pt/en/contact/).
 # Topics
 
   * [Navigational topics.](https://github.com/arquivo/TestCollection/blob/master/topics.xml)
-  * Informational topics.
 
 
 # Relevance Judgments
