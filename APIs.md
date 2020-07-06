@@ -4,10 +4,6 @@
 
 Each API as a [usage limits (thresholds)](https://docs.google.com/spreadsheets/d/1f4OZWE1BOtMS7JJcruNh8Rpem-MbmBVnLrERcmP9OZU/edit?usp=sharing), please consult those limits if you start receiving the HTTP response status 429 too many requests.
 
-## Deprecated
-* [URL search: OpenSearch-based (deprecated)](https://github.com/arquivo/pwa-technologies/wiki/OpenSearch-API-%E2%80%93-URL-Search-(deprecated))
-* [Full-text search: OpenSearch-based (deprecated)](https://github.com/arquivo/pwa-technologies/wiki/OpenSearch-API-%E2%80%93-Full-text-Search-(deprecated))
-
 ## Under development
 * [Image Search API v1 (beta)](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1-(beta))
 
