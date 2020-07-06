@@ -1,4 +1,4 @@
-* [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API-v.0.2)
+* [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API)
 * [CDX-server API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/URL-search:-CDX-server-API)
 * [Memento API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/Memento--API)
 
