@@ -11,6 +11,7 @@ The API endpoint do not change, but removed fields are not accessible anymore du
 ### 1.1 (March 2021):
 
 * Improved search backend with 584+ million images;
+* Subdomain filtering using the `siteSearch:` parameter is not expanded by default, you must use wildcards to add subdomains to the filter. Check how to do this `siteSearch:` line of the [Request Parameter section](#Search-for-terms);
 * Added the image caption field;
 * Added additional image metadata fields (imageMetadataChanges, pageMetadataChanges, matchingImages, matchingPages);
 * Some secundary fields were removed (pageProtocol, imgThumbnailBase64, imgSrcURLDigest).
