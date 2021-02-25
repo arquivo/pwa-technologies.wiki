@@ -6,7 +6,9 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 ## Changelog 
 
 Note that API version changes are **breaking**.
-The API endpoint do not change, but removed fields are not accessible anymore due to changes in our search backend.
+The API endpoint does not change, but only the latest version (currently 1.1) is available.
+Fields removed between version are not accessible anymore due to changes in our search backend.
+
 
 ### 1.1 (March 2021):
 
