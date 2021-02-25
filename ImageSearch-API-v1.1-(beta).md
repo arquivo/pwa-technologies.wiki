@@ -91,8 +91,12 @@ e.g. [https://arquivo.pt/imagesearch?q=europe&fields=imgSrc,imgTstamp,safe,imgDi
 | imgDigest | Digest of the bytes of the preserved image.<br>Algorithm: MD5. | "imgDigest":"fa142b6ac1d...da421a" |
 | ~~pageProtocol~~ | ~~The protocol of the preserved page that contains the image~~ | ~~"pageProtocol":"http"~~ |
 | pageHost | The host of the preserved page that contains the image | "pageHost":"www.sapo.pt" |
-| pageImages | The number of images found in the Web page that contained the preserved image | "PageImages": 105 |
+| pageImages | The number of images found in the Web page that contained the preserved image | "pageImages": 105 |
 | safe | Automatic classification score of the image. Number between 0.000 and 1.000. If the score is less than 0.500 the image is considered Not Safe for Work | "safe":":0.925" |
+| imageMetadataChanges | The number of times image specific metadata changed over time | "imageMetadataChanges": 5 |
+| pageMetadataChanges | The number of times page specific metadata changed over time | "pageMetadataChanges": 3 |
+| matchingImages | The number of times the image was captured over time | "matchingImages": 32 |
+| matchingPages | The number of pages where the image is present over time | "matchingPages": 41 |
 
 
 ## Example Request - Image Search
