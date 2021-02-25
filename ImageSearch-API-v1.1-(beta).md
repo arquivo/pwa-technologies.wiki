@@ -51,9 +51,9 @@ Fields removed between version are not accessible anymore due to changes in our 
 | linkToService | URL for the service, in the case arquivo.pt image search| "linkToService": "https://arquivo.pt/images.jsp" |
 | nextPage | URL for the next N items. <br> N = offset + limit.<br> (offset=0 and limit=50). Default=50 | "nextPage":"https://arquivo.pt/imagesearch?q=test&maxItems=5&prettyPrint=true&offset=55" |
 | previousPage | URL for previous N items.<br>N = offset - limit.<br> (offset=0 and limit=50). Default=0 | "previousPage":"https://arquivo.pt/imagesearch?q=sapo&maxItems=5&prettyPrint=true&offset=45" |
-| totalItems | Total number of items for the search, without paging. | "totalItems": "554005" |
-| offset | The position of the text indices where the search begins. | "offset": "100" |
-| numberOfResponseItems | Total number of response items  | "responseItems": "50" |
+| totalItems | Total number of items for the search, without paging. | "totalItems": 554005 |
+| offset | The position of the text indices where the search begins. | "offset": 100 |
+| numberOfResponseItems | Total number of response items  | "responseItems": 50 |
 
 
 ## Response Items 
@@ -74,7 +74,7 @@ Fields removed between version are not accessible anymore due to changes in our 
 | imgMimeType | The  MIME type of the preserved image | "imgMimeType": "image/jpeg" |
 | imgLinkToArchive | Link to archived image | "imgLinkToArchive":<br/>"https://arquivo.pt/wayback/20<br/>141122045033/http://www.hardwareboard<br/>.eu/cms/files/sandy_bridge_extreme_teaser.jpg"
 | pageURL | The URL of the Web page that contained the preserved image |  "pageURL": "http://sapo.pt" | http://www.hardwareboard.eu/page/4/ |
-| pageTstamp | The timestamp of the preserved Web page that contained the preserved image |  "pageTstamp": 20141122045204" | http://www.hardwareboard.eu/page/4/ |  
+| pageTstamp | The timestamp of the preserved Web page that contained the preserved image |  "pageTstamp": "20141122045204" | http://www.hardwareboard.eu/page/4/ |  
 | pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | pageLinkToArchive | Link to archived page | "pageLinkToArchive": "https://arquivo.pt/wayback/20141122053505/http://www.hardwareboard.eu/page/4/" 
 | collection | The name of the collection where the image and the archived page were retrieved | "collection": "AWP11" |
 
@@ -94,7 +94,7 @@ e.g. [https://arquivo.pt/imagesearch?q=europe&fields=imgSrc,imgTstamp,safe,imgDi
 | ~~pageProtocol~~ | ~~The protocol of the preserved page that contains the image~~ | ~~"pageProtocol":"http"~~ |
 | pageHost | The host of the preserved page that contains the image | "pageHost":"www.sapo.pt" |
 | pageImages | The number of images found in the Web page that contained the preserved image | "pageImages": 105 |
-| safe | Automatic classification score of the image. Number between 0.000 and 1.000. If the score is less than 0.500 the image is considered Not Safe for Work | "safe":":0.925" |
+| safe | Automatic classification score of the image. Number between 0.000 and 1.000. If the score is less than 0.500 the image is considered Not Safe for Work | "safe":" 0.925 |
 | imageMetadataChanges | The number of times image specific metadata changed over time | "imageMetadataChanges": 5 |
 | pageMetadataChanges | The number of times page specific metadata changed over time | "pageMetadataChanges": 3 |
 | matchingImages | The number of times the image was captured over time | "matchingImages": 32 |
