@@ -67,15 +67,15 @@ Fields removed between version are not accessible anymore due to changes in our 
 | imgSrc | The src attribute of the preserved image | "imgSrc": "www.hardwareboard.eu<br>/samsung_galaxy_s3_teaser.jpg" |
 | imgWidth | The width of the preserved image in pixels | "imgWidth": 150 |
 | imgHeight | The height of the preserved image in pixels | "imgHeight": 132 |
-| imgTitle | The title attribute of the preserved image | "imgTitle": "Cristiano Ronaldo"
-| imgAlt | The alt attribute of the preserved image | "imgAlt": "Photo of Cristiano Ronaldo in Manchester United"
-| _imgCaption_ | Image caption created using page text that is close to the image | "imgCaption": "Cristiano Ronaldo arrived at Manchester United in 2003..."
-| imgTstamp | The timestamp of the preserved image | "imgTstamp": 20141122045204
+| imgTitle | The title attribute of the preserved image | "imgTitle": "Cristiano Ronaldo" |
+| imgAlt | The alt attribute of the preserved image | "imgAlt": "Photo of Cristiano Ronaldo in Manchester United" |
+| _imgCaption_ | Image caption created using page text that is close to the image | "imgCaption": "Cristiano Ronaldo arrived at Manchester United in 2003..." |
+| imgTstamp | The timestamp of the preserved image | "imgTstamp": "20141122045204" |
 | imgMimeType | The  MIME type of the preserved image | "imgMimeType": "image/jpeg" |
-| imgLinkToArchive | Link to archived image | "imgLinkToArchive":<br/>"https://arquivo.pt/wayback/20<br/>141122045033/http://www.hardwareboard<br/>.eu/cms/files/sandy_bridge_extreme_teaser.jpg"
+| imgLinkToArchive | Link to archived image | "imgLinkToArchive":<br/>"https://arquivo.pt/wayback/20<br/>141122045033/http://www.hardwareboard<br/>.eu/cms/files/sandy_bridge_extreme_teaser.jpg" |
 | pageURL | The URL of the Web page that contained the preserved image |  "pageURL": "http://sapo.pt" | http://www.hardwareboard.eu/page/4/ |
 | pageTstamp | The timestamp of the preserved Web page that contained the preserved image |  "pageTstamp": "20141122045204" | http://www.hardwareboard.eu/page/4/ |  
-| pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | pageLinkToArchive | Link to archived page | "pageLinkToArchive": "https://arquivo.pt/wayback/20141122053505/http://www.hardwareboard.eu/page/4/" 
+| pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | pageLinkToArchive | Link to archived page | "pageLinkToArchive": "https://arquivo.pt/wayback/20141122053505/http://www.hardwareboard.eu/page/4/" |
 | collection | The name of the collection where the image and the archived page were retrieved | "collection": "AWP11" |
 
 ## Response Item - hidden fields
