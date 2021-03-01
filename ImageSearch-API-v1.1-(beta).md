@@ -14,9 +14,10 @@ Fields removed between version are not accessible anymore due to changes in our 
 
 * Improved search backend with 584+ million images;
 * Subdomain filtering using the `siteSearch:` parameter is not expanded by default, you must use wildcards to add subdomains to the filter. Check how to do this `siteSearch:` line of the [Request Parameter section](#Search-for-terms);
-* Added the image caption field;
+* Added the image caption multivalued field;
+* `image alt`, `image title` and `collection` fields are now multivalued;
 * Added additional image metadata fields (imageMetadataChanges, pageMetadataChanges, matchingImages, matchingPages);
-* Some secundary fields were removed (pageProtocol, imgThumbnailBase64, imgSrcURLDigest).
+* Some secondary fields were removed (pageProtocol, imgThumbnailBase64, imgSrcURLDigest).
 
 
 ### 1.0:
@@ -38,7 +39,7 @@ Fields removed between version are not accessible anymore due to changes in our 
 | siteSearch | Comma separated list of domains to limit search to. Use wildcards to support subdomain matching. | [siteSearch=publico.pt](https://arquivo.pt/imagesearch?q=Obama&siteSearch=publico.pt&prettyPrint=true) (match only publico.pt)<br> [siteSearch=*.publico.pt](https://arquivo.pt/imagesearch?q=Obama&siteSearch=*.publico.pt&prettyPrint=true) (match only publico.pt subdomains: e.g. www.publico.pt, fugas.publico.pt, ....)<br> [siteSearch=publico.pt,*publico.pt](https://arquivo.pt/imagesearch?q=Obama&siteSearch=publico.pt,*.publico.pt&prettyPrint=true) (match publico.pt and all subdomains: e.g. publico.pt, www.publico.pt, fugas.publico.pt...) |
 | safeSearch | Request only images that were automatically classified as Safe for Work. Default: **safeSearch=on** | [safeSearch=on](https://arquivo.pt/imagesearch?q=girl&safeSearch=on&prettyPrint=true)
 | maxItems |  Maximum number of items on the response. <br>Default: **50**.<br> Max: **200** | [maxItems=50](https://arquivo.pt/imagesearch?q=soccer&maxItems=50&prettyPrint=true) |
-| fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: imgSrc, imgMimeType, imgHeight, imgWidth, imgTstamp, imgTitle, imgAlt, _imgCaption_, imgLinkToArchive, pageURL, pageTstamp, pageLinkToArchive, pageTitle, collection, ~~imgThumbnailBase64~~, ~~imgSrcURLDigest~~, imgDigest, ~~pageProtocol~~, pageHost, pageImages, safe | [fields=collection, imgSrc, imgMimeType, imgTstamp,imgLinkToArchive](https://arquivo.pt/imagesearch?q=soccer&fields=collection,%20imgSrc,%20imgMimeType,%20imgTstamp,imgLinkToArchive&prettyPrint=true) |
+| fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: imgSrc, imgMimeType, imgHeight, imgWidth, imgTstamp, imgTitle, imgAlt, imgCaption, imgLinkToArchive, pageURL, pageTstamp, pageLinkToArchive, pageTitle, collection, imgDigest, pageHost, pageImages, safe | [fields=collection, imgSrc, imgMimeType, imgTstamp,imgLinkToArchive](https://arquivo.pt/imagesearch?q=soccer&fields=collection,%20imgSrc,%20imgMimeType,%20imgTstamp,imgLinkToArchive&prettyPrint=true) |
 | callback | Callback function. <ul><li>For more information, see the partial request section in the [REST from JavaScript](#rest-from-javascript). </li><li>Use for better performance.</li></ul> | [callback=hndlr](https://arquivo.pt/imagesearch?q=soccer&callback=hnldr&prettyPrint=true) |
 | prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: false.</li><li>Whenever false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | [prettyPrint=true](https://arquivo.pt/imagesearch?q=soccer&prettyPrint=true) |
 | collection | Filter requested images by Arquivo.pt collection. [A list of all the collections preserved by Arquivo.pt is publicly available](https://docs.google.com/spreadsheets/d/1lmlOLv_CHr3dQKL8bNwIDLAAPA2smZvJDoupl692D08/edit?usp=sharing) | [collection=AWP10](https://arquivo.pt/imagesearch?q=soccer&collection=AWP10) |
@@ -67,16 +68,16 @@ Fields removed between version are not accessible anymore due to changes in our 
 | imgSrc | The src attribute of the preserved image | "imgSrc": "www.hardwareboard.eu<br>/samsung_galaxy_s3_teaser.jpg" |
 | imgWidth | The width of the preserved image in pixels | "imgWidth": 150 |
 | imgHeight | The height of the preserved image in pixels | "imgHeight": 132 |
-| imgTitle | The title attribute of the preserved image | "imgTitle": "Cristiano Ronaldo" |
-| imgAlt | The alt attribute of the preserved image | "imgAlt": "Photo of Cristiano Ronaldo in Manchester United" |
-| _imgCaption_ | Image caption created using page text that is close to the image | "imgCaption": "Cristiano Ronaldo arrived at Manchester United in 2003..." |
+| imgTitle | List of title attributes of the preserved images | "imgTitle": ["Cristiano Ronaldo"] |
+| imgAlt | List of alt attributes of the preserved images | "imgAlt": ["Photo of Cristiano Ronaldo in Manchester United", "Fotografia de Cristiano Ronaldo no Manchester United"] |
+| imgCaption| List of image caption created using page text that is close to the image | "imgCaption": ["Cristiano Ronaldo arrived at Manchester United in 2003...", "Cristiano Ronaldo"] |
 | imgTstamp | The timestamp of the preserved image | "imgTstamp": "20141122045204" |
 | imgMimeType | The  MIME type of the preserved image | "imgMimeType": "image/jpeg" |
 | imgLinkToArchive | Link to archived image | "imgLinkToArchive":<br/>"https://arquivo.pt/wayback/20<br/>141122045033/http://www.hardwareboard<br/>.eu/cms/files/sandy_bridge_extreme_teaser.jpg" |
 | pageURL | The URL of the Web page that contained the preserved image |  "pageURL": "http://sapo.pt" | http://www.hardwareboard.eu/page/4/ |
 | pageTstamp | The timestamp of the preserved Web page that contained the preserved image |  "pageTstamp": "20141122045204" | http://www.hardwareboard.eu/page/4/ |  
 | pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | pageLinkToArchive | Link to archived page | "pageLinkToArchive": "https://arquivo.pt/wayback/20141122053505/http://www.hardwareboard.eu/page/4/" |
-| collection | The name of the collection where the image and the archived page were retrieved | "collection": "AWP11" |
+| collection | List of names of the collections where the image and the archived page were retrieved | "collection": ["AWP10", "AWP11"] |
 
 ## Response Item - hidden fields
 * Use the **more** parameter, to add hidden fields in the response 
@@ -89,9 +90,7 @@ e.g. [https://arquivo.pt/imagesearch?q=europe&fields=imgSrc,imgTstamp,safe,imgDi
 
  **Field Name** | **Description** | **Examples** |
 |:------|:-----------------------------|:--------|
-| ~~imgThumbnailBase64~~ | ~~A thumbnail of the preserved image in Base64~~ | ~~"imgThumbnailBase64":~~ ~~"/9j/4AAQAQD/2wBDAAgGBgcGB..."~~ |
 | imgDigest | Digest of the bytes of the preserved image.<br>Algorithm: MD5. | "imgDigest":"fa142b6ac1d...da421a" |
-| ~~pageProtocol~~ | ~~The protocol of the preserved page that contains the image~~ | ~~"pageProtocol":"http"~~ |
 | pageHost | The host of the preserved page that contains the image | "pageHost":"www.sapo.pt" |
 | pageImages | The number of images found in the Web page that contained the preserved image | "pageImages": 105 |
 | safe | Automatic classification score of the image. Number between 0.000 and 1.000. If the score is less than 0.500 the image is considered Not Safe for Work | "safe": 0.925 |
@@ -131,10 +130,19 @@ https://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true
       "pageURL": "http://www.fitfiu.pt/store/76-meias-com-aplicacao",
       "pageTitle": "Meias para bebé com aplicação - Fit Fiu",
       "imgHeight": 250,
-      "imgCaption": "4,50 € Disponível",
-      "imgAlt": "Sapos",
-      "imgTitle": "Sapos",
-      "collection": "AWP22",
+      "imgCaption": [
+        "4,50 € Disponível",
+        "Sapos Meias para bebé, com aplicação tamanho único (0-9 meses) composição meia: 75% algodão; 22% poliamida; 3% elastano composição boneco: 95% algodão; 5% poliéster lavagem à mão"
+      ],
+      "imgAlt": [
+        "Sapos"
+      ],
+      "imgTitle": [
+        "Sapos"
+      ],
+      "collection": [
+        "AWP22"
+      ],
       "imgLinkToArchive": "https://arquivo.pt/wayback/20161106094914im_/http://www.fitfiu.pt/store/97-home_default/abelhas.jpg",
       "pageLinkToArchive": "https://arquivo.pt/wayback/20161106094703/http://www.fitfiu.pt/store/76-meias-com-aplicacao"
     },
@@ -148,10 +156,24 @@ https://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true
       "pageURL": "http://www.homeweb.pt/cobertores-infantis/918-cobertor-bordado-gatinhos.html",
       "imgTstamp": "20170222094926",
       "pageTstamp": "20170222095853",
-      "imgCaption": "Cobertor Gofrado Amicor Sapo 25,00 €",
-      "imgAlt": "Cobertor Gofrado Amicor Sapo",
-      "imgTitle": "sapo",
-      "collection": "AWP23",
+      "imgCaption": [
+        "Cobertor Gofrado Amicor Sapo 25,00 €",
+        "Novo",
+        "Cobertor Gofrado Amicor Sapo Comprar Adicionar à Lista de desejos"
+      ],
+      "imgAlt": [
+        "Cobertor Gofrado Amicor Sapo",
+        "sapo"
+      ],
+      "imgTitle": [
+        "sapo"
+      ],
+      "collection": [
+        "AWP23",
+        "AWP24",
+        "AWP26",
+        "AWP27"
+      ],
       "imgLinkToArchive": "https://arquivo.pt/wayback/20170222094926im_/http://www.homeweb.pt/2846-atmn_normal/cobertor-gofrado-amicor-sapo.jpg",
       "pageLinkToArchive": "https://arquivo.pt/wayback/20170222095853/http://www.homeweb.pt/cobertores-infantis/918-cobertor-bordado-gatinhos.html"
     },
@@ -165,9 +187,17 @@ https://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true
       "pageURL": "http://jornaldiabo.com/destaque/novo-banco-pcp-be/",
       "imgTstamp": "20170403220834",
       "pageTstamp": "20170404180609",
-      "imgCaption": "BE e PCP cedem no Novo Banco Destaque Economia 3 Apr, 2017 0 1093 Eva Cabral A venda do Novo Banco aos americanos da Lone\nGoogle + Artigo anteriorEsquerda quer impor ideologia nas aulas Próximo anteriorEdição de 4 de Abril de 2017 Jornal O DIABO",
-      "imgTitle": "sapo",
-      "collection": "FAWP29",
+      "imgCaption": [
+        "BE e PCP cedem no Novo Banco Destaque Economia 3 Apr, 2017 0 1093 Eva Cabral A venda do Novo Banco aos americanos da Lone\nGoogle + Artigo anteriorEsquerda quer impor ideologia nas aulas Próximo anteriorEdição de 4 de Abril de 2017 Jornal O DIABO",
+        "BE e PCP cedem no Novo Banco Destaque Economia 3 Apr, 2017 2 3913 Eva Cabral A venda do Novo Banco aos americanos da Lone\nGoogle + Previous articleEsquerda quer impor ideologia nas aulas Next articleEdição de 4 de Abril de 2017 Jornal O DIABO"
+      ],
+      "imgTitle": [
+        "sapo"
+      ],
+      "collection": [
+        "FAWP29",
+        "FAWP30"
+      ],
       "imgLinkToArchive": "https://arquivo.pt/wayback/20170403220834im_/http://jornaldiabo.com/wp-content/uploads/2017/04/sapo-700x315.jpg",
       "pageLinkToArchive": "https://arquivo.pt/wayback/20170404180609/http://jornaldiabo.com/destaque/novo-banco-pcp-be/"
     },
@@ -181,10 +211,20 @@ https://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true
       "pageURL": "http://bianca.pt/index.php?view=article&catid=69%3Acaes-para-adocao-adultos-machos-peq&id=5364%3Asapo-novo&option=com_content&Itemid=187",
       "imgTstamp": "20181010224702",
       "pageTstamp": "20181010224640",
-      "imgCaption": "Também disponível para APADRINHAMENTO!\n< Anterior",
-      "imgAlt": "sapo",
-      "imgTitle": "sapo",
-      "collection": "AWP28",
+      "imgCaption": [
+        "Também disponível para APADRINHAMENTO!\n< Anterior",
+        "< Anterior Seguinte >"
+      ],
+      "imgAlt": [
+        "sapo"
+      ],
+      "imgTitle": [
+        "sapo"
+      ],
+      "collection": [
+        "AWP28",
+        "EAWP28"
+      ],
       "imgLinkToArchive": "https://arquivo.pt/wayback/20181010224702im_/http://bianca.pt/multimedia/caes_machos/S/sapo/Sapo4.jpg",
       "pageLinkToArchive": "https://arquivo.pt/wayback/20181010224640/http://bianca.pt/index.php?view=article&catid=69%3Acaes-para-adocao-adultos-machos-peq&id=5364%3Asapo-novo&option=com_content&Itemid=187"
     },
@@ -198,10 +238,20 @@ https://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true
       "pageURL": "https://www.regatadeportugal.pt/",
       "pageTitle": "Regata de Portugal 2019 em Lisboa",
       "imgHeight": 280,
-      "imgCaption": "Odile Van Aanholt",
-      "imgAlt": "sapo",
-      "imgTitle": "sapo",
-      "collection": "AWP30",
+      "imgCaption": [
+        "Odile Van Aanholt",
+        "Afrodite Zegers 4º lugar no Jogos Olímpicos Rio de Janeiro 2016"
+      ],
+      "imgAlt": [
+        "sapo"
+      ],
+      "imgTitle": [
+        "sapo"
+      ],
+      "collection": [
+        "AWP30",
+        "FAWP37"
+      ],
       "imgLinkToArchive": "https://arquivo.pt/wayback/20190523065257im_/https://www.regatadeportugal.pt/wp-content/uploads/2019/05/sapo.jpg",
       "pageLinkToArchive": "https://arquivo.pt/wayback/20190523064730/https://www.regatadeportugal.pt/"
     }
@@ -240,8 +290,14 @@ https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&offset=0&maxItems=
       "pageURL": "http://nytimes.com/ref/arts/television/tv-upfronts-journal.html",
       "pageTitle": "The New York Times > Arts > Television > Upfronts Journal: Virginia Heffernan at the Television Upfronts",
       "imgHeight": 79,
-      "imgCaption": "Advertisement",
-      "collection": "AWP5",
+      "imgCaption": [
+        "Advertisement",
+        "MOST POPULAR E-Mailed Blogged Searched Personal Health: From Birth, Engage Your Child With Talk Op-Ed Columnist: Where Did\n» september 4, 2009 polanski health care china obama modern love education iran william safire g20 Go to Complete List »",
+        "More Articles in Arts » MOST POPULAR E-Mailed Blogged Searched When the Icing on the Cake Spells Disaster Op-Ed Contributor:\n1, 2009 health care obama china immigration education swine flu modern love krugman Go to Complete List » Advertisements"
+      ],
+      "collection": [
+        "AWP5"
+      ],
       "imgLinkToArchive": "https://arquivo.pt/wayback/20091002204117im_/http://graphics8.nytimes.com/adx/images/ADS/20/98/ad.209878/NYTKN_FLM_FALL_336x79.gif",
       "pageLinkToArchive": "https://arquivo.pt/wayback/20091004042115/http://nytimes.com/ref/arts/television/tv-upfronts-journal.html"
     },
@@ -258,8 +314,15 @@ https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&offset=0&maxItems=
       "pageURL": "http://nytimes.com/2004/02/22/international/middleeast/22LOUI.html?pagewanted=1",
       "pageTitle": "Mock Village Helps Troops Learn Skills for Iraq Duty - The New York Times",
       "imgHeight": 79,
-      "imgCaption": "MOST POPULAR E-Mailed Blogged Searched E. Coli Path Shows Flaws in Ground Beef Inspection Understanding the Anxious Mind\n» letterman china polanski health care modern love obama september 4, 2009 iran education swine flu Go to Complete List »",
-      "collection": "AWP5",
+      "imgCaption": [
+        "MOST POPULAR E-Mailed Blogged Searched E. Coli Path Shows Flaws in Ground Beef Inspection Understanding the Anxious Mind\n» letterman china polanski health care modern love obama september 4, 2009 iran education swine flu Go to Complete List »",
+        "MOST POPULAR E-Mailed Blogged Searched E. Coli Path Shows Flaws in Ground Beef Inspection Understanding the Anxious Mind 36\n» letterman china polanski health care modern love obama september 4, 2009 iran education swine flu Go to Complete List »",
+        "MOST POPULAR E-Mailed Blogged Searched Personal Health: From Birth, Engage Your Child With Talk Op-Ed Columnist: Where Did\n» september 4, 2009 polanski health care china obama modern love education iran william safire g20 Go to Complete List »",
+        "MOST POPULAR E-Mailed Blogged Searched Understanding the Anxious Mind Your Money: The High Price of Being a Gay Couple The\n» letterman china polanski health care obama modern love september 4, 2009 education iran immigration Go to Complete List »"
+      ],
+      "collection": [
+        "AWP5"
+      ],
       "imgLinkToArchive": "https://arquivo.pt/wayback/20091002202227im_/http://graphics8.nytimes.com/adx/images/ADS/21/12/ad.211246/did_you_know_seattle_homeless.jpg",
       "pageLinkToArchive": "https://arquivo.pt/wayback/20091004183625/http://nytimes.com/2004/02/22/international/middleeast/22LOUI.html?pagewanted=1"
     },
@@ -276,8 +339,13 @@ https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&offset=0&maxItems=
       "pageURL": "http://nytimes.com/2004/01/08/business/08FUND.html?hp",
       "pageTitle": "I.M.F. Says U.S. Debts Threaten World Economy - The New York Times",
       "imgHeight": 79,
-      "imgCaption": "MOST POPULAR - BUSINESS E-Mailed Blogged Stock Traders Find Speed Pays, in Milliseconds Mom-and-Pop Operators Turn to Social\nProtection Big Estimate, Worth Little, on Bailout ESPN Aims to Be the Home Team, All Over America Go to Complete List »",
-      "collection": "AWP4",
+      "imgCaption": [
+        "MOST POPULAR - BUSINESS E-Mailed Blogged Stock Traders Find Speed Pays, in Milliseconds Mom-and-Pop Operators Turn to Social\nProtection Big Estimate, Worth Little, on Bailout ESPN Aims to Be the Home Team, All Over America Go to Complete List »",
+        "What kind of Dorothy will Ashanti be? Also in Theater » Nathan Lane in \"Waiting for Godot\" Summer theater festivals Advertisements Advertise on NYTimes.com Marketplace Learn online With The Times Knowledge Network Photos, fine art, books and more."
+      ],
+      "collection": [
+        "AWP4"
+      ],
       "imgLinkToArchive": "https://arquivo.pt/wayback/20090520192539im_/http://graphics8.nytimes.com/adx/images/ADS/20/00/ad.200037/Static_conversations_336x79.jpg",
       "pageLinkToArchive": "https://arquivo.pt/wayback/20090725044649/http://nytimes.com/2004/01/08/business/08FUND.html?hp"
     },
@@ -294,8 +362,13 @@ https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&offset=0&maxItems=
       "pageURL": "http://nytimes.com/2004/07/13/business/13bias.html?hp=&pagewanted=2",
       "pageTitle": "Morgan Stanley Settles Bias Suit With $54 Million - The New York Times",
       "imgHeight": 79,
-      "imgCaption": "MOST POPULAR - BUSINESS E-Mailed Blogged Your Money: The High Price of Being a Gay Couple Letterman Extortion Raises\nRole Diminishing NBC Plans Special Week of Coverage on Women Penske Ends Talks to Buy Saturn From G.M. Go to Complete List »",
-      "collection": "AWP5",
+      "imgCaption": [
+        "MOST POPULAR - BUSINESS E-Mailed Blogged Your Money: The High Price of Being a Gay Couple Letterman Extortion Raises\nRole Diminishing NBC Plans Special Week of Coverage on Women Penske Ends Talks to Buy Saturn From G.M. Go to Complete List »",
+        "MOST POPULAR E-Mailed Blogged Searched Understanding the Anxious Mind Your Money: The High Price of Being a Gay Couple The\n» letterman china polanski health care obama modern love september 4, 2009 education iran immigration Go to Complete List »"
+      ],
+      "collection": [
+        "AWP5"
+      ],
       "imgLinkToArchive": "https://arquivo.pt/wayback/20091002204148im_/http://graphics8.nytimes.com/adx/images/ADS/21/12/ad.211227/did_you_know_cooking_show.jpg",
       "pageLinkToArchive": "https://arquivo.pt/wayback/20091004153100/http://nytimes.com/2004/07/13/business/13bias.html?hp=&pagewanted=2"
     },
@@ -312,12 +385,134 @@ https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&offset=0&maxItems=
       "pageImages": 10,
       "imgTstamp": "20091002202603",
       "pageTstamp": "20091004181139",
-      "imgCaption": "MOST POPULAR - BUSINESS E-Mailed Blogged Your Money: The High Price of Being a Gay Couple Hollywood Hotels Are Hubs for Deal\nDenies Report on a Deal to Buy NBC Universal Serena Williams's Ad Deals Survive Her Outburst on Court Go to Complete List »",
-      "collection": "AWP5",
+      "imgCaption": [
+        "MOST POPULAR - BUSINESS E-Mailed Blogged Your Money: The High Price of Being a Gay Couple Hollywood Hotels Are Hubs for Deal\nDenies Report on a Deal to Buy NBC Universal Serena Williams's Ad Deals Survive Her Outburst on Court Go to Complete List »",
+        "MOST POPULAR - TECHNOLOGY E-Mailed Blogged ‘Clear’ Security Service May Return at Airports 5 Easy Steps to Stay Safe (and\nBack Market Share E- Records Get a Big Endorsement A Wi-Fi Alternative When the Network Gets Clogged Go to Complete List »",
+        "More Articles in Books » MOST POPULAR E-Mailed Blogged Searched When the Icing on the Cake Spells Disaster Op-Ed\n1, 2009 health care obama china immigration education swine flu modern love krugman Go to Complete List » Advertisements",
+        "Pogue & Friends Holiday Gifts Also in Video » Tech gadget gifts for the kitchen Tech gear for the traveler Advertisements Advertise on NYTimes.com Marketplace Donate to the Neediest Cases today. Photos, fine art, books and more."
+      ],
+      "collection": [
+        "AWP5",
+        "AWP6"
+      ],
       "imgLinkToArchive": "https://arquivo.pt/wayback/20091002202603im_/http://graphics8.nytimes.com/adx/images/ADS/19/60/ad.196085/HEALTH_about_final_336x79.jpg",
       "pageLinkToArchive": "https://arquivo.pt/wayback/20091004181139/http://nytimes.com/2004/06/01/business/01PUMP.html?hp=&pagewanted=1"
     },
-...
+    {
+      "pageImages": 11,
+      "pageTstamp": "20091004190113",
+      "safe": 0.99863535,
+      "pageHost": "nytimes.com",
+      "imgWidth": 336,
+      "imgMimeType": "image/gif",
+      "imgDigest": "175246805dc1b7bccebd39122c7de31082a17ec517b4bb28f4567cdaa589793b",
+      "imgTstamp": "20091003065149",
+      "imgSrc": "http://graphics8.nytimes.com/adx/images/ADS/20/97/ad.209787/NYTKN_JRN_FALL_336x79.gif",
+      "pageURL": "http://nytimes.com/2004/07/13/business/13bias.html?hp=&pagewanted=1",
+      "pageTitle": "Morgan Stanley Settles Bias Suit With $54 Million - The New York Times",
+      "imgHeight": 79,
+      "imgCaption": [
+        "MOST POPULAR - BUSINESS E-Mailed Blogged Your Money: The High Price of Being a Gay Couple Hollywood Hotels Are Hubs for Deal\non Women Penske Ends Talks to Buy Saturn From G.M. Lewis Is Said to Be Leaving Bank of America Go to Complete List »"
+      ],
+      "collection": [
+        "AWP5"
+      ],
+      "imgLinkToArchive": "https://arquivo.pt/wayback/20091003065149im_/http://graphics8.nytimes.com/adx/images/ADS/20/97/ad.209787/NYTKN_JRN_FALL_336x79.gif",
+      "pageLinkToArchive": "https://arquivo.pt/wayback/20091004190113/http://nytimes.com/2004/07/13/business/13bias.html?hp=&pagewanted=1"
+    },
+    {
+      "pageImages": 12,
+      "pageTstamp": "20091004153436",
+      "safe": 0.98248714,
+      "pageHost": "nytimes.com",
+      "imgWidth": 336,
+      "imgMimeType": "image/jpeg",
+      "imgDigest": "8713b5db9a849fd93013161c4bcd781debd06db80b1c1beafb1983f932e37b31",
+      "imgTstamp": "20091002204035",
+      "imgSrc": "http://graphics8.nytimes.com/adx/images/ADS/21/12/ad.211236/did_you_know_highline.jpg",
+      "pageURL": "http://nytimes.com/2004/07/21/business/21military.html?hp=&pagewanted=4",
+      "pageTitle": "Insurers Rely on Congress to Keep Access to G.I.'s - The New York Times",
+      "imgHeight": 79,
+      "imgCaption": [
+        "MOST POPULAR - BUSINESS E-Mailed Blogged Your Money: The High Price of Being a Gay Couple Letterman Extortion Raises\nRole Diminishing NBC Plans Special Week of Coverage on Women Penske Ends Talks to Buy Saturn From G.M. Go to Complete List »"
+      ],
+      "collection": [
+        "AWP5"
+      ],
+      "imgLinkToArchive": "https://arquivo.pt/wayback/20091002204035im_/http://graphics8.nytimes.com/adx/images/ADS/21/12/ad.211236/did_you_know_highline.jpg",
+      "pageLinkToArchive": "https://arquivo.pt/wayback/20091004153436/http://nytimes.com/2004/07/21/business/21military.html?hp=&pagewanted=4"
+    },
+    {
+      "pageImages": 12,
+      "pageTstamp": "20091004131930",
+      "safe": 0.9972118,
+      "pageHost": "nytimes.com",
+      "imgWidth": 336,
+      "imgMimeType": "image/jpeg",
+      "imgDigest": "1f8d25f4da8f66daeab40f66cc784fde5a68a2151c01d7516f7c3c19acff00be",
+      "imgTstamp": "20091002204136",
+      "imgSrc": "http://graphics8.nytimes.com/adx/images/ADS/21/12/ad.211222/did_you_know_3_year_college.jpg",
+      "pageURL": "http://nytimes.com/2004/04/15/business/media/15real.html?hp=&pagewanted=all",
+      "pageTitle": "RealNetworks Seeks a Musical Alliance With Apple - The New York Times",
+      "imgHeight": 79,
+      "imgCaption": [
+        "MOST POPULAR E-Mailed Blogged Searched Understanding the Anxious Mind Your Money: The High Price of Being a Gay Couple Op-Ed\n» letterman china polanski health care obama modern love september 4, 2009 education iran immigration Go to Complete List »"
+      ],
+      "collection": [
+        "AWP5"
+      ],
+      "imgLinkToArchive": "https://arquivo.pt/wayback/20091002204136im_/http://graphics8.nytimes.com/adx/images/ADS/21/12/ad.211222/did_you_know_3_year_college.jpg",
+      "pageLinkToArchive": "https://arquivo.pt/wayback/20091004131930/http://nytimes.com/2004/04/15/business/media/15real.html?hp=&pagewanted=all"
+    },
+    {
+      "pageImages": 140,
+      "pageTstamp": "20091004041053",
+      "safe": 0.9983499,
+      "pageHost": "nytimes.com",
+      "imgWidth": 336,
+      "imgMimeType": "image/gif",
+      "imgDigest": "3b265b19b29cf64319be992b02b61e04f732aa3084efe427535a7faca81385e4",
+      "imgTstamp": "20091002203951",
+      "imgSrc": "http://graphics8.nytimes.com/adx/images/ADS/20/81/ad.208132/IHT2918_336x79_oil.gif",
+      "pageURL": "http://nytimes.com/ref/arts/television/20030319talks-obrien.html?8hpib",
+      "pageTitle": "A TimesTalks Event: Conan O'Brien",
+      "imgHeight": 79,
+      "imgCaption": [
+        "In Five Years, a Nobody Becomes Somebody (September 26, 1998) Review/Television: A Self-Mocking Newcomer to Late-Night\nIs He? (April 28, 1993) Track news that interests you. Create Your Own | Manage Alerts Take a Tour Sign Up for Newsletters",
+        "MOST POPULAR - BUSINESS E-Mailed Blogged Your Money: The High Price of Being a Gay Couple Hollywood Hotels Are Hubs for Deal\nDenies Report on a Deal to Buy NBC Universal Serena Williams's Ad Deals Survive Her Outburst on Court Go to Complete List »"
+      ],
+      "collection": [
+        "AWP5"
+      ],
+      "imgLinkToArchive": "https://arquivo.pt/wayback/20091002203951im_/http://graphics8.nytimes.com/adx/images/ADS/20/81/ad.208132/IHT2918_336x79_oil.gif",
+      "pageLinkToArchive": "https://arquivo.pt/wayback/20091004041053/http://nytimes.com/ref/arts/television/20030319talks-obrien.html?8hpib"
+    },
+    {
+      "imgDigest": "8933865c8d168c93b2dc7c7e89a593a97d8922280af014bb8db7a8eca526a4ca",
+      "imgSrc": "http://graphics8.nytimes.com/adx/images/ADS/20/67/ad.206741/090975TR_quotes_120x90.gif",
+      "pageTitle": "Arts - Art & Design - The New York Times",
+      "imgHeight": 90,
+      "imgWidth": 120,
+      "imgMimeType": "image/gif",
+      "pageHost": "nytimes.com",
+      "pageURL": "http://nytimes.com/pages/arts/design/index.html",
+      "safe": 0.9932687,
+      "pageImages": 72,
+      "imgTstamp": "20091002171324",
+      "pageTstamp": "20091004034352",
+      "imgCaption": [
+        "Auctions: How Beverly Sills Lived, Report Cards to Minks October 2, 2009 Ransom Note Found After Millions in Artwork Stolen\nA Special Section » Opinion Abstract City The illustrator Christoph Niemann gives his visual take on the city he calls home.",
+        "Help Books F.A.Q."
+      ],
+      "collection": [
+        "AWP5",
+        "AWP6"
+      ],
+      "imgLinkToArchive": "https://arquivo.pt/wayback/20091002171324im_/http://graphics8.nytimes.com/adx/images/ADS/20/67/ad.206741/090975TR_quotes_120x90.gif",
+      "pageLinkToArchive": "https://arquivo.pt/wayback/20091004034352/http://nytimes.com/pages/arts/design/index.html"
+    }
+  ]
+}
 ```
 
 ## REST from JavaScript
