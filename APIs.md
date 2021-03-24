@@ -5,7 +5,7 @@
 Each API as a [usage limits (thresholds)](https://docs.google.com/spreadsheets/d/1f4OZWE1BOtMS7JJcruNh8Rpem-MbmBVnLrERcmP9OZU/edit?usp=sharing), please consult those limits if you start receiving the HTTP response status 429 too many requests.
 
 ## Under development
-* [Image Search API v1 (beta)](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1-(beta))
+* [Image Search API v1.1 (beta)](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1-(beta))
 
 If you have any trouble using our APIs, [please contact us](https://sobre.arquivo.pt/en/contact/) so that we can try to help you.
 
