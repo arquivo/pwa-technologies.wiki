@@ -22,7 +22,7 @@ API returns a **JSON** object.
 | itemsPerSite (**deprecated**) | Maximum number of items per each site. (site)<br>Default: itemsPerSite = 2<br> This parameter is **deprecated** by the **dedupValue** parameter | [itemsPerSite=5](https://arquivo.pt/textsearch?q=soccer&itemsPerSite=5&prettyPrint=true) |
 | dedupValue | Maximum number of items per dedupField. (The default **dedupField** used is "site") | [dedupValue=5](https://arquivo.pt/textsearch?q=soccer&dedupValue=5&prettyPrint=true) |
 | dedupField | Result field where the deduplication will be performed. (ex. site, url) | [dedupField=site](https://arquivo.pt/textsearch?q=soccer&dedupField=url&prettyPrint=true) |
-| fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: title, originalURL, linkToArchive, tstamp, contentLength, digest, mimeType, linkToScreenshot, date, encoding, linkToNoFrame, collection, snippet, linkToExtractedText | [fields=title, originalURL, linkToArchive, tstamp](https://arquivo.pt/textsearch?q=soccer&fields=title,originalURL,linkToArchive,tstamp&prettyPrint=true) |
+| fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: title, originalURL, linkToArchive, tstamp, contentLength, digest, mimeType, linkToScreenshot, date, encoding, linkToNoFrame, linkToOriginalFile, collection, snippet, linkToExtractedText | [fields=title, originalURL, linkToArchive, tstamp](https://arquivo.pt/textsearch?q=soccer&fields=title,originalURL,linkToArchive,tstamp&prettyPrint=true) |
 | callback | Callback function. <ul><li>For more information, see the partial request section in the [REST from JavaScript](#rest-from-javascript). </li><li>Use for better performance.</li></ul> | [callback=hndlr](https://arquivo.pt/textsearch?q=soccer&callback=hndlr&prettyPrint=true) |
 | prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: true.</li><li>When this is false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | [prettyPrint=true](https://arquivo.pt/textsearch?q=soccer&prettyPrint=true) |
 
@@ -57,6 +57,7 @@ Search by URL, allows automatic access to all preserved versions of a respective
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | date* | Date of crawl of the version.<br> Format: epoch | "date": "0845224210" | 
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToScreenshot* | URL to download in image format.| "linkToScreenshot": "[http&#58;//arquivo.pt/screenshot/?<br>url=http%3A%2F%2Farquivo.pt%2Fno<br>Frame%2Freplay%2F199610<br>13191640%2Fhttp%3A%2F%2Fzeca.<br>uminho.pt%2F%7Ecosta%2F](http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F19961013191640%2Fhttp%3A%2F%2Fzeca.uminho.pt%2F~costa%2F)"|
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToNoFrame* | Link to the reproduction of the item, without the identifying sidebars of the [Arquivo.pt](http://www.arquivo.pt). | "linkToNoFrame": "[http://arquivo.pt/noFrame/rep<br>lay/20010919060531/http://www.ex<br>presso.pt/](https://arquivo.pt/noFrame/replay/20010919060531/http://www.expresso.pt/)" |
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToOriginalFile* | Link to the original HTML of the preserved version.  | "linkToOriginalFile": "[http://arquivo.pt/noFrame/rep<br>lay/20010919060531id_/http://www.ex<br>presso.pt/](https://arquivo.pt/noFrame/replay/20010919060531id_/http://www.expresso.pt/)"|
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToExtractedText* | URL for file download with filtered text extracted from preserved version. <br> This field can return **empty**.  | "linkToExtractedText": "[http://arquivo.pt/texte<br>xtracted?m=http%3A%2F%2Fwww.exp<br>resso.pt%2F%2F20010628221949](http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20010628221949)"|
 | [Full-text](#search-for-terms), [URL](#search-for-url)| linkToMetadata* | Link to web document metadata. | "linkToMetadata": "[http://arquivo.pt/textse<br>arch?metadata=http%3A%2F%2Fsapo.p<br>t%2Fhomepages%2Fm%2Fmarcelo<br>%2Findex.html%2F19991023104844](https://arquivo.pt/textsearch?metadata=http%3A%2F%2Fsapo.pt%2Fhomepages%2Fm%2Fmarcelo%2Findex.html%2F19991023104844)" | 
 | [Full-text](#search-for-terms) | snippet* | Snippet is a block of text extracted from preserved web content that contains matches with search terms. HTML format, same as snippet displayed on [Arquivo.pt](http://www.arquivo.pt) search page. | "snippet": "\<em\>Antonio\</em\> \<em\>Costa\</em\><br> Ant&oacute;nio \<em\>Costa\</em\> Pe<br>rsonal Information Position: Lecturer, Computer Communications Group<br>\<span class=\"ellipsis\"\><br> ... \</span\> Address: \<em\>costa\</em\>@uminho.pt X.500 Information Ent<br>ry . Curriculum vitae Ant&oacute;n<br>io \<em\>Costa\</em\> , Page last modified: Fri Ju<br>n 16 19:16:13 MET DST 1995 Internet URL-<br> http&#58;/zeca.umi<br>nho.pt:80/~\<em\>costa\</em\>/\<span cla<br>ss=\"ellipsis\"\> ... \</s<br>pan\>" |
@@ -101,6 +102,7 @@ http://arquivo.pt/textsearch?q=Albert%20Einstein&maxItems=5&prettyPrint=true
       "date": "1428532335",
       "encoding": "UTF-8",
       "linkToNoFrame": "https://arquivo.pt/noFrame/replay/20150408223215/http://pt.wikipedia.org/wiki/Albert_Einstein",
+      "linkToOriginalFile": "https://arquivo.pt/noFrame/replay/20150408223215id_/http://pt.wikipedia.org/wiki/Albert_Einstein",
       "snippet": "<em>Albert</em> <em>Einstein</em> &#8211; Wikip&eacute;dia, a enciclop&eacute;dia livre <em>Albert</em> <em>Einstein</em> Origem: Wikip&eacute;dia, a enciclop&eacute;dia livre. Ir para: navega&ccedil;&atilde;o , pesquisa Nota: &nbsp;Para outras acep&ccedil;&otilde;es do nome ver <em>Albert</em> <em>Einstein</em> (desambigua&ccedil;&atilde;o) e <em>Einstein</em> (desambigua&ccedil;&atilde;o) . <em>Albert</em> <em>Einstein</em>&nbsp; F&iacute;sica <em>Albert</em> <em>Einstein</em> em 1921 Dados gerais<span class=\"ellipsis\"> ... </span>",
       "collection": "AWP17",
       "linkToExtractedText": "https://arquivo.pt/textextracted?m=http%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FAlbert_Einstein%2F20150408223215",
@@ -118,6 +120,7 @@ http://arquivo.pt/textsearch?q=Albert%20Einstein&maxItems=5&prettyPrint=true
       "date": "1428541400",
       "encoding": "UTF-8",
       "linkToNoFrame": "https://arquivo.pt/noFrame/replay/20150409010320/http://en.wikipedia.org/wiki/Albert_Einstein",
+      "linkToOriginalFile": "https://arquivo.pt/noFrame/replay/20150409010320id_/http://en.wikipedia.org/wiki/Albert_Einstein",
       "snippet": "<em>Albert</em> <em>Einstein</em> - Wikipedia, the free encyclopedia <em>Albert</em> <em>Einstein</em> From Wikipedia, the free encyclopedia Jump to: navigation , search &quot;<em>Einstein</em>&quot; redirects here. For other uses, see <em>Albert</em> <em>Einstein</em> (disambiguation) and <em>Einstein</em> (disambiguation) . <em>Albert</em> <em>Einstein</em> <em>Albert</em> <em>Einstein</em> in 1921 Born ( 1879<span class=\"ellipsis\"> ... </span>",
       "collection": "AWP17",
       "linkToExtractedText": "https://arquivo.pt/textextracted?m=http%3A%2F%2Fen.wikipedia.org%2Fwiki%2FAlbert_Einstein%2F20150409010320",
@@ -135,6 +138,7 @@ http://arquivo.pt/textsearch?q=Albert%20Einstein&maxItems=5&prettyPrint=true
       "date": "1327254356",
       "encoding": "UTF-8",
       "linkToNoFrame": "https://arquivo.pt/noFrame/replay/20120122174556/http://pt.wikipedia.org/wiki/Albert_Einstein",
+      "linkToOriginalFile": "https://arquivo.pt/noFrame/replay/20120122174556id_/http://pt.wikipedia.org/wiki/Albert_Einstein",
       "snippet": "<em>Albert</em> <em>Einstein</em> &#8211; Wikip&eacute;dia, a enciclop&eacute;dia livre <em>Albert</em> <em>Einstein</em> Origem: Wikip&eacute;dia, a enciclop&eacute;dia livre. Ir para: navega&ccedil;&atilde;o , pesquisa &nbsp; Nota: &nbsp; Para outros significados, veja <em>Albert</em> <em>Einstein</em><span class=\"ellipsis\"> ... </span> <em>Einstein</em> (desambigua&ccedil;&atilde;o) . <em>Albert</em> <em>Einstein</em>&nbsp; F&iacute;sica <em>Albert</em> <em>Einstein</em>, em 1921 Nacionalidade Alem&atilde; (1879<span class=\"ellipsis\"> ... </span>",
       "collection": "AWP12",
       "linkToExtractedText": "https://arquivo.pt/textextracted?m=http%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FAlbert_Einstein%2F20120122174556",
@@ -152,6 +156,7 @@ http://arquivo.pt/textsearch?q=Albert%20Einstein&maxItems=5&prettyPrint=true
       "date": "1247534110",
       "encoding": "windows-1252",
       "linkToNoFrame": "https://arquivo.pt/noFrame/replay/20090714011510/http://www.westegg.com/einstein/",
+      "linkToOriginalFile": "https://arquivo.pt/noFrame/replay/20090714011510id_/http://www.westegg.com/einstein/",
       "snippet": "<em>Albert</em> <em>Einstein</em> Online [Overviews] Ten Obscure Factoids Concerning <em>Albert</em> <em>Einstein</em> <em>Albert</em> <em>Einstein</em> Biography <em>Albert</em> <em>Einstein</em> Biography , Nobelprize.org <em>Einstein</em>-Image and Impact . AIP History Center exhibit <em>Albert</em> <em>Einstein</em>'s Scientific Works Time Line of <em>Einstein</em>'s Life <em>Einstein</em>'s Big idea , Nova<span class=\"ellipsis\"> ... </span>",
       "collection": "AWP4",
       "linkToExtractedText": "https://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.westegg.com%2Feinstein%2F%2F20090714011510",
@@ -169,6 +174,7 @@ http://arquivo.pt/textsearch?q=Albert%20Einstein&maxItems=5&prettyPrint=true
       "date": "1254723921",
       "encoding": "UTF-8",
       "linkToNoFrame": "https://arquivo.pt/noFrame/replay/20091005062521/http://alberteinsteinemc2.blogspot.com/",
+      "linkToOriginalFile": "https://arquivo.pt/noFrame/replay/20091005062521id_/http://alberteinsteinemc2.blogspot.com/",
       "snippet": "<em>Albert</em> <em>Einstein</em> skip to main | skip to sidebar <em>Albert</em> <em>Einstein</em> <em>ALBERT</em> <em>EINSTEIN</em>, BIBLIGRAFIA, CARTAS, HIST&Oacute;RIA E TEORIAS <em>ALBERT</em> <em>EINSTEIN</em> - ANIMA&Ccedil;&Atilde;O <em>Albert</em> <em>Einstein</em>, Textos: Video <em>ALBERT</em> <em>EINSTEIN</em> - BIOGRAFIA <em>Albert</em> <em>Einstein</em> (Ulm, 14 de Mar&ccedil;o de 1879 - Princeton, 18 de Abril de 1955) foi um f&iacute;sico<span class=\"ellipsis\"> ... </span>",
       "collection": "AWP5",
       "linkToExtractedText": "https://arquivo.pt/textextracted?m=http%3A%2F%2Falberteinsteinemc2.blogspot.com%2F%2F20091005062521",
@@ -211,6 +217,7 @@ http://arquivo.pt/textsearch?prettyPrint=true&versionHistory=expresso.pt&maxItem
       "date": "1468947785",
       "encoding": "iso-8859-1",
       "linkToNoFrame": "https://arquivo.pt/noFrame/replay/20160719170305/http://www.expresso.pt/",
+      "linkToOriginalFile": "https://arquivo.pt/noFrame/replay/20160719170305id_/http://www.expresso.pt/",
       "status": "302",
       "collection": "FAWP2620160719",
       "linkToExtractedText": "https://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20160719170305",
@@ -228,6 +235,7 @@ http://arquivo.pt/textsearch?prettyPrint=true&versionHistory=expresso.pt&maxItem
       "date": "1468861386",
       "encoding": "iso-8859-1",
       "linkToNoFrame": "https://arquivo.pt/noFrame/replay/20160718170306/http://www.expresso.pt/",
+      "linkToOriginalFile": "https://arquivo.pt/noFrame/replay/20160718170306id_/http://www.expresso.pt/",
       "status": "302",
       "collection": "FAWP2620160718",
       "linkToExtractedText": "https://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20160718170306",
@@ -245,6 +253,7 @@ http://arquivo.pt/textsearch?prettyPrint=true&versionHistory=expresso.pt&maxItem
       "date": "1468774988",
       "encoding": "iso-8859-1",
       "linkToNoFrame": "https://arquivo.pt/noFrame/replay/20160717170308/http://www.expresso.pt/",
+      "linkToOriginalFile": "https://arquivo.pt/noFrame/replay/20160717170308id_/http://www.expresso.pt/",
       "status": "302",
       "collection": "FAWP2620160717",
       "linkToExtractedText": "https://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20160717170308",
@@ -262,6 +271,7 @@ http://arquivo.pt/textsearch?prettyPrint=true&versionHistory=expresso.pt&maxItem
       "date": "1468688586",
       "encoding": "iso-8859-1",
       "linkToNoFrame": "https://arquivo.pt/noFrame/replay/20160716170306/http://www.expresso.pt/",
+      "linkToOriginalFile": "https://arquivo.pt/noFrame/replay/20160716170306id_/http://www.expresso.pt/",
       "status": "302",
       "collection": "FAWP2620160716",
       "linkToExtractedText": "https://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20160716170306",
@@ -279,6 +289,7 @@ http://arquivo.pt/textsearch?prettyPrint=true&versionHistory=expresso.pt&maxItem
       "date": "1468602188",
       "encoding": "iso-8859-1",
       "linkToNoFrame": "https://arquivo.pt/noFrame/replay/20160715170308/http://www.expresso.pt/",
+      "linkToOriginalFile": "https://arquivo.pt/noFrame/replay/20160715170308id_/http://www.expresso.pt/",
       "status": "302",
       "collection": "FAWP2620160715",
       "linkToExtractedText": "https://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20160715170308",
@@ -317,6 +328,7 @@ http://arquivo.pt/textsearch?metadata=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302
       "date": "0952010251",
       "encoding": "windows-1252",
       "linkToNoFrame": "http://arquivo.pt/noFrame/replay/20000302151731/http://www.expresso.pt/",
+      "linkToOriginalFile": "https://arquivo.pt/noFrame/replay/20000302151731id_/http://www.expresso.pt/",
       "status": "200",
       "collection": "IA20000302",
       "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731",
