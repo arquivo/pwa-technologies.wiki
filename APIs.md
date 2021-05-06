@@ -9,3 +9,4 @@ Each API as a [usage limits (thresholds)](https://docs.google.com/spreadsheets/d
 
 If you have any trouble using our APIs, [please contact us](https://sobre.arquivo.pt/en/contact/) so that we can try to help you.
 
+Short link to this page: [arquivo.pt/api](https://arquivo.pt/api)
