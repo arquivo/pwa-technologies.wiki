@@ -68,9 +68,9 @@ Fields removed between version are not accessible anymore due to changes in our 
 | imgSrc | The src attribute of the preserved image | "imgSrc": "www.hardwareboard.eu<br>/samsung_galaxy_s3_teaser.jpg" |
 | imgWidth | The width of the preserved image in pixels | "imgWidth": 150 |
 | imgHeight | The height of the preserved image in pixels | "imgHeight": 132 |
-| imgTitle | List of title attributes of the preserved images | "imgTitle": ["Cristiano Ronaldo"] |
-| imgAlt | List of alt attributes of the preserved images | "imgAlt": ["Photo of Cristiano Ronaldo in Manchester United", "Fotografia de Cristiano Ronaldo no Manchester United"] |
-| imgCaption| List of image caption created using page text that is close to the image | "imgCaption": ["Cristiano Ronaldo arrived at Manchester United in 2003...", "Cristiano Ronaldo"] |
+| _imgTitle_ * | List of title attributes of the preserved images | "imgTitle": ["Cristiano Ronaldo"] |
+| _imgAlt_ * | List of alt attributes of the preserved images | "imgAlt": ["Photo of Cristiano Ronaldo in Manchester United", "Fotografia de Cristiano Ronaldo no Manchester United"] |
+| _imgCaption_ * | List of image caption created using page text that is close to the image | "imgCaption": ["Cristiano Ronaldo arrived at Manchester United in 2003...", "Cristiano Ronaldo"] |
 | imgTstamp | The timestamp of the preserved image | "imgTstamp": "20141122045204" |
 | imgMimeType | The  MIME type of the preserved image | "imgMimeType": "image/jpeg" |
 | imgLinkToArchive | Link to archived image | "imgLinkToArchive":<br/>"https://arquivo.pt/wayback/20<br/>141122045033/http://www.hardwareboard<br/>.eu/cms/files/sandy_bridge_extreme_teaser.jpg" |
@@ -78,6 +78,8 @@ Fields removed between version are not accessible anymore due to changes in our 
 | pageTstamp | The timestamp of the preserved Web page that contained the preserved image |  "pageTstamp": "20141122045204" | http://www.hardwareboard.eu/page/4/ |  
 | pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | pageLinkToArchive | Link to archived page | "pageLinkToArchive": "https://arquivo.pt/wayback/20141122053505/http://www.hardwareboard.eu/page/4/" |
 | collection | List of names of the collections where the image and the archived page were retrieved | "collection": ["AWP10", "AWP11"] |
+
+\* These fields do not show up in the response if they do not exist.
 
 ## Response Item - hidden fields
 * Use the **more** parameter, to add hidden fields in the response 
