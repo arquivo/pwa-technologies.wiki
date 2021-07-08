@@ -79,7 +79,7 @@ Fields removed between version are not accessible anymore due to changes in our 
 | pageTitle | The title text of the Web page that contained the preserved image | "pageTitle": "Desporto — SAPO" | pageLinkToArchive | Link to archived page | "pageLinkToArchive": "https://arquivo.pt/wayback/20141122053505/http://www.hardwareboard.eu/page/4/" |
 | collection | List of names of the collections where the image and the archived page were retrieved | "collection": ["AWP10", "AWP11"] |
 
-\* These fields do not show up in the response if they do not exist.
+\* These fields do not show up in the response if they do not exist for that image.
 
 ## Response Item - hidden fields
 * Use the **more** parameter, to add hidden fields in the response 
