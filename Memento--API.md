@@ -4,8 +4,8 @@ Arquivo.pt supports [Memento Protocol](https://tools.ietf.org/html/rfc7089) nati
 
 Arquivo.pt has the following Memento endpoints:
 
-* TimeGate: http://arquivo.pt/wayback/**<url\>**
-* TimeMap: http://arquivo.pt/wayback/timemap/**<type\>**/<url\>
+* TimeGate: https://arquivo.pt/wayback/**<url\>**
+* TimeMap: https://arquivo.pt/wayback/timemap/**<type\>**/<url\>
 
 **Type** can be any of the following:
 
