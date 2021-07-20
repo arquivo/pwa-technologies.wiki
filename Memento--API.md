@@ -1,4 +1,4 @@
-PWA-Technologies software supports [Memento Protocol](https://tools.ietf.org/html/rfc7089) natively, because it uses [pywb](https://github.com/ikreymer/pywb) for the replay of the archived Webpages.
+Arquivo.pt supports [Memento Protocol](https://tools.ietf.org/html/rfc7089) natively, because it uses [pywb](https://github.com/ikreymer/pywb) for the replay of the archived Webpages.
 
 "[Memento API](https://pywb.readthedocs.io/en/latest/manual/memento.html) helps you find and view versions of web pages that existed at some time in the past" 
 
