@@ -9,7 +9,7 @@ Arquivo.pt provides the following Memento endpoints:
 
 The **type** parameter can be any of the following:
 
-* link – returns an application/link-format as required by the Memento spec
+* link – returns an application/link-format as required by the Memento specification.
 * cdxj – returns a timemap in the native CDXJ format.
 * json – returns the timemap as newline-delimited JSON lines (NDJSON) format.
 
