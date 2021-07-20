@@ -2,7 +2,7 @@ Arquivo.pt supports [Memento Protocol](https://tools.ietf.org/html/rfc7089) nati
 
 "[Memento API](https://pywb.readthedocs.io/en/latest/manual/memento.html) helps you find and view versions of web pages that existed at some time in the past" 
 
-Arquivo.pt has the following Memento endpoints:
+Arquivo.pt provides the following Memento endpoints:
 
 * TimeGate: https://arquivo.pt/wayback/**<url\>**
 * TimeMap: https://arquivo.pt/wayback/timemap/**<type\>**/<url\>
