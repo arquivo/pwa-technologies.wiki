@@ -33,33 +33,33 @@ Search by URL, allows automatic access to all preserved versions of a respective
 
 | **Parameter name** | **Description** | **Examples** |
 |:------|:--------------------------------------------|:--------|
-| versionHistory |  The only parameter required for URL search.<br> It will return a list of the preserved versions for the URL that was required.<br> The URL may or may not contain the protocol, eg. http. Being strongly advised to define the url with the respective protocol. You must encode the originalURL with the percent-encoding (URL encoding).| [versionHistory=publico.pt](https://arquivo.pt/textsearch?prettyPrint=true&versionHistory=publico.pt) <br>OR<br>[versionHistory=http%3A%2F%2Fwww.imooty.pt/<br/>%2FOpiniao.php%3Fsort/<br/>%3Dlanguage%26action%3Dsort](http://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fwww.imooty.pt%2FOpiniao.php%3Fsort%3Dlanguage%26action%3Dsort&prettyPrint=true)|
+| versionHistory |  The only parameter required for URL search.<br> It will return a list of the preserved versions for the URL that was required.<br> The URL may or may not contain the protocol, eg. http. Being strongly advised to define the url with the respective protocol. You must encode the originalURL with the percent-encoding (URL encoding).| [versionHistory=publico.pt](https://arquivo.pt/textsearch?prettyPrint=true&versionHistory=publico.pt) <br>OR<br>[versionHistory=http%3A%2F%2Fwww.imooty.pt/<br/>%2FOpiniao.php%3Fsort/<br/>%3Dlanguage%26action%3Dsort](https://arquivo.pt/textsearch?versionHistory=http%3A%2F%2Fwww.imooty.pt%2FOpiniao.php%3Fsort%3Dlanguage%26action%3Dsort&prettyPrint=true)|
  
 # Response fields
 
 | **Type of Search** | **Field Name** | **Description** | **Examples** |
 |:------|:------|:-----------------------------|:--------|
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | serviceName &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;| Service Name. &nbsp; &nbsp;| "serviceName": "Arquivo.pt - the Portuguese web-archive"|
-| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToService | URL for the service, in the case arquivo.pt | "linkToService": "http://arquivo.pt" |
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToService | URL for the service, in the case arquivo.pt | "linkToService": "https://arquivo.pt" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | request_parameters | field with all request parameters.| "request_parameters": <br>{<br>&nbsp;&nbsp;"q": "Albert Einstein",<br>&nbsp;&nbsp; "offset": 10,<br>&nbsp;&nbsp; "limit": 5,<br>&nbsp;&nbsp; "itemsPerSite": 2,<br>&nbsp;&nbsp;"prettyPrint": "true"<br> } |
-| [Full-text](#search-for-terms), [URL](#search-for-url)| next_page | URL for the next N items. <br> N = offset + limit.<br>(offset=0 and limit=50). Default=50 | "next_page":"[http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=50](http://arquivo.pt/textsearch?q=hello%20world&offset=50)" |
+| [Full-text](#search-for-terms), [URL](#search-for-url)| next_page | URL for the next N items. <br> N = offset + limit.<br>(offset=0 and limit=50). Default=50 | "next_page":"[http&#58;//arquivo.pt/textsearch?q=hello%20world&offset=50](https://arquivo.pt/textsearch?q=hello%20world&offset=50)" |
 | [Full-text](#search-for-terms), [URL](#search-for-url) | previous_page | URL for previous N items.<br> N = offset - limit.<br>(offset=0 and limit=50). Default=0. | "previous_page":"[http&#58;//arquivo.pt/text<br>search?q=hello%20world&offset=0](https://arquivo.pt/textsearch?q=hello%20world&offset=0)" |
 | [Full-text](#search-for-terms), [URL](#search-for-url) | estimated_nr_results |  Estimated total number of items for the search, without paging.| "estimated_nr_results": "8654051" | 
 | [URL](#search-for-url) | total_items | Total number of items for the search, without paging. | "total_number" : "900" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | title* | Attribute of the HTML \<title\> tag of the original version. | "title": "Antonio Costa" | 
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | originalURL* | Version URL of the preserved version content. | "originalURL": "[http&#58;//zeca.uminho.pt/~costa/](http://zeca.uminho.pt/~costa/)" |
-| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToArchive* | URL of the preserved version in Arquivo.pt. | "linkToArchive": "[http&#58;//arquivo.pt/wayback<br>/19961013191640/http&#58;//zeca.umi<br>nho.pt/~costa/](http://arquivo.pt/wayback/19961013191640/http://zeca.uminho.pt/~costa/)"
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToArchive* | URL of the preserved version in Arquivo.pt. | "linkToArchive": "[http&#58;//arquivo.pt/wayback<br>/19961013191640/http&#58;//zeca.umi<br>nho.pt/~costa/](https://arquivo.pt/wayback/19961013191640/http://zeca.uminho.pt/~costa/)"
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | tstamp* | timestamp of the<br> content version <br> YYYY<br>MM<br>DD<br>HH<br>MM<br>SS<br>. | "tstamp": "19961013191640" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | contentLength* | Size in bytes of the preserved version. | "contentLength": "1023" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | digest* | Version hash preserved.<br>Algorithm: MD5. | "digest": "5e8de36a1d6a76677a262e3e71d5c53d" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | mimeType* | MIME type of the character set. | "mimeType": "text" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | encoding* | Encoding of the content. <br> This field can return **empty**.  | "encoding": "windows-1252" |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | date* | Date of crawl of the version.<br> Format: epoch | "date": "0845224210" | 
-| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToScreenshot* | URL to download in image format.| "linkToScreenshot": "[http&#58;//arquivo.pt/screenshot/?<br>url=http%3A%2F%2Farquivo.pt%2Fno<br>Frame%2Freplay%2F199610<br>13191640%2Fhttp%3A%2F%2Fzeca.<br>uminho.pt%2F%7Ecosta%2F](http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F19961013191640%2Fhttp%3A%2F%2Fzeca.uminho.pt%2F~costa%2F)"|
-| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToNoFrame* | Link to the reproduction of the item, without the identifying sidebars of the [Arquivo.pt](http://www.arquivo.pt). | "linkToNoFrame": "[http://arquivo.pt/noFrame/rep<br>lay/20010919060531/http://www.ex<br>presso.pt/](https://arquivo.pt/noFrame/replay/20010919060531/http://www.expresso.pt/)" |
-| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToOriginalFile* | Link to the original HTML of the preserved version.  | "linkToOriginalFile": "[http://arquivo.pt/noFrame/rep<br>lay/20010919060531id_/http://www.ex<br>presso.pt/](https://arquivo.pt/noFrame/replay/20010919060531id_/http://www.expresso.pt/)"|
-| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToExtractedText* | URL for file download with filtered text extracted from preserved version. <br> This field can return **empty**.  | "linkToExtractedText": "[http://arquivo.pt/texte<br>xtracted?m=http%3A%2F%2Fwww.exp<br>resso.pt%2F%2F20010628221949](http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20010628221949)"|
-| [Full-text](#search-for-terms), [URL](#search-for-url)| linkToMetadata* | Link to web document metadata. | "linkToMetadata": "[http://arquivo.pt/textse<br>arch?metadata=http%3A%2F%2Fsapo.p<br>t%2Fhomepages%2Fm%2Fmarcelo<br>%2Findex.html%2F19991023104844](https://arquivo.pt/textsearch?metadata=http%3A%2F%2Fsapo.pt%2Fhomepages%2Fm%2Fmarcelo%2Findex.html%2F19991023104844)" | 
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToScreenshot* | URL to download in image format.| "linkToScreenshot": "[http&#58;//arquivo.pt/screenshot/?<br>url=http%3A%2F%2Farquivo.pt%2Fno<br>Frame%2Freplay%2F199610<br>13191640%2Fhttp%3A%2F%2Fzeca.<br>uminho.pt%2F%7Ecosta%2F](https://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F19961013191640%2Fhttp%3A%2F%2Fzeca.uminho.pt%2F~costa%2F)"|
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToNoFrame* | Link to the reproduction of the item, without the identifying sidebars of the [Arquivo.pt](http://www.arquivo.pt). | "linkToNoFrame": "[https://arquivo.pt/noFrame/rep<br>lay/20010919060531/http://www.ex<br>presso.pt/](https://arquivo.pt/noFrame/replay/20010919060531/http://www.expresso.pt/)" |
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToOriginalFile* | Link to the original HTML of the preserved version.  | "linkToOriginalFile": "[https://arquivo.pt/noFrame/rep<br>lay/20010919060531id_/http://www.ex<br>presso.pt/](https://arquivo.pt/noFrame/replay/20010919060531id_/http://www.expresso.pt/)"|
+| [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | linkToExtractedText* | URL for file download with filtered text extracted from preserved version. <br> This field can return **empty**.  | "linkToExtractedText": "[https://arquivo.pt/texte<br>xtracted?m=http%3A%2F%2Fwww.exp<br>resso.pt%2F%2F20010628221949](https://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20010628221949)"|
+| [Full-text](#search-for-terms), [URL](#search-for-url)| linkToMetadata* | Link to web document metadata. | "linkToMetadata": "[https://arquivo.pt/textse<br>arch?metadata=http%3A%2F%2Fsapo.p<br>t%2Fhomepages%2Fm%2Fmarcelo<br>%2Findex.html%2F19991023104844](https://arquivo.pt/textsearch?metadata=http%3A%2F%2Fsapo.pt%2Fhomepages%2Fm%2Fmarcelo%2Findex.html%2F19991023104844)" | 
 | [Full-text](#search-for-terms) | snippet* | Snippet is a block of text extracted from preserved web content that contains matches with search terms. HTML format, same as snippet displayed on [Arquivo.pt](http://www.arquivo.pt) search page. | "snippet": "\<em\>Antonio\</em\> \<em\>Costa\</em\><br> Ant&oacute;nio \<em\>Costa\</em\> Pe<br>rsonal Information Position: Lecturer, Computer Communications Group<br>\<span class=\"ellipsis\"\><br> ... \</span\> Address: \<em\>costa\</em\>@uminho.pt X.500 Information Ent<br>ry . Curriculum vitae Ant&oacute;n<br>io \<em\>Costa\</em\> , Page last modified: Fri Ju<br>n 16 19:16:13 MET DST 1995 Internet URL-<br> http&#58;/zeca.umi<br>nho.pt:80/~\<em\>costa\</em\>/\<span cla<br>ss=\"ellipsis\"\> ... \</s<br>pan\>" |
 | [URL](#search-for-url), [Metadata](#search-for-metadata) | statusCode* | Crawl request HTTP status-code to the preserved version. | "statusCode": "200" | The HTTP request status code of the crawl for the preserved URL. |
 | [Full-text](#search-for-terms), [URL](#search-for-url), [Metadata](#search-for-metadata) | collection* | The crawlings of the preserved Web in [Arquivo.pt](http://www.arquivo.pt) are divided by collections. This field returns the collection identifier of the preserved version.<br> This field can return **empty**. | "collection": "AWP3" |
@@ -74,7 +74,7 @@ Search by URL, allows automatic access to all preserved versions of a respective
 ## Example Request - Full-text Search
 Full-text Search for the terms Albert and Einstein, with a limit of 5 results, with the offset to 10. Finally, returns the results with formatting.
 
-http://arquivo.pt/textsearch?q=Albert%20Einstein&maxItems=5&prettyPrint=true
+https://arquivo.pt/textsearch?q=Albert%20Einstein&maxItems=5&prettyPrint=true
 
 ## Example Response - Full-text Search
 
@@ -188,7 +188,7 @@ http://arquivo.pt/textsearch?q=Albert%20Einstein&maxItems=5&prettyPrint=true
 
 URL Search for the *expresso.pt* versions, with a limit of 5 results. Finally, returns the results with formatting.
 
-http://arquivo.pt/textsearch?prettyPrint=true&versionHistory=expresso.pt&maxItems=5
+https://arquivo.pt/textsearch?prettyPrint=true&versionHistory=expresso.pt&maxItems=5
 
 
 ## Example Response - URL Search
@@ -305,13 +305,13 @@ http://arquivo.pt/textsearch?prettyPrint=true&versionHistory=expresso.pt&maxItem
 Metadata search for the *expresso.pt* version, with *20000302151731* timestamp. Finally, returns the results with formatting.
 
 Metadata Link:
-http://arquivo.pt/textsearch?metadata=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731&prettyPrint=true
+https://arquivo.pt/textsearch?metadata=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731&prettyPrint=true
 
 
 ```
 {
   "serviceName": "Arquivo.pt - the Portuguese web-archive",
-  "linkToService": "http://arquivo.pt",
+  "linkToService": "https://arquivo.pt",
   "request_parameters": {
     "prettyPrint": "true"
   },
@@ -319,20 +319,20 @@ http://arquivo.pt/textsearch?metadata=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302
     {
       "title": "EXPRESSO",
       "originalURL": "http://www.expresso.pt/",
-      "linkToArchive": "http://arquivo.pt/wayback/20000302151731/http://www.expresso.pt/",
+      "linkToArchive": "https://arquivo.pt/wayback/20000302151731/http://www.expresso.pt/",
       "tstamp": "20000302151731",
       "contentLength": "33905",
       "digest": "IGLEXSO4SFEQJD5NGIZZTQVLXHEPM5GS",
       "mimeType": "text/html",
-      "linkToScreenshot": "http://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20000302151731%2Fhttp%3A%2F%2Fwww.expresso.pt%2F",
+      "linkToScreenshot": "https://arquivo.pt/screenshot/?url=http%3A%2F%2Farquivo.pt%2FnoFrame%2Freplay%2F20000302151731%2Fhttp%3A%2F%2Fwww.expresso.pt%2F",
       "date": "0952010251",
       "encoding": "windows-1252",
-      "linkToNoFrame": "http://arquivo.pt/noFrame/replay/20000302151731/http://www.expresso.pt/",
+      "linkToNoFrame": "https://arquivo.pt/noFrame/replay/20000302151731/http://www.expresso.pt/",
       "linkToOriginalFile": "https://arquivo.pt/noFrame/replay/20000302151731id_/http://www.expresso.pt/",
       "status": "200",
       "collection": "IA20000302",
-      "linkToExtractedText": "http://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731",
-      "linkToMetadata": "http://arquivo.pt/textsearch?metadata=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731",
+      "linkToExtractedText": "https://arquivo.pt/textextracted?m=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731",
+      "linkToMetadata": "https://arquivo.pt/textsearch?metadata=http%3A%2F%2Fwww.expresso.pt%2F%2F20000302151731",
       "filename": "PT-HISTORICAL-2000-GROUP-ALV-20100830000000-00000.arc.gz",
       "offset": "11319239"
     }
@@ -362,7 +362,7 @@ The following example uses this approach to display the first page of search res
       	}
     }
     </script>
-    <script src="http://arquivo.pt/textsearch?q=simone%20de%20beauvoir&from=19960101000000&to=20001022163016&maxItems=10&offset=0&callback=hndlr">
+    <script src="https://arquivo.pt/textsearch?q=simone%20de%20beauvoir&from=19960101000000&to=20001022163016&maxItems=10&offset=0&callback=hndlr">
     </script>
   </body>
 </html>
