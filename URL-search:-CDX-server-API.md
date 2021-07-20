@@ -1,6 +1,6 @@
 
 # API Reference
-Pwa-Technologies software supports [CDX Server API](https://github.com/ikreymer/pywb/wiki/CDX-Server-API). 
+Arquivo.pt supports [CDX Server API](https://github.com/ikreymer/pywb/wiki/CDX-Server-API). 
 
 CDX-server API allows automatic access in order to list, sort, and filter preserved pages from a given URL.
 
