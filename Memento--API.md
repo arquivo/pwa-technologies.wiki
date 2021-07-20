@@ -7,7 +7,7 @@ Arquivo.pt provides the following Memento endpoints:
 * TimeGate: https://arquivo.pt/wayback/**<url\>**
 * TimeMap: https://arquivo.pt/wayback/timemap/**<type\>**/<url\>
 
-**Type** can be any of the following:
+The **type** parameter can be any of the following:
 
 * link – returns an application/link-format as required by the Memento spec
 * cdxj – returns a timemap in the native CDXJ format.
