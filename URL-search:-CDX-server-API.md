@@ -6,7 +6,8 @@ CDX-server API allows automatic access in order to list, sort, and filter preser
 
 ## url
 
-The only **required** parameter to the cdx-server api is the url, eg: [http://arquivo.pt/wayback/cdx?url=publico.pt](http://arquivo.pt/wayback/cdx?url=publico.pt)
+The only **required** parameter to the cdx-server api is the url, e.g.: 
+[http://arquivo.pt/wayback/cdx?url=publico.pt](http://arquivo.pt/wayback/cdx?url=publico.pt)
 
 will return a list of captures for 'publico.pt'
 
