@@ -1,10 +1,10 @@
 * [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API)
 * [CDX-server API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/URL-search:-CDX-server-API)
 * [Memento API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/Memento--API)
-* [Image Search API v1.1 (beta)](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1-(beta version))
+* [Image Search API v1.1 (beta version)](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1-(beta))
 
 
-Each API as a [usage limits (thresholds)](https://docs.google.com/spreadsheets/d/1f4OZWE1BOtMS7JJcruNh8Rpem-MbmBVnLrERcmP9OZU/edit?usp=sharing), please consult those limits if you start receiving the HTTP response status 429 too many requests.
+Each API has a [usage limits (thresholds)](https://docs.google.com/spreadsheets/d/1f4OZWE1BOtMS7JJcruNh8Rpem-MbmBVnLrERcmP9OZU/edit?usp=sharing), please consult those limits if you start receiving the HTTP response status 429 too many requests.
 
 If you have any trouble using our APIs, [please contact us](https://sobre.arquivo.pt/en/contact/) so that we can try to help you.
 
