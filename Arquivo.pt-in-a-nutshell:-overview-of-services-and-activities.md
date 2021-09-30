@@ -1,4 +1,4 @@
-[Arquivo.pt](https://arquivo.pt/?l=en) is a public and free service that enables anyone to search and access historical information preserved from the Web since the 1990s. Arquivo.pt contains [billion files](https://sobre.arquivo.pt/en/about/press/the-portuguese-web-archive-in-numbers/) collected from websites in several languages. 
+[Arquivo.pt](https://arquivo.pt/?l=en) is a public and free service that enables anyone to search and access historical information preserved from the Web since the 1990s. Arquivo.pt contains [billions of files](https://sobre.arquivo.pt/en/about/press/the-portuguese-web-archive-in-numbers/) collected from websites in several languages. 
 
 Periodically, the Arquivo.pt system automatically collects and stores information published on the web. The Arquivo.pt hardware infrastructure is hosted at its own data-center and it is managed by full-time dedicated staff. The preservation workflow is performed through a large-scale information system distributed. 
 
