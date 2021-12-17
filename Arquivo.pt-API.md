@@ -1,4 +1,4 @@
-The Arquivo.pt TextSearch API allows full-text search and access preserved web content and related metadata. It is also possible to search by URL, accessing all versions of preserved web content.  
+The Arquivo.pt API allows full-text search and access preserved web content and related metadata. It is also possible to search by URL, accessing all versions of preserved web content.  
 API returns a **JSON** object.
 
 **EndPoint**: [https://arquivo.pt/textsearch](https://arquivo.pt/textsearch)
