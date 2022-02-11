@@ -6,7 +6,7 @@ Arquivo404 is small JavaScript code that if a current link to a web page is brok
 * https://ifilnova.pt
 * https://www.fccn.pt
 * https://webcurator.ddns.net
-* https://www.rnca.pt
+* https://rnca.fccn.pt/
 
 If you also installed arquivo404, [please let us know](https://sobre.arquivo.pt/en/contact/)!
 
