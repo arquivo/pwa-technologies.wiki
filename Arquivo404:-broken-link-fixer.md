@@ -1,6 +1,6 @@
 Arquivo404 is small JavaScript code that if a current link to a web page is broken, suggests an alternative link to its latest web-archived version preserved at Arquivo.pt. 
 
-## Websites that installed Arquivo404
+## Some websites that installed Arquivo404
 * https://sobre.arquivo.pt
 * https://andremourao.com
 * https://ifilnova.pt
