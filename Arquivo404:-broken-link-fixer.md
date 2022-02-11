@@ -12,6 +12,5 @@ If you also installed arquivo404, [please let us know](https://sobre.arquivo.pt/
 
 [Contact us](https://sobre.arquivo.pt/pt/contacto/) if you need help or have any suggestion.
 
-## Know more
-* https://github.com/arquivo/arquivo404/blob/master/README.md
+## Installation
 * https://github.com/arquivo/arquivo404
