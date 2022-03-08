@@ -1,4 +1,9 @@
-Arquivo404 is small JavaScript code that if a current link to a web page is broken, suggests an alternative link to its latest web-archived version preserved at Arquivo.pt. 
+Arquivo404 is small JavaScript code to be installed on the "404 - Page not found" error pages that mitigates broken links. 
+
+If a link is broken, arquivo404 generates a message that suggests an alternative link to a web-archived version of the broken URL preserved at Arquivo.pt. 
+
+## Documentation
+* https://github.com/arquivo/arquivo404
 
 ## Some websites that installed Arquivo404
 * https://sobre.arquivo.pt
@@ -11,6 +16,3 @@ Arquivo404 is small JavaScript code that if a current link to a web page is brok
 If you also installed arquivo404, [please let us know](https://sobre.arquivo.pt/en/contact/)!
 
 [Contact us](https://sobre.arquivo.pt/pt/contacto/) if you need help or have any suggestion.
-
-## Installation
-* https://github.com/arquivo/arquivo404
