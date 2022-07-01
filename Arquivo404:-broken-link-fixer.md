@@ -12,7 +12,8 @@ If a link is broken, arquivo404 generates a message that suggests an alternative
 * https://ifilnova.pt
 * https://www.fccn.pt
 * https://webcurator.ddns.net
-* https://rnca.fccn.pt/
+* https://rnca.fccn.pt
+* https://www.nau.edu.pt
 
 If you also installed arquivo404, [please let us know](https://sobre.arquivo.pt/en/contact/)!
 
