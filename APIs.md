@@ -20,7 +20,7 @@ Each API has the following usage limits (thresholds), please check if you are ex
 # Bulk download of web-archived resources
 If you need to download a large mount of web-archived resources, such as all the URLs archived from a large website along time, we suggest the following methodology:
 
-1. Download the [CDXJ index files](https://arquivo.pt/cdxj) of the [Arquivo.pt collections](http://arquivo.pt/collections) you selected to process;
+1. Download the [CDXJ index files](https://arquivo.pt/cdxj), ([what is a CDXJ file?](pywb.readthedocs.io/en/latest/manual/indexing.html)) of the [Arquivo.pt collections](http://arquivo.pt/collections) you selected to process;
 
 2. Create a list of selected URLs to be downloaded, extracted from the CDXJ index files (e.g. using Linux grep command);
 
