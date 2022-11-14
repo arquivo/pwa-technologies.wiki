@@ -6,9 +6,9 @@ The search services provided by Arquivo.pt include full-text search, image searc
 
 Arquivo.pt has been raising awareness about the importance of web preservation. It issued a set of [recommendations to develop preservable sites](http://arquivo.pt/recommendations) and has been promoting [free training sessions](https://arquivo.pt/training). The acquisition of skills on web preservation by professionals such as web developers enables them to deliver higher quality solutions to their clients, such as developing websites robust to link rot by implementing the [arquivo404 mechanism](https://arquivo.pt/arquivo404) that redirects broken links to web-archived versions of pages.
 
-The [Arquivo.pt Memorial](https://sobre.arquivo.pt/en/collaborate/web-memorial/) preserves historical websites. However, anyone can [suggest a website to be preserved](https://arquivo.pt/suggest) or [archive immediately a given web page](https://arquivo.pt/savepagenow).
+The [Arquivo.pt Memorial](https://sobre.arquivo.pt/en/collaborate/web-memorial/) preserves historical websites. However, anyone can [suggest a website to be preserved](https://arquivo.pt/suggest) or [archive immediately a given web page](https://arquivo.pt/savepagenow?l=en).
 
-[Thematic exhibitions](https://sobre.arquivo.pt/en/examples/collections/) and [collaborative collections](https://sobre.arquivo.pt/en/collaborate/colaborative-collections/) have been developed to illustrate the utility of web archives as source of historical documentation. A list of [all the collections preserved by Arquivo.pt](https://arquivo.pt/collections/) is publicly available.
+[Thematic exhibitions](https://sobre.arquivo.pt/en/examples/collections/) and [collaborative collections](https://sobre.arquivo.pt/en/collaborate/colaborative-collections/) have been developed to illustrate the utility of web archives as source of historical documentation. A list of [all the collections preserved by Arquivo.pt](https://arquivo.pt/collections/) is publicly available. The [data sets generated to create these exhibitions or derived from the operation of the service](https://arquivo.pt/dadosabertos) are openly available. 
 
 The [Arquivo.pt Award](https://arquivo.pt/awards) aims to annually promote innovative works based on the historical information preserved by Arquivo.pt.
 
