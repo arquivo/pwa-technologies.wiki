@@ -6,7 +6,7 @@
 * [CDX-server API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/URL-search:-CDX-server-API)
 * [Memento API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/Memento--API)
 
-## Usage limits
+## API usage limits
 Each API has the following usage limits (thresholds), please check if you are exceeding these limits if you start receiving the HTTP response status Error 429 too many requests:
 
 * [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API): 250 requests per minute
@@ -26,8 +26,16 @@ If you need to download a large mount of web-archived resources, such as all the
 
 3. Download the web-archived resources for the list of selected URLs from Arquivo.pt by using the above APIs or, by building links to directly access the web-archived resources. These links are available on the Technical details of the Options top-right menu when accessing a [web-archived page](https://arquivo.pt/wayback/20120201160355/http://publico.pt/#). For instance, for the URL http://publico.pt/ with timestamp 20120201160355 extracted from the CDXJ index file, build the following links to download the:
 * original file of the web-archived page (loses replay quality because the original internal links are **not rewritten** to reference web-archived images or stylesheets): https://arquivo.pt/noFrame/replay/20120201160355id_/http://publico.pt/
-* text extracted from the web-archived page: https://arquivo.pt/textextracted?m=http%3A%2F%2Fpublico.pt%2F%2F20120201160355
 * web-archived page without the Arquivo.pt UI frame (internal links are rewritten to reference web-archived resources): https://arquivo.pt/noFrame/replay/20120201160355/http://publico.pt/
+* text extracted from the web-archived page: https://arquivo.pt/textextracted?m=http%3A%2F%2Fpublico.pt%2F%2F20120201160355
+
+
+## Access endpoints usage limits
+
+* original file of the web-archived page/web-archived page without the Arquivo.pt UI frame (endpoint https://arquivo.pt/noFrame/replay/): 4437 requests/minute 
+* text extracted from the web-archived page (endpoint https://arquivo.pt/textextracted): 250 requests/minute
+
+
 
 ## Contact us
 
