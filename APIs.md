@@ -31,7 +31,6 @@ If you need to download a large amount of web-archived resources, such as all th
 ## Access endpoints usage limits
 
 * original file of the web-archived page/web-archived page without the Arquivo.pt UI frame (endpoint https://arquivo.pt/noFrame/replay/): 4437 requests/minute 
-* text extracted from the web-archived page (endpoint https://arquivo.pt/textextracted): 250 requests/minute
 
 
 
