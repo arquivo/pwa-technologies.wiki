@@ -1,5 +1,5 @@
 The ImageSearch API allows keyword to image search and access to preserved web content and related metadata.
-<br>API returns a **JSON** object.
+<br>The API returns a **JSON** object.
 <br>**EndPoint**: [https://arquivo.pt/imagesearch](https://arquivo.pt/imagesearch)
 
 
