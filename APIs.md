@@ -30,7 +30,8 @@ If you need to download a large amount of web-archived resources, such as all th
 
 ## Access endpoints usage limits
 
-* original file of the web-archived page/web-archived page without the Arquivo.pt UI frame (endpoint https://arquivo.pt/noFrame/replay/): 4437 requests/minute 
+* original file of the web-archived page/web-archived page without the Arquivo.pt UI frame (endpoint https://arquivo.pt/noFrame/replay/): 4437 requests/minute. 
+** If the client exceeds this limit, it will receive an error "HTTP 429 Too many requests" and should decrease its download rate.  
 
 
 
