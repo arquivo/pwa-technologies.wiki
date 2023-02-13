@@ -20,13 +20,13 @@ Each API has the following usage limits (thresholds), please check if you are ex
 # <a id="bulk" />Bulk download of web-archived resources
 If you need to download a large amount of web-archived resources, such as all the URLs archived from a large website along time, we suggest the following methodology:
 
-0. Analyse the [Arquivo.pt collections](http://arquivo.pt/collections) so that you may choose those which may contain the most interesting web-archived data for your use case. If you have any doubt, [contact us](https://arquivo.pt/contact).
+1. Analyse the [Arquivo.pt collections](http://arquivo.pt/collections) so that you may choose those which may contain the most interesting web-archived data for your use case. If you have any doubt, [contact us](https://arquivo.pt/contact).
 
-1. Download the [CDXJ index files](https://arquivo.pt/cdxj), ([what is CDXJ?](https://pywb.readthedocs.io/en/latest/manual/indexing.html)) of the [Arquivo.pt collections](http://arquivo.pt/collections) you selected to process. For this purpose, analyse the "column A: Collection ID" and the corresponding CDXJ index files on "column H: Collection CDXJ File");
+2. Download the [CDXJ index files](https://arquivo.pt/cdxj), ([what is CDXJ?](https://pywb.readthedocs.io/en/latest/manual/indexing.html)) of the [Arquivo.pt collections](http://arquivo.pt/collections) you selected to process. For this purpose, analyse the "column A: Collection ID" and the corresponding CDXJ index files on "column H: Collection CDXJ File");
 
-2. Create a list of selected URLs to be downloaded, extracted from the CDXJ index files (e.g. using Linux grep command);
+3. Create a list of selected URLs to be downloaded, extracted from the CDXJ index files (e.g. using Linux grep command);
 
-3. Download the web-archived resources for the list of selected URLs from Arquivo.pt by using the above APIs or, by building links to directly access the web-archived resources. These links are available on the Technical details of the Options top-right menu when accessing a [web-archived page](https://arquivo.pt/wayback/20120201160355/http://publico.pt/#). For instance, for the URL http://publico.pt/ with timestamp 20120201160355 extracted from the CDXJ index file, build the following links to download the:
+4. Download the web-archived resources for the list of selected URLs from Arquivo.pt by using the above APIs or, by building links to directly access the web-archived resources. These links are available on the Technical details of the Options top-right menu when accessing a [web-archived page](https://arquivo.pt/wayback/20120201160355/http://publico.pt/#). For instance, for the URL http://publico.pt/ with timestamp 20120201160355 extracted from the CDXJ index file, build the following links to download the:
 * original file of the web-archived page (loses replay quality because the original internal links are **not rewritten** to reference web-archived images or stylesheets): https://arquivo.pt/noFrame/replay/20120201160355id_/http://publico.pt/
 * web-archived page without the Arquivo.pt UI frame (internal links are rewritten to reference web-archived resources): https://arquivo.pt/noFrame/replay/20120201160355/http://publico.pt/
 
