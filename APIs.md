@@ -17,10 +17,6 @@ Each API has the following usage limits (thresholds), please check if you are ex
 ## Learn more
 * Training module on [Automatic processing of information preserved from the Web (module C)](https://sobre.arquivo.pt/en/collaborate/training-courses-by-arquivo-pt/automatic-access-and-processing-of-preserved-web-data-module-c/)
 
-# Bulk download of web-archived resources
-# [Bulk download of web-archived resources][bulk]
-# [Bulk download of web-archived resources](bulk)
-# (Bulk download of web-archived resources)[bulk]
 # <a id="bulk" />Bulk download of web-archived resources
 If you need to download a large amount of web-archived resources, such as all the URLs archived from a large website along time, we suggest the following methodology:
 
