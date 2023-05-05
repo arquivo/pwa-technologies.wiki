@@ -37,7 +37,7 @@ If you need to download a large amount of web-archived resources, such as all th
   - If the client exceeds this limit, it will receive an error "HTTP 429 Too many requests" and should decrease its download rate.  
 
 ## Learn more about bulk download
-* [CDXJ index files are available to suppport bulk access](https://sobre.arquivo.pt/en/cdxj-index-files-are-available-to-suppport-bulk-access/)
+* [CDXJ index files are available to support bulk access](https://sobre.arquivo.pt/en/cdxj-index-files-are-available-to-suppport-bulk-access/)
 
 ## Contact us
 
