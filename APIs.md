@@ -14,7 +14,7 @@ Each API has the following usage limits (thresholds), please check if you are ex
 * [CDX-server API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/URL-search:-CDX-server-API): 250 requests per minute
 * [Memento API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/Memento--API): 400 requests per minute
  
-## Learn more
+## Learn more about APIs
 * Training module on [Automatic processing of information preserved from the Web (module C)](https://sobre.arquivo.pt/en/collaborate/training-courses-by-arquivo-pt/automatic-access-and-processing-of-preserved-web-data-module-c/)
 * [Tutorial in Python about how to explore the Arquivo.pt API](https://sobre.arquivo.pt/en/tutorial-for-humanities-researchers-about-how-to-use-arquivo-pt/)
 
@@ -36,7 +36,8 @@ If you need to download a large amount of web-archived resources, such as all th
 * original file of the web-archived page/web-archived page without the Arquivo.pt UI frame (endpoint https://arquivo.pt/noFrame/replay/): 4437 requests/minute. 
   - If the client exceeds this limit, it will receive an error "HTTP 429 Too many requests" and should decrease its download rate.  
 
-
+## Learn more about bulk download
+* [CDXJ index files are available to suppport bulk access](https://sobre.arquivo.pt/en/cdxj-index-files-are-available-to-suppport-bulk-access/)
 
 ## Contact us
 
