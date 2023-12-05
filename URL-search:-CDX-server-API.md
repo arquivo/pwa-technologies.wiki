@@ -74,9 +74,9 @@ modifier(s)    | example                   | description
  `!=`          | `filter=!=mime:text/html` | field "mime" is not "text/html"
  `!~`          | `filter=!~mime:.*/html`   | expression does not match beginning of field "mime"
 
-### `fl`
+### `fields`
 
-The `fl` param can be used to specify which fields to include in the output. The standard available fields are: **`urlkey`**, **`timestamp`**, **`url`**, **`mime`**, **`status`**, **`digest`**, **`length`**, **`offset`**, **`filename`**
+The `fields` param can be used to specify which fields to include in the output. The standard available fields are: **`urlkey`**, **`timestamp`**, **`url`**, **`mime`**, **`status`**, **`digest`**, **`length`**, **`offset`**, **`filename`**
 
-Fields can be comma delimited, for example [`?url=publico.pt&fl=url,timestamp,status`](https://arquivo.pt/wayback/cdx?url=publico.pt&fl=url,timestamp,status) will only include the **`url`**, **`timestamp`** and **`status`** in the output.
+Fields can be comma delimited, for example [`?url=publico.pt&fields=url,timestamp,status`](https://arquivo.pt/wayback/cdx?url=publico.pt&fields=url,timestamp,status) will only include the **`url`**, **`timestamp`** and **`status`** in the output.
 
