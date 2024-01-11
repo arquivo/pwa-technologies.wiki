@@ -18,7 +18,7 @@ API returns a **JSON** object.
 | offset | The position of the text indices where the search begins.<br>Default:**0** | [offset=0](https://arquivo.pt/textsearch?q=soccer&offset=0) |
 | siteSearch | Limit search within a given site. | [siteSearch=http&#58;//www.publico.pt](https://arquivo.pt/textsearch?q=Obama&siteSearch=http://www.publico.pt&prettyPrint=true) |
 | collection | Limit search within a given collection. Only results from the specified collections are return. [A list of all the collections preserved by Arquivo.pt is publicly available](https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vSwVV3LqlmS7Ia4cFEO85cWr8Ip16TxMXCWFGPxVBCJhlpfkdqT45ykjDx3zLiYXsL3mC6OZuVyqwYS/pubhtml?gid=0&single=true) | [collection=EAWP13,EAWP21](https://arquivo.pt/textsearch?q=war&collection=EAWP21,EAWP13) |
-| maxItems |  Maximum number of items on the response. <br>Default: **50**.<br> Max: **2000** | [maxItems=50](https://arquivo.pt/textsearch?q=soccer&maxItems=50) |
+| maxItems |  Maximum number of items on the response. <br>Default: **50**.<br> Max: **500** | [maxItems=50](https://arquivo.pt/textsearch?q=soccer&maxItems=50) |
 | itemsPerSite (**deprecated**) | Maximum number of items per each site. (site)<br>Default: itemsPerSite = 2<br> This parameter is **deprecated** by the **dedupValue** parameter | [itemsPerSite=5](https://arquivo.pt/textsearch?q=soccer&itemsPerSite=5&prettyPrint=true) |
 | dedupValue | Maximum number of items per dedupField. (The default **dedupField** used is "site") | [dedupValue=5](https://arquivo.pt/textsearch?q=soccer&dedupValue=5&prettyPrint=true) |
 | dedupField | Result field where the deduplication will be performed. (ex. site, url) | [dedupField=site](https://arquivo.pt/textsearch?q=soccer&dedupField=url&prettyPrint=true) |
