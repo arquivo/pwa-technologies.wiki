@@ -3,7 +3,7 @@ API returns a **JSON** object.
 
 **EndPoint**: [https://arquivo.pt/textsearch](https://arquivo.pt/textsearch)
 
-**Note:** a text search query returns a **maximum of 2000 response results**
+**Note:** a text search query returns a **maximum of 500 response results**
 
 # Request Parameters
 
