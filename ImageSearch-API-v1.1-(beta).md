@@ -2,6 +2,7 @@ The ImageSearch API allows keyword to image search and access to preserved web c
 <br>The API returns a **JSON** object.
 <br>**EndPoint**: [https://arquivo.pt/imagesearch](https://arquivo.pt/imagesearch)
 
+The source code of the image search system is available at https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-image-search-repositories
 
 ## Changelog 
 
