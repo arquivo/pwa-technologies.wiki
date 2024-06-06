@@ -1,5 +1,5 @@
 ## APIs specific to Arquivo.pt that enable the full exploration of its functions 
-* [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API)
+* [Arquivo.pt API (Full-text search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API)
 * [Image Search API v1.1 (beta version)](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1-(beta))
 
 ## APIs based on international standards to enable interoperability among web archives and code reuse
