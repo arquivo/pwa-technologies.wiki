@@ -1,6 +1,6 @@
 ## APIs specific to Arquivo.pt that enable the full exploration of its functions 
 * [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API)
-* [Image Search API v1.1 (beta version)](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1-(beta))
+* [Image Search API v1.1](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1)
 
 ## APIs based on international standards to enable interoperability among web archives and code reuse
 * [CDX-server API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/URL-search:-CDX-server-API)
@@ -10,7 +10,7 @@
 Each API has the following usage limits (thresholds), please check if you are exceeding these limits if you start receiving the HTTP response status Error 429 too many requests:
 
 * [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API): 250 requests per minute
-* [Image Search API v1.1 (beta version)](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1-(beta)): 400 requests per minute
+* [Image Search API v1.1](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1): 400 requests per minute
 * [CDX-server API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/URL-search:-CDX-server-API): 250 requests per minute
 * [Memento API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/Memento--API): 400 requests per minute
  
