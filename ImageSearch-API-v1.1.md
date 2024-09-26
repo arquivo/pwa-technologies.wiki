@@ -115,7 +115,7 @@ https://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true
 {
   "serviceName": "Arquivo.pt - image search service.",
   "linkToService": "https://arquivo.pt/images.jsp",
-  "linkToDocumentation": "https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1-(beta)",
+  "linkToDocumentation": "https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1",
   "linkToMoreFields": "https://arquivo.pt/imagesearch?q=sapo&offset=50&maxItems=5&prettyPrint=true&more=pageHost,matchingImages,safe",
   "nextPage": "https://arquivo.pt/imagesearch?q=sapo&maxItems=5&prettyPrint=true&offset=55",
   "previousPage": "https://arquivo.pt/imagesearch?q=sapo&maxItems=5&prettyPrint=true&offset=45",
@@ -272,7 +272,7 @@ https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&offset=0&maxItems=
 {
   "serviceName": "Arquivo.pt - image search service.",
   "linkToService": "https://arquivo.pt/images.jsp",
-  "linkToDocumentation": "https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1-(beta)",
+  "linkToDocumentation": "https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1",
   "linkToMoreFields": "https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&offset=0&maxItems=50&safeSearch=on&size=all&prettyPrint=true&more=pageHost,matchingImages,safe",
   "nextPage": "https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&maxItems=50&safeSearch=on&more=imgDigest,pageProtocol,pageHost,pageImages,safe&size=all&prettyPrint=true&offset=10",
   "previousPage": "https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&maxItems=50&safeSearch=on&more=imgDigest,pageProtocol,pageHost,pageImages,safe&size=all&prettyPrint=true&offset=0",
