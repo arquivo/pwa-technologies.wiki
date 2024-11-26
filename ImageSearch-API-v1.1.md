@@ -41,7 +41,6 @@ Fields removed between version are not accessible anymore due to changes in our 
 | safeSearch | Request only images that were automatically classified as Safe for Work. Default: **safeSearch=on** | [safeSearch=on](https://arquivo.pt/imagesearch?q=girl&safeSearch=on&prettyPrint=true)
 | maxItems |  Maximum number of items on the response. <br>Default: **50**.<br> Max: **200** | [maxItems=50](https://arquivo.pt/imagesearch?q=soccer&maxItems=50&prettyPrint=true) |
 | fields | Selector specifying a subset of fields to include in the response. Separated by ",". <br>Possible fields: imgSrc, imgMimeType, imgHeight, imgWidth, imgTstamp, imgTitle, imgAlt, imgCaption, imgLinkToArchive, pageURL, pageTstamp, pageLinkToArchive, pageTitle, collection, imgDigest, pageHost, pageImages, safe | [fields=collection, imgSrc, imgMimeType, imgTstamp,imgLinkToArchive](https://arquivo.pt/imagesearch?q=soccer&fields=collection,%20imgSrc,%20imgMimeType,%20imgTstamp,imgLinkToArchive&prettyPrint=true) |
-| callback | Callback function. <ul><li>For more information, see the partial request section in the [REST from JavaScript](#rest-from-javascript). </li><li>Use for better performance.</li></ul> | [callback=hndlr](https://arquivo.pt/imagesearch?q=soccer&callback=hnldr&prettyPrint=true) |
 | prettyPrint | Returns response with indentations and line breaks. <ul><li>Returns the response in a human-readable format if true. </li><li>Default value: false.</li><li>Whenever false, it can reduce the response payload size, which might lead to better performance in some environments. </li></ul> | [prettyPrint=true](https://arquivo.pt/imagesearch?q=soccer&prettyPrint=true) |
 | collection | Filter requested images by Arquivo.pt collection. [A list of all the collections preserved by Arquivo.pt is publicly available](https://docs.google.com/spreadsheets/u/2/d/e/2PACX-1vSwVV3LqlmS7Ia4cFEO85cWr8Ip16TxMXCWFGPxVBCJhlpfkdqT45ykjDx3zLiYXsL3mC6OZuVyqwYS/pubhtml) | [collection=AWP10](https://arquivo.pt/imagesearch?q=soccer&collection=AWP10) |
 
@@ -516,43 +515,4 @@ https://arquivo.pt/imagesearch?q=Obama&siteSearch=nytimes.com&offset=0&maxItems=
     }
   ]
 }
-```
-
-## REST from JavaScript
-You can invoke the JSON ImageSearch API using REST from JavaScript, using the callback query parameter and a callback function. This allows you to write rich applications that display Custom Search data without writing any server side code.
-
-The following example uses this approach to display 10 results for the query 'Lionel Messi':
-
-```
-<html>
-  <head>
-    <title>JSON ImageSearch API Example</title>
-  </head>
-  <body>
-    <div id="content"></div>
-    <script>
-    function hndlr(response) {
-      	for (var i = 0; i < response.responseItems.length; i++) {
-
-        	var item = response.responseItems[i];
-        	document.getElementById("content").innerHTML += "<a  class=\"center\" href=\""+item.pageLinkToArchive+"\">"+
-          "<img class=\"center\" src=\""+item.imgLinkToArchive+"\"/></a>"+
-          "<p class=\"center\"> "+item.imgTstamp.toString().substr(0,4)+"</p><br/>";
-
-      	}
-    }
-    </script>
-    <script src="https://arquivo.pt/imagesearch?q=Lionel%20Messi&from=19960101000000&to=20171022163016&maxItems=10&offset=0&callback=hndlr">
-    </script>
-  </body>
-<style>
-.center{
-  width: 200px;
-  display: block;
-  margin-left: auto;
-  margin-right: auto;  
-  text-align: center
-}
-</style>  
-</html>
 ```
