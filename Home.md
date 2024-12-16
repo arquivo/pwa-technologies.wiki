@@ -4,6 +4,8 @@ The search services provided by Arquivo.pt include full-text and image search, v
 
 Our [GitHub account arquivo](https://github.com/arquivo/) aggregates source code and technical documentation about the several components of our service. We are a public service funded by public grants and all the output is publicly available in open-access.
 
+[System Architecture - Arquivo.pt](https://docs.google.com/document/d/e/2PACX-1vTQdD42wM8OuE4wNob7nKY_SQxjX793lN8u1X394haFp76HC9EVEhJ6Ix2DkLSleGiWG6bsJGYXMQT9/pub) provides an overview of our Petabyte-scale web archive and it is continuously being updated.
+
 ## Learn more:
 * [Overview of all the services and activities of Arquivo.pt](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-in-a-nutshell:-overview-of-services-and-activities)
 * [All our open-source projects](https://github.com/arquivo?tab=repositories)
