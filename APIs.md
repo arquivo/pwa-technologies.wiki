@@ -25,7 +25,7 @@ If you need to download a large amount of web-archived resources, such as all th
 
 2. Download the [CDXJ index files](https://arquivo.pt/cdxj), ([what is CDXJ?](https://pywb.readthedocs.io/en/latest/manual/indexing.html#cdxj-index)) of the [Arquivo.pt collections](http://arquivo.pt/collections) you selected to process. For this purpose, analyse the "column A: Collection ID" and the corresponding CDXJ index files on "column H: Collection CDXJ File");
 
-3. Create a list of selected URLs to be downloaded, extracted from the CDXJ index files. E.g. using Linux grep command to get html pages successfully archived (status:200, mime:text/html): 
+3. Create a list of selected URLs to be downloaded, extracted from the CDXJ index files. E.g. using the [Linux grep command](https://www.gnu.org/software/grep/manual/grep.html) to get HTML pages successfully archived (status:200, mime:text/html): 
 
 `> cat EAWP5.cdxj | grep  '\"status\": \"200\"'| grep  '\"mime\": \"text/html'| wc`
 
