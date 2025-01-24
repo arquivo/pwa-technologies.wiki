@@ -42,6 +42,8 @@ If the client exceeds these following limits, it will receive an error "HTTP 429
 * https://arquivo.pt/noFrame/patching/record: 200 requests/minute from the same IP address
 * https://arquivo.pt/save/now/record: 200 requests/minute from the same IP address
 
+IP addresses that exceed these limits will be permanently blocked from using Arquivo.pt.
+
 ## Learn more about bulk download
 * [CDXJ index files are available to support bulk access](https://sobre.arquivo.pt/en/cdxj-index-files-are-available-to-suppport-bulk-access/)
 
