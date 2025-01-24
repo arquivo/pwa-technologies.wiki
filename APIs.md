@@ -33,14 +33,14 @@ If you need to download a large amount of web-archived resources, such as all th
 * original file of the web-archived page (loses replay quality because the original internal links are **not rewritten** to reference web-archived images or stylesheets), notice that there is a suffix `id_` appended after the timestamp: https://arquivo.pt/noFrame/replay/20120201160355id_/http://publico.pt/
 * web-archived page without the Arquivo.pt UI frame (internal links are rewritten to reference web-archived resources): https://arquivo.pt/noFrame/replay/20120201160355/http://publico.pt/
 
-## Access endpoints usage limits
+## Endpoints usage limits
 
-If the client exceeds these following limits, it will receive an error "HTTP 429 Too many requests" and must decrease its access rate:  
+If the client exceeds these following limits, it will receive an error "HTTP 429 Too many requests" and **must decrease its access rate**:  
 
 * https://arquivo.pt/wayback: 200 requests/minute from the same IP address
 * https://arquivo.pt/noFrame/replay: 200 requests/minute from the same IP address
 * https://arquivo.pt/noFrame/patching/record: 200 requests/minute from the same IP address
-* https://arquivo.pt//save/now/record: 200 requests/minute from the same IP address
+* https://arquivo.pt/save/now/record: 200 requests/minute from the same IP address
 
 ## Learn more about bulk download
 * [CDXJ index files are available to support bulk access](https://sobre.arquivo.pt/en/cdxj-index-files-are-available-to-suppport-bulk-access/)
