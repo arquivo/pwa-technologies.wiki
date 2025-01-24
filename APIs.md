@@ -35,7 +35,7 @@ If you need to download a large amount of web-archived resources, such as all th
 
 ## Endpoints usage limits
 
-If the client exceeds these following limits, it will receive an error "HTTP 429 Too many requests" and **must decrease its access rate**:  
+If the client exceeds these following **maximum usage limits**, it will receive an error "HTTP 429 Too many requests" and **must decrease its access rate**:  
 
 * https://arquivo.pt/wayback: 200 requests/minute from the same IP address
 * https://arquivo.pt/noFrame/replay: 200 requests/minute from the same IP address
