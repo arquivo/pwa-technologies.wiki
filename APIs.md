@@ -7,7 +7,8 @@
 * [Memento API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/Memento--API)
 
 ## API usage limits
-Each API has the following usage limits (thresholds), please check if you are exceeding these limits if you start receiving the HTTP response status Error 429 too many requests:
+Each API has the following maximum usage limits. 
+If the client exceeds the following maximum usage limits, it will receive an error "HTTP 429 Too many requests" and must decrease its access rate:
 
 * [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API): 250 requests/minute from the same IP address
 * [Image Search API v1.1](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1): 400 requests/minute from the same IP address
