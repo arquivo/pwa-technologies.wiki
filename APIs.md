@@ -8,7 +8,7 @@
 
 ## API usage limits
 Each API has the following maximum usage limits. 
-If the client exceeds the following maximum usage limits, it will receive an error "HTTP 429 Too many requests" and must decrease its access rate:
+If a client exceeds the following maximum usage limits, it will receive an error "HTTP 429 Too many requests" and must decrease its access rate:
 
 * [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API): 250 requests/minute from the same IP address
 * [Image Search API v1.1](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1): 400 requests/minute from the same IP address
@@ -16,8 +16,6 @@ If the client exceeds the following maximum usage limits, it will receive an err
 * [Memento API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/Memento--API): 400 requests/minute from the same IP address
 
 **IP addresses that exceed these limits will be permanently blocked from using Arquivo.pt.**
-
-
 
 ## Learn more about APIs
 * Training module on [Automatic processing of information preserved from the Web (module C)](https://sobre.arquivo.pt/en/collaborate/training-courses-by-arquivo-pt/automatic-access-and-processing-of-preserved-web-data-module-c/)
@@ -40,7 +38,7 @@ If you need to download a large amount of web-archived resources, such as all th
 
 ## Endpoints usage limits
 
-If the client exceeds these following **maximum usage limits**, it will receive an error "HTTP 429 Too many requests" and **must decrease its access rate**:  
+If a client exceeds these following **maximum usage limits**, it will receive an error "HTTP 429 Too many requests" and **must decrease its access rate**:  
 
 * https://arquivo.pt/wayback: 200 requests/minute from the same IP address
 * https://arquivo.pt/noFrame/replay: 200 requests/minute from the same IP address
