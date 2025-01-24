@@ -9,10 +9,10 @@
 ## API usage limits
 Each API has the following usage limits (thresholds), please check if you are exceeding these limits if you start receiving the HTTP response status Error 429 too many requests:
 
-* [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API): 250 requests per minute
-* [Image Search API v1.1](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1): 400 requests per minute
-* [CDX-server API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/URL-search:-CDX-server-API): 250 requests per minute
-* [Memento API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/Memento--API): 400 requests per minute
+* [Arquivo.pt API (Full-text & URL search)](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-API): 250 requests/minute from the same IP address
+* [Image Search API v1.1](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1): 400 requests/minute from the same IP address
+* [CDX-server API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/URL-search:-CDX-server-API): 250 requests/minute from the same IP address
+* [Memento API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/Memento--API): 400 requests/minute from the same IP address
  
 ## Learn more about APIs
 * Training module on [Automatic processing of information preserved from the Web (module C)](https://sobre.arquivo.pt/en/collaborate/training-courses-by-arquivo-pt/automatic-access-and-processing-of-preserved-web-data-module-c/)
@@ -35,8 +35,12 @@ If you need to download a large amount of web-archived resources, such as all th
 
 ## Access endpoints usage limits
 
-* original file of the web-archived page/web-archived page without the Arquivo.pt UI frame (endpoint https://arquivo.pt/noFrame/replay/): 4437 requests/minute. 
-  - If the client exceeds this limit, it will receive an error "HTTP 429 Too many requests" and should decrease its download rate.  
+If the client exceeds this limit, it will receive an error "HTTP 429 Too many requests" and should decrease its download rate.  
+
+* https://arquivo.pt/wayback: 200 requests/minute from the same IP address
+* https://arquivo.pt/noFrame/replay: 200 requests/minute from the same IP address
+* https://arquivo.pt/noFrame/patching/record: 200 requests/minute from the same IP address
+* https://arquivo.pt//save/now/record: 200 requests/minute from the same IP address
 
 ## Learn more about bulk download
 * [CDXJ index files are available to support bulk access](https://sobre.arquivo.pt/en/cdxj-index-files-are-available-to-suppport-bulk-access/)
