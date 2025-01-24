@@ -13,7 +13,11 @@ Each API has the following usage limits (thresholds), please check if you are ex
 * [Image Search API v1.1](https://github.com/arquivo/pwa-technologies/wiki/ImageSearch-API-v1.1): 400 requests/minute from the same IP address
 * [CDX-server API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/URL-search:-CDX-server-API): 250 requests/minute from the same IP address
 * [Memento API (URL search)](https://github.com/arquivo/pwa-technologies/wiki/Memento--API): 400 requests/minute from the same IP address
- 
+
+**IP addresses that exceed these limits will be permanently blocked from using Arquivo.pt.**
+
+
+
 ## Learn more about APIs
 * Training module on [Automatic processing of information preserved from the Web (module C)](https://sobre.arquivo.pt/en/collaborate/training-courses-by-arquivo-pt/automatic-access-and-processing-of-preserved-web-data-module-c/)
 * [Tutorial in Python about how to explore the Arquivo.pt API](https://sobre.arquivo.pt/en/tutorial-for-humanities-researchers-about-how-to-use-arquivo-pt/)
@@ -42,7 +46,7 @@ If the client exceeds these following **maximum usage limits**, it will receive 
 * https://arquivo.pt/noFrame/patching/record: 200 requests/minute from the same IP address
 * https://arquivo.pt/save/now/record: 200 requests/minute from the same IP address
 
-IP addresses that exceed these limits will be permanently blocked from using Arquivo.pt.
+**IP addresses that exceed these limits will be permanently blocked from using Arquivo.pt.**
 
 ## Learn more about bulk download
 * [CDXJ index files are available to support bulk access](https://sobre.arquivo.pt/en/cdxj-index-files-are-available-to-suppport-bulk-access/)
