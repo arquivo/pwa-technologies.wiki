@@ -1,4 +1,4 @@
-# Link Analysis Schema
+# Link Graph dataset schema
 
 Field | Description
 -- | --
