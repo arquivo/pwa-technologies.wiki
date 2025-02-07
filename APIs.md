@@ -40,10 +40,10 @@ If you need to download a large amount of web-archived resources, such as all th
 
 If a client exceeds these following **maximum usage limits**, it will receive an error "HTTP 429 Too many requests" and **must decrease its access rate**:  
 
-* https://arquivo.pt/wayback: 400 requests/minute from the same IP address
-* https://arquivo.pt/noFrame/replay: 400 requests/minute from the same IP address
-* https://arquivo.pt/noFrame/patching/record: 400 requests/minute from the same IP address
-* https://arquivo.pt/save/now/record: 400 requests/minute from the same IP address
+* https://arquivo.pt/wayback: 4000 requests/minute from the same IP address
+* https://arquivo.pt/noFrame/replay: 4000 requests/minute from the same IP address
+* https://arquivo.pt/noFrame/patching/record: 4000 requests/minute from the same IP address
+* https://arquivo.pt/save/now/record: 4000 requests/minute from the same IP address
 
 **IP addresses that exceed these limits will be permanently blocked from using Arquivo.pt.**
 
