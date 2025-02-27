@@ -13,7 +13,7 @@
 
 # Graus de relevância para anotação.
 
-* **Resultados altamente relevantes (Highly relevant)** fornecessem informação principal sobre o tópico pesquisado, contendo conceitos específicos e respostas precisas. Por exemplo, uma pesquisa por "Lisboa" retornaria detalhes sobre a capital portuguesa, os seus monumentos e dados atuais da cidade.
+* **Resultados altamente relevantes (Highly relevant)** fornecessem informação principal sobre o tópico pesquisado, contendo conceitos específicos e respostas precisas. Por exemplo, uma pesquisa por "Lisboa" retornaria detalhes sobre a capital portuguesa, os seus monumentos e dados da cidade.
 
 ![Screenshot 2025-01-23 at 11-02-03 CML - Câmara Municipal de Lisboa - preservada pelo Arquivo pt](https://github.com/user-attachments/assets/e397bb05-6407-4a4a-a527-137b356f9927)
 
