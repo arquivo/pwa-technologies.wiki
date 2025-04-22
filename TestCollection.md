@@ -21,15 +21,15 @@ In total, the corpus contains 255 million web pages' versions collected between 
 | 6     | 2009      | 68 776            | 2 500         | exhaustive crawl of mostly the .pt domain | AWP4|
 |       | **TOTAL** | **255 832**       | **6 213**     ||
 
-This corpus includes all types of media formats (e.g. text, image, video and audio) and genres (e.g. news, blogs, wikis) to support future
-IR tasks with different goals in mind.
+This corpus includes all types of media formats (e.g. text, image, video and audio) and genres (e.g. news, blogs, wikis) to support future IR tasks with different goals in mind.
 
 
 ### Obtaining a Copy of the PWA9609 test collection
 
-The PWA9609 test collection is distributed by the [Portuguese Foundation for National Scientific Computation](http://www.fccn.pt/en/) strictly for research purposes only. The collection may be obtained by signing a data license agreement with the Portuguese Foundation for National Scientific Computing.
+The PWA9609 test collection is distributed for research purposes. The collection files may be obtained through the following link:
+* https://arquivo.pt/datasets/testcollection/
 
-Please [contact us](https://sobre.arquivo.pt/en/contact/).
+Please [contact us](https://sobre.arquivo.pt/en/contact/) if you have any questions.
 
 
 # Topics
