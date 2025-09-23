@@ -1,5 +1,8 @@
 # Link Graph dataset schema
 
+More information to this topic on [Arquivo.pt Links Dataset: Unveiling the Web’s Hidden Structure](https://sobre.arquivo.pt/en/arquivo-pt-links-dataset-unveiling-the-webs-hidden-structure/) news.
+
+
 Field | Description
 -- | --
 url | URL ([SURT](http://crawler.archive.org/articles/user_manual/glossary.html#surt)) of the page being linked (linked page)
