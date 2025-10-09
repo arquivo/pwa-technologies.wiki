@@ -14,7 +14,6 @@
 
 7. No final do processo de anotação das primeiras 5 "queries", clicar no botão "Exportar" em qualquer uma das páginas de resultados. Isto vai descarregar um ficheiro com as suas anotações.
 8. [Preencher o formulário disponível aqui](https://docs.google.com/forms/d/e/1FAIpQLSeRsCSCbYKtYkCyrj6PLDIea1QerC6V97gcmy1pPh77s70GSQ/viewform?usp=header), anexando o ficheiro que foi descarregado no passo anterior (`annotations.json`)
-9. Deve também clicar na "checkbox" para as "queries" que foram anotadas na [lista de "queries".](https://docs.google.com/spreadsheets/d/1aZm9BftLKLOgY_rxq89M-v5axwNI7wn_dqb_Ham2K1g/edit?usp=sharing)
 
 # Graus de relevância para anotação.
 
