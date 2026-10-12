@@ -5,6 +5,8 @@ The API returns **JSON** and can be called directly from a browser, as it allows
 
 **OpenAPI specification**: [https://arquivo.pt/textsearch/api-docs/v3](https://arquivo.pt/textsearch/api-docs/v3)
 
+**Try it out**: the [Swagger playground](https://arquivo.pt/api-docs/?urls.primaryName=Page+Search+API) lists every parameter and lets you send requests to the API from the browser.
+
 **Note:** a full-text search returns a **maximum of 500 results** per request (`maxItems`); use `offset` to page through more.
 
 The API can be used in three ways, each with its own parameters:
