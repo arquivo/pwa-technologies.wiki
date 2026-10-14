@@ -1,16 +1,56 @@
-The main goal of the [Arquivo.pt](http://www.arquivo.pt) web archive is to preserve and provide access to web content that is longer available online on their original websites. Arquivo.pt was formerly known as the Portuguese web-archive (PWA), this the name "pwa-technologies" for our main repository.
+Welcome to the technical documentation of [Arquivo.pt](https://arquivo.pt/?l=en).
 
-The search services provided by Arquivo.pt include full-text and image search, version history listing, advanced search and application programming interfaces (API) that facilitate the development of added-value applications by third parties. 
+Arquivo.pt is a public web archive whose main goal is to preserve and provide access to web content that is no longer available online on its original websites. It was formerly known as the Portuguese Web Archive (PWA), hence the name "pwa-technologies" for this repository.
 
-Our [GitHub account arquivo](https://github.com/arquivo/) aggregates source code and technical documentation about the several components of our service. We are a public service funded by public grants and all the output is publicly available in open-access.
+The services provided by Arquivo.pt include full-text and image search, version history listing, the replay of archived pages, and application programming interfaces (APIs) that facilitate the development of added-value applications by third parties. We are a public service funded by public grants and all the output is publicly available in open-access.
 
-[System Architecture - Arquivo.pt](https://docs.google.com/document/d/e/2PACX-1vTQdD42wM8OuE4wNob7nKY_SQxjX793lN8u1X394haFp76HC9EVEhJ6Ix2DkLSleGiWG6bsJGYXMQT9/pub) provides an overview of our Petabyte-scale web archive and it is continuously being updated.
+* **New to Arquivo.pt?** Read the [overview of services and activities](Arquivo.pt-in-a-nutshell:-overview-of-services-and-activities) and the [System Architecture](https://docs.google.com/document/d/e/2PACX-1vTQdD42wM8OuE4wNob7nKY_SQxjX793lN8u1X394haFp76HC9EVEhJ6Ix2DkLSleGiWG6bsJGYXMQT9/pub) of our Petabyte-scale web archive.
+* **Want to use our data?** Start with the [APIs](APIs) and try them in the [Swagger playground](https://arquivo.pt/api-docs/).
+* **Found a bug or have a suggestion?** Open an [issue](https://github.com/arquivo/pwa-technologies/issues).
 
-## Learn more:
-* [Overview of all the services and activities of Arquivo.pt](https://github.com/arquivo/pwa-technologies/wiki/Arquivo.pt-in-a-nutshell:-overview-of-services-and-activities)
+## APIs
+
+Overview of all the APIs: [APIs](APIs).
+
+API | Description
+----|------------
+[Page Search API](Arquivo.pt-API) | full-text search over the archived pages and documents, and the list of versions of a URL
+[Image Search API](ImageSearch-API-v1.1) | search the archived images
+[CDX server API](URL-search:-CDX-server-API) | list, sort and filter the captures of a URL
+[Memento API](Memento--API) | access archived versions using the [Memento protocol](https://www.rfc-editor.org/rfc/rfc7089) (see also [URL search with Memento](Memento-API---URL-Search-in-Arquivo.pt))
+
+## Services and source code
+
+* [Wayback - PyWb](Wayback---PyWb): replay of archived pages
+* [Page search repositories](Arquivo.pt-page-search-repositories) and [main features of the full-text search engine](MainFeatures-of-the-Arquivo.pt-full-text-search-engine)
+* [Image search repositories](Arquivo.pt-image-search-repositories)
+* [Arquivo404](Arquivo404:-broken-link-fixer): broken link fixer for "404 - Page not found" pages
+* [Related projects](RelatedProjects): other software developed by or relevant to Arquivo.pt
 * [All our open-source projects](https://github.com/arquivo?tab=repositories)
-* [Technical documentation (Wiki)](https://github.com/arquivo/pwa-technologies/wiki)
+
+## Releases
+
+* [Releases](Releases): how releases are organized, and the release history
+* [Releases page](https://github.com/arquivo/pwa-technologies/releases) and [milestones](https://github.com/arquivo/pwa-technologies/milestones)
+
+## Research and datasets
+
+* [PWA9609 test collection](TestCollection) for web archive information retrieval
+* [L2R4WAIR](L2R4WAIR): learning to rank dataset for web archive information retrieval
+* [Link graph dataset](Link-graph-dataset-definition): schema of the Arquivo.pt links dataset
+* [Guia de anotação de resultados de pesquisa (pt)](Guia-de-anotação-de-resultados-de-pesquisa-(pt)): how to annotate search results
+* [Open datasets](https://arquivo.pt/dadosabertos) and [publications](https://arquivo.pt/publications)
+
+## Contributing
+
+This repository is the central place to register issues for all the Arquivo.pt components.
+
 * [Issues](https://github.com/arquivo/pwa-technologies/issues)
-* [Arquivo.pt API](http://arquivo.pt/api)
-* [Informative site with general documentation about the Arquivo.pt service](http://sobre.arquivo.pt/en/)
-* [Search pages from the Past now!](http://arquivo.pt/?l=en)
+* [Components and labels](https://github.com/arquivo/pwa-technologies/blob/master/docs/component-labels.md): how issues are organized across repositories
+* [Conventional Commits at Arquivo.pt](https://github.com/arquivo/pwa-technologies/blob/master/docs/conventional-commits.md): commit message convention
+
+## Learn more
+
+* [Search pages from the past](https://arquivo.pt/?l=en)
+* [About Arquivo.pt](https://sobre.arquivo.pt/en/): general documentation about the service
+* [Help](https://sobre.arquivo.pt/en/help/search-2/) and [contact](https://sobre.arquivo.pt/en/contact/)
