@@ -2,6 +2,10 @@ Arquivo.pt supports [CDX Server API](https://github.com/ikreymer/pywb/wiki/CDX-S
 
 CDX-server API allows automatic access in order to list, sort, and filter preserved pages from a given URL.
 
+**OpenAPI specification**: [https://arquivo.pt/wayback/cdx/api-docs/v3](https://arquivo.pt/wayback/cdx/api-docs/v3)
+
+**Try it out**: the [Swagger playground](https://arquivo.pt/api-docs/?urls.primaryName=CDX%2FCDXJ+API) lists every parameter and lets you send requests to the API from the browser.
+
 ## `url`
 
 The only **required** parameter to the cdx-server api is the URL, for example: 
