@@ -37,6 +37,4 @@ Image Service ([desktop/backend](https://github.com/arquivo/pwa-technologies/rel
 [Janus-stable](https://github.com/arquivo/pwa-technologies/releases/tag/stable) | 2016-06-07 | Minor fixes
 [Janus](https://github.com/arquivo/pwa-technologies/releases/tag/Janus) | 2016-05-24 | pywb integration; Memento protocol support; new replay interface
 [Fénix](https://github.com/arquivo/pwa-technologies/releases/tag/Fenix) | 2016-05-20 | Search service improvements; URL search links to Wayback URLs
-[2015.8.3](https://github.com/arquivo/pwa-technologies/releases/tag/2015.8.3) | 2015-09-30 | See [ReleaseNotes (old)](ReleaseNotes-(old))
-
-Earlier releases, from the time the project was hosted on Google Code, are listed on [ReleaseNotes (old)](ReleaseNotes-(old)).
+[2015.8.3](https://github.com/arquivo/pwa-technologies/releases/tag/2015.8.3) | 2015-09-30 | Consistency between PWA and OpenSearch; URL search results link to Wayback URLs
