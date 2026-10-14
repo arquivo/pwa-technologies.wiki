@@ -1,6 +1,8 @@
-Arquivo.pt supports [CDX Server API](https://github.com/ikreymer/pywb/wiki/CDX-Server-API). 
+Arquivo.pt supports the [CDX(J) Server API](https://pywb.readthedocs.io/en/latest/manual/cdxserver_api.html) provided by [pywb](https://github.com/webrecorder/pywb).
 
 CDX-server API allows automatic access in order to list, sort, and filter preserved pages from a given URL.
+
+**Endpoint**: [https://arquivo.pt/wayback/cdx](https://arquivo.pt/wayback/cdx?url=publico.pt)
 
 **OpenAPI specification**: [https://arquivo.pt/wayback/cdx/api-docs/v3](https://arquivo.pt/wayback/cdx/api-docs/v3)
 
@@ -30,7 +32,7 @@ The cdx-server supports the following `matchType`
 
 * **prefix** -- return captures that begin with a specified path, eg: http://sapo.pt/noticias/*
 
-* **host** -- return captures which for a begin host (the path segment is ignored if specified)
+* **host** -- return captures for the given host (the path segment is ignored if specified)
 
 * **domain** -- return captures for the current host and all subdomains, eg. *.example.com
 
@@ -44,28 +46,57 @@ Setting `limit` will limit the number of index lines returned. Limit must be set
 
 Example: [https://arquivo.pt/wayback/cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&**limit=1500**](https://arquivo.pt/wayback/cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&limit=1500) will show the first 1500 results.
 
-## `sort`
+## `sort` / `closest`
 
 The `sort` param can be set as follows:
 
-* **reverse**: will sort the matching captures in reverse order. It is only recommended for exact query as reverse a large match may be very slow.
+* **reverse**: will sort the matching captures in reverse order (newest first). It is only recommended for exact query as reversing a large match may be very slow.
 
-* **closest**: setting this option also requires setting closest=<ts> where <ts> is a specific timestamp to sort by. This option will only work correctly for exact query and is useful for sorting captures based no time distance from a certain timestamp. 
+* **closest**: sorts captures by time distance from the timestamp given in `closest=<ts>`. This option will only work correctly for exact query.
 
-## `output` (JSON output)
+Setting `closest=<ts>` on its own is enough; `sort=closest` is implied. For example, [`?url=publico.pt&closest=20100601&limit=3`](https://arquivo.pt/wayback/cdx?url=publico.pt&closest=20100601&limit=3&output=json) returns the 3 captures of publico.pt nearest to 1 June 2010.
 
-Setting **output=json** will return each line as a proper JSON dictionary. (**Default format is text** which will return the native format of the underlying CDX index, and may not be consistent). Using output=json is recommended for extensive analysis.
+## `output`
+
+The `output` param selects the response format:
+
+output                | content type              | description
+----------------------|---------------------------|---------------------------------------
+`cdxj` (**default**)  | `text/x-cdxj`             | one capture per line: `<urlkey> <timestamp> <JSON object with the other fields>`
+`json`                | `text/x-ndjson`           | one JSON object per line (newline-delimited JSON, **not** a JSON array, so parse it line by line)
+`text`                | `text/plain`              | space-separated values, in the native field order of the underlying index
+`link`                | `application/link-format` | [Memento](https://www.rfc-editor.org/rfc/rfc7089) TimeMap
+
+Using **output=json** is recommended for extensive analysis, because every line has the same named fields.
 
 Example: [https://arquivo.pt/wayback/cdx?url=publico.pt&**output=json**](https://arquivo.pt/wayback/cdx?url=publico.pt&output=json)
 
+### Response fields
+
+Field             | Description
+------------------|---------------------------------------
+`urlkey`          | [SURT](https://heritrix.readthedocs.io/en/latest/glossary.html#surt)-canonicalized form of `url`, used as the index sort key, eg. `pt,publico)/`
+`timestamp`       | capture date and time (UTC), `YYYYMMDDhhmmss`. Some older records have fewer than 14 digits
+`url`             | original URL of the capture
+`mime`            | content (MIME) type of the captured resource, or `warc/revisit` for [revisit records](#resolverevisits)
+`status`          | HTTP status code of the capture. May be missing (eg. on revisit records)
+`digest`          | content digest (SHA-1, base32) of the payload; identical content has the same digest
+`length`          | length in bytes of the (compressed) record in the WARC/ARC file
+`offset`          | byte offset of the record in the WARC/ARC file
+`filename`        | name of the WARC/ARC file containing the record
+`collection`      | Arquivo.pt collection the capture belongs to, eg. `Roteiro`, `EAWP33`
+`source`          | index the record was read from
+`source-coll`     | index source type
+`orig.length`, `orig.offset`, `orig.filename` | only with [`resolveRevisits=true`](#resolverevisits)
+
 ### `filter`
 
-The `filter` param can be specified multiple times to filter by specific fields in the cdx index. Field names correspond to the fields returned in the JSON output. Filters can be specified as follows:
+The `filter` param can be specified multiple times to filter by specific fields in the cdx index; a capture must match **all** filters. Field names correspond to the fields returned in the JSON output. Filters can be specified as follows:
 
 [`?url=publico.pt/*&filter==mime:text/html&filter=!=status:200`](https://arquivo.pt/wayback/cdx?url=publico.pt/*&filter==mime:text/html&filter=!=status:200)
   Return captures from publico.pt/* where mime is text/html and http status is not 200.
 
-The `!` modifier before `=status` indicates negation. The `=` and `~` modifiers are optional and specify exact resp. regular expression matches. The default (no specific modifier) is to filter whether the  query string is contained in the field value. Negation and exact/regex modifier may be combined, eg. `filter=!~text/.*`
+The `!` modifier before `=status` indicates negation. The `=` and `~` modifiers are optional and specify exact or regular expression matches, respectively. The default (no specific modifier) is to filter whether the query string is contained in the field value. Negation and exact/regex modifier may be combined, eg. `filter=!~text/.*`
 
 The formal syntax is: `filter=<fieldname>:[!][=|~]<expression>` with the following modifiers:
 
@@ -78,9 +109,27 @@ modifier(s)    | example                   | description
  `!=`          | `filter=!=mime:text/html` | field "mime" is not "text/html"
  `!~`          | `filter=!~mime:.*/html`   | expression does not match beginning of field "mime"
 
+If the field name is omitted (eg. `filter=EAWP33`), the filter is applied to the whole index line.
+
 ### `fields`
 
-The `fields` param can be used to specify which fields to include in the output. The standard available fields are: **`urlkey`**, **`timestamp`**, **`url`**, **`mime`**, **`status`**, **`digest`**, **`length`**, **`offset`**, **`filename`**
+The `fields` param can be used to specify which fields to include in the output (all fields are returned if it is omitted). Any of the [response fields](#response-fields) can be used. `fl` is accepted as an alias.
 
-Fields can be comma delimited, for example [`?url=publico.pt&fields=url,timestamp,status`](https://arquivo.pt/wayback/cdx?url=publico.pt&fields=url,timestamp,status) will only include the **`url`**, **`timestamp`** and **`status`** in the output.
+Fields can be comma delimited, for example [`?url=publico.pt&fields=url,timestamp,status&output=json`](https://arquivo.pt/wayback/cdx?url=publico.pt&fields=url,timestamp,status&output=json) will only include the **`url`**, **`timestamp`** and **`status`** in the output.
 
+## `collapseTime`
+
+Setting `collapseTime=<n>` collapses consecutive captures that have the same HTTP status and whose timestamps share the first `n` digits, keeping only the first of each run. It is useful to reduce the results for URLs captured many times in a short period: `collapseTime=4` keeps about one capture per year, `6` per month, `8` per day, `10` per hour.
+
+Example: [`?url=publico.pt&filter==status:200&collapseTime=8`](https://arquivo.pt/wayback/cdx?url=publico.pt&filter==status:200&collapseTime=8&output=json) returns at most one successful capture of publico.pt per day.
+
+## `resolveRevisits`
+
+When a page is captured again and its content has not changed, the archive may store a lightweight *revisit* record (`mime` is `warc/revisit`) that points to the earlier capture with the same `digest`, instead of storing the content again.
+
+Setting `resolveRevisits=true` looks up the original capture of each revisit record: the revisit's `mime` and `status` are filled in from the original, and `orig.length`, `orig.offset` and `orig.filename` are added with the location of the original record (`-` if it could not be found).
+
+## Responses
+
+* A query with no matching captures returns HTTP **200** with an empty body.
+* Invalid requests (eg. missing `url`, unsupported `output`) return HTTP **400** with a JSON body such as `{"message": "The \"url\" param is required"}`.
