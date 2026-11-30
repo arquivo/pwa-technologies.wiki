@@ -10,7 +10,7 @@ The services provided by Arquivo.pt include full-text and image search, version 
 
 ## APIs
 
-Overview of all the APIs: [APIs](APIs).
+Overview of all the APIs: [APIs](APIs). To analyse or download large amounts of data: [Bulk download and analysis](Bulk-download-and-analysis).
 
 API | Description
 ----|------------
