@@ -1,4 +1,4 @@
-<a href="https://arquivo.pt/?l=en"><img src="https://raw.githubusercontent.com/wiki/arquivo/pwa-technologies/images/arquivo-logo.svg" alt="Arquivo.pt" height="40"></a>
+<a href="https://arquivo.pt/?l=en"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/arquivo/pwa-technologies/images/arquivo-logo-white.svg"><img src="https://raw.githubusercontent.com/wiki/arquivo/pwa-technologies/images/arquivo-logo-black.svg" alt="Arquivo.pt" height="48"></picture></a>
 
 About | News | Collaborate | Help
 ------|------|-------------|-----
