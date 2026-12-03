@@ -2,6 +2,8 @@ Arquivo.pt supports the [CDX(J) Server API](https://pywb.readthedocs.io/en/lates
 
 CDX-server API allows automatic access in order to list, sort, and filter preserved pages from a given URL.
 
+To list all the captures of a website or of all its subdomains, from thousands to millions of records, use the [Bulk CDXJ API](Bulk-CDXJ-API) instead.
+
 **Endpoint**: [https://arquivo.pt/wayback/cdx](https://arquivo.pt/wayback/cdx?url=publico.pt)
 
 **OpenAPI specification**: [https://arquivo.pt/wayback/cdx/api-docs/v3](https://arquivo.pt/wayback/cdx/api-docs/v3)
