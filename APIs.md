@@ -24,6 +24,8 @@ If a client exceeds the following maximum usage limits, it will receive an error
 # <a id="bulk" />Bulk download and analysis of web-archived resources
 To analyse or download a large amount of web-archived resources, see [Bulk download and analysis](Bulk-download-and-analysis).
 
+To list all the captures of a website or of all its subdomains, without the limits of the CDX-server API, see the [Bulk CDXJ API](Bulk-CDXJ-API).
+
 ## Endpoints usage limits
 
 If a client exceeds these following **maximum usage limits**, it will receive an error "HTTP 429 Too many requests" and **must decrease its access rate**:  

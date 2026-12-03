@@ -12,7 +12,7 @@ If you need to analyse or download a large amount of web-archived resources, suc
      | cdxj-to-csv --columns timestamp,url,status,mime' > publico.pt.csv
    ```
 
-   To process a whole collection, download its CDXJ index file instead. CDXJ records can be converted to CSV with [cdxj-to-csv](https://github.com/arquivo/replay-cdxj-indexing-tools/blob/main/docs/tools/cdxj-to-csv.md), as in the `docker run` above.
+   To search all the collections at once, and for more examples, see the [Bulk CDXJ API](Bulk-CDXJ-API). To process a whole collection, download its CDXJ index file instead. CDXJ records can be converted to CSV with [cdxj-to-csv](https://github.com/arquivo/replay-cdxj-indexing-tools/blob/main/docs/tools/cdxj-to-csv.md), as in the `docker run` above.
 
 3. Download the web-archived resources with the [APIs](APIs), or with links built from the `timestamp` and `url` of each record. For example, for http://publico.pt/ at 20120201160355:
 * original file, with the `id_` suffix after the timestamp (internal links are **not rewritten**, so images and stylesheets are not loaded from the archive): https://arquivo.pt/noFrame/replay/20120201160355id_/http://publico.pt/
@@ -23,5 +23,6 @@ If you need to analyse or download a large amount of web-archived resources, suc
 * The replay endpoints have the [endpoints usage limits](APIs#endpoints-usage-limits).
 
 ## Learn more
+* [Bulk CDXJ API](Bulk-CDXJ-API): list all the captures of a website or of all its subdomains
 * [CDXJ index files are available to support bulk access](https://sobre.arquivo.pt/en/cdxj-index-files-are-available-to-suppport-bulk-access/)
 * [replay-cdxj-indexing-tools](https://github.com/arquivo/replay-cdxj-indexing-tools)

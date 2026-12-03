@@ -17,6 +17,7 @@ API | Description
 [Page Search API](Arquivo.pt-API) | full-text search over the archived pages and documents, and the list of versions of a URL
 [Image Search API](ImageSearch-API-v1.1) | search the archived images
 [CDX server API](URL-search:-CDX-server-API) | list, sort and filter the captures of a URL
+[Bulk CDXJ API](Bulk-CDXJ-API) | list all the captures of a website or of all its subdomains, at large scale, from the published CDXJ index files
 [Memento API](Memento--API) | access archived versions using the [Memento protocol](https://www.rfc-editor.org/rfc/rfc7089) (see also [URL search with Memento](Memento-API---URL-Search-in-Arquivo.pt))
 
 ## Services and source code

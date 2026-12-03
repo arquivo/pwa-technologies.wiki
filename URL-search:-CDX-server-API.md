@@ -42,7 +42,7 @@ Instead of specifying a separate matchType parameter, wildcards may be used in t
 * [?url=*.sapo.pt]( https://arquivo.pt/wayback/cdx?url=*.sapo.pt) is equivalent to [?url=sapo.pt&**matchType=domain**](https://arquivo.pt/wayback/cdx?url=sapo.pt&matchType=domain)
 
 ## `limit`
-Setting `limit` will limit the number of index lines returned. Limit must be set to a positive integer, up to 100,000. If no limit is provided, up to 100,000 matching lines are returned, which may be slow. 
+Setting `limit` will limit the number of index lines returned. Limit must be set to a positive integer, up to 100,000. If no limit is provided, up to 100,000 matching lines are returned, which may be slow. To get more results, e.g. all the captures of a large website, use the [Bulk CDXJ API](Bulk-CDXJ-API).
 
 Example: [https://arquivo.pt/wayback/cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&**limit=1500**](https://arquivo.pt/wayback/cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&limit=1500) will show the first 1500 results.
 
