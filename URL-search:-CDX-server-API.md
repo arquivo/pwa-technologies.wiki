@@ -2,7 +2,7 @@ Arquivo.pt supports the [CDX(J) Server API](https://pywb.readthedocs.io/en/lates
 
 CDX-server API allows automatic access in order to list, sort, and filter preserved pages from a given URL.
 
-To list all the captures of a website or of all its subdomains, from thousands to millions of records, use the [Bulk CDXJ API](Bulk-CDXJ-API) instead.
+To list all the captures of a website or of all its subdomains, from thousands to millions of records, use the [Bulk CDX API](Bulk-CDX-API) instead.
 
 **Endpoint**: [https://arquivo.pt/wayback/cdx](https://arquivo.pt/wayback/cdx?url=publico.pt)
 
@@ -44,7 +44,7 @@ Instead of specifying a separate matchType parameter, wildcards may be used in t
 * [?url=*.sapo.pt]( https://arquivo.pt/wayback/cdx?url=*.sapo.pt) is equivalent to [?url=sapo.pt&**matchType=domain**](https://arquivo.pt/wayback/cdx?url=sapo.pt&matchType=domain)
 
 ## `limit`
-Setting `limit` will limit the number of index lines returned. Limit must be set to a positive integer, up to 100,000. If no limit is provided, up to 100,000 matching lines are returned, which may be slow. To get more results, e.g. all the captures of a large website, use the [Bulk CDXJ API](Bulk-CDXJ-API).
+Setting `limit` will limit the number of index lines returned. Limit must be set to a positive integer, up to 100,000. If no limit is provided, up to 100,000 matching lines are returned, which may be slow. To get more results, e.g. all the captures of a large website, use the [Bulk CDX API](Bulk-CDX-API).
 
 Example: [https://arquivo.pt/wayback/cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&**limit=1500**](https://arquivo.pt/wayback/cdx?url=http://www.sapo.pt/noticias/&matchType=prefix&limit=1500) will show the first 1500 results.
 

@@ -1,4 +1,4 @@
-The Bulk CDXJ API runs [CDX](URL-search:-CDX-server-API) queries at large scale: it lists all the captures of a website, of all its subdomains or of a section of it, in one collection or in the whole Arquivo.pt archive.
+The Bulk CDX API runs [CDX](URL-search:-CDX-server-API) queries at large scale: it lists all the captures of a website, of all its subdomains or of a section of it, in one collection or in the whole Arquivo.pt archive.
 
 It is not a server-side service. Arquivo.pt publishes its CDXJ index files ([what is CDXJ?](https://pywb.readthedocs.io/en/latest/manual/indexing.html#cdxj-index)), and you query them from your own computer with the open-source [cdxj-search](https://github.com/arquivo/replay-cdxj-indexing-tools/blob/main/docs/tools/cdxj-search.md) tool. The tool downloads only the parts of the index files that the query needs, so there is no need to download the complete index files, which are very large. The results can be filtered and converted to CSV with [cdxj-to-csv](https://github.com/arquivo/replay-cdxj-indexing-tools/blob/main/docs/tools/cdxj-to-csv.md).
 
@@ -7,10 +7,10 @@ It is not a server-side service. Arquivo.pt publishes its CDXJ index files ([wha
 Need | Use
 -----|----
 A few captures of a URL, interactively or from an application | [CDX server API](URL-search:-CDX-server-API)
-All the URLs (captures) of a website or of all its subdomains, from thousands to millions of records | **Bulk CDXJ API**
+All the URLs (captures) of a website or of all its subdomains, from thousands to millions of records | **Bulk CDX API**
 All the records of a whole collection | download the collection's CDXJ index file, see [Bulk download and analysis](Bulk-download-and-analysis)
 
-The CDX server API returns at most 100,000 lines per request and has [usage limits](APIs#api-usage-limits). The Bulk CDXJ API has no limit on the number of results nor on processing time, because the query runs on your computer.
+The CDX server API returns at most 100,000 lines per request and has [usage limits](APIs#api-usage-limits). The Bulk CDX API has no limit on the number of results nor on processing time, because the query runs on your computer.
 
 ## Requirements
 
